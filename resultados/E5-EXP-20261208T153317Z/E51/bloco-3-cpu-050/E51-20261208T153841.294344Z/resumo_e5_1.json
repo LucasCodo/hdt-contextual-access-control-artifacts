@@ -1,0 +1,81 @@
+{
+  "executado_em_utc": "2026-12-08T15:38:41.294344+00:00",
+  "plataforma": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "opa": null,
+  "ciclos": 30,
+  "ciclos_de_aquecimento": 5,
+  "pausa_entre_sondagens_ms": 5.0,
+  "sha256": {
+    "e5_1_breakdown.py": "3ff1ca9ea58fd18f876efeef1c405fff19f6d8b4862a96afb6109c3964439cb5",
+    "runtime.py": "2d5e92a22d29eb13799723b2138832f36c1aa74f36294dd50bc90d22b741b2c9"
+  },
+  "transicoes": {
+    "ativacao": {
+      "transicoes": 30,
+      "delta_mqtt_ms": {
+        "min": 11.0459,
+        "mediana": 38.2440005,
+        "p95": 88.952004,
+        "max": 90.949603
+      },
+      "delta_gestor_ms": {
+        "min": 8.4049,
+        "mediana": 9.5728505,
+        "p95": 12.929701,
+        "max": 15.333701
+      },
+      "delta_opa_ms": {
+        "min": 48.205401,
+        "mediana": 107.990704,
+        "p95": 215.381806,
+        "max": 217.922404
+      },
+      "delta_gw_ms": {
+        "min": 7.1839,
+        "mediana": 9.600651,
+        "p95": 75.745802,
+        "max": 76.194802
+      },
+      "total_ms": {
+        "min": 82.976602,
+        "mediana": 174.956557,
+        "p95": 295.568205,
+        "max": 315.920009
+      }
+    },
+    "revogacao": {
+      "transicoes": 30,
+      "delta_mqtt_ms": {
+        "min": 12.6134,
+        "mediana": 56.5122525,
+        "p95": 100.550404,
+        "max": 101.958104
+      },
+      "delta_gestor_ms": {
+        "min": 8.2318,
+        "mediana": 9.540000500000001,
+        "p95": 14.1762,
+        "max": 15.8151
+      },
+      "delta_opa_ms": {
+        "min": 44.694301,
+        "mediana": 48.388501500000004,
+        "p95": 176.896605,
+        "max": 225.179607
+      },
+      "delta_gw_ms": {
+        "min": 6.951201,
+        "mediana": 19.825901,
+        "p95": 35.822401,
+        "max": 39.362901
+      },
+      "total_ms": {
+        "min": 76.611602,
+        "mediana": 140.0237035,
+        "p95": 253.945107,
+        "max": 349.12911
+      }
+    }
+  }
+}

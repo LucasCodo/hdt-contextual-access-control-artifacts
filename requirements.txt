@@ -1,0 +1,5 @@
+# Os experimentos E1-E4 e E6 utilizam apenas a biblioteca padrão do Python 3.12+
+# e Docker (imagem openpolicyagent/opa:1.21.2).
+# O experimento E5 utiliza Docker Compose e a biblioteca abaixo apenas para gerar
+# o gráfico vetorial em PDF via latencia/comparar.py.
+reportlab>=4.0

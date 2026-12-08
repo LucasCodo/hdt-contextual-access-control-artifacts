@@ -1,0 +1,71 @@
+ Network gdh-e51-1-025_default Creating 
+ Network gdh-e51-1-025_default Created 
+ Container gdh-e51-1-025-envoy-1 Creating 
+ Container gdh-e51-1-025-opa-1 Creating 
+ Container gdh-e51-1-025-mqtt-1 Creating 
+ Container gdh-e51-1-025-mqtt-1 Created 
+ Container gdh-e51-1-025-envoy-1 Created 
+ Container gdh-e51-1-025-opa-1 Created 
+ Container gdh-e51-1-025-medir-1 Creating 
+ Container gdh-e51-1-025-medir-1 Created 
+Attaching to envoy-1, medir-1, mqtt-1, opa-1
+ Container gdh-e51-1-025-mqtt-1 Starting 
+ Container gdh-e51-1-025-envoy-1 Starting 
+ Container gdh-e51-1-025-opa-1 Starting 
+ Container gdh-e51-1-025-mqtt-1 Started 
+mqtt-1  | 1796742859: mosquitto version 2.0.22 starting
+mqtt-1  | 1796742859: Config loaded from /ensaio/mosquitto.conf.
+mqtt-1  | 1796742859: Opening ipv4 listen socket on port 1883.
+mqtt-1  | 1796742859: Opening ipv6 listen socket on port 1883.
+mqtt-1  | 1796742859: mosquitto version 2.0.22 running
+ Container gdh-e51-1-025-envoy-1 Started 
+ Container gdh-e51-1-025-opa-1 Started 
+ Container gdh-e51-1-025-medir-1 Starting 
+ Container gdh-e51-1-025-medir-1 Started 
+envoy-1  | [2026-12-08 15:14:21.051][1][warning][main] [source/server/server.cc:1059] There is no configured limit to the number of allowed active downstream connections. Configure a limit in `envoy.resource_monitors.global_downstream_max_connections` resource monitor.
+opa-1    | {"addrs":["0.0.0.0:8181"],"diagnostic-addrs":[],"fields.time":"2026-12-08T15:14:21.108684843Z","level":"info","msg":"Initializing server.","time":"2026-12-08T15:14:21Z"}
+opa-1    | {"fields.time":"2026-12-08T15:14:21.196610642Z","level":"warning","msg":"OPA running with uid or gid 0. Running OPA with root privileges is not recommended.","time":"2026-12-08T15:14:21Z"}
+opa-1    | {"addr":":9191","dry-run":false,"enable-reflection":false,"level":"info","msg":"Starting gRPC server.","path":"pact/authz/envoy_decision","query":"","time":"2026-12-08T15:14:21Z"}
+medir-1  | Traceback (most recent call last):
+medir-1  |   File "/ensaio/e5_1_breakdown.py", line 229, in <module>
+medir-1  |     main()
+medir-1  |   File "/ensaio/e5_1_breakdown.py", line 216, in main
+medir-1  |     with ThreadingHTTPServer(("0.0.0.0", 8080), Origin) as server:
+medir-1  |          ^^^^^^^^^^^^^^^^^^^
+medir-1  | NameError: name 'ThreadingHTTPServer' is not defined
+[Kmedir-1 exited with code 1
+ Compose Stopping Aborting on container exit...
+ Container gdh-e51-1-025-medir-1 Stopping 
+ Container gdh-e51-1-025-medir-1 Stopped 
+ Container gdh-e51-1-025-envoy-1 Stopping 
+ Container gdh-e51-1-025-opa-1 Stopping 
+ Container gdh-e51-1-025-mqtt-1 Stopping 
+envoy-1  | [2026-12-08 15:14:29.715][1][warning][main] [source/server/server.cc:1028] caught ENVOY_SIGTERM
+opa-1    | {"level":"info","msg":"Shutting down...","time":"2026-12-08T15:14:29Z"}
+opa-1    | {"level":"info","msg":"Server shutdown.","time":"2026-12-08T15:14:29Z"}
+mqtt-1   | 1796742869: mosquitto version 2.0.22 terminating
+ Container gdh-e51-1-025-mqtt-1 Stopped 
+[Kmqtt-1 exited with code 0
+ Container gdh-e51-1-025-opa-1 Stopped 
+[Kopa-1 exited with code 0
+ Container gdh-e51-1-025-envoy-1 Stopped 
+[Kenvoy-1 exited with code 0
+
+ Container gdh-e51-1-025-medir-1 Stopping 
+ Container gdh-e51-1-025-medir-1 Stopped 
+ Container gdh-e51-1-025-medir-1 Removing 
+ Container gdh-e51-1-025-medir-1 Removed 
+ Container gdh-e51-1-025-mqtt-1 Stopping 
+ Container gdh-e51-1-025-opa-1 Stopping 
+ Container gdh-e51-1-025-envoy-1 Stopping 
+ Container gdh-e51-1-025-mqtt-1 Stopped 
+ Container gdh-e51-1-025-mqtt-1 Removing 
+ Container gdh-e51-1-025-opa-1 Stopped 
+ Container gdh-e51-1-025-opa-1 Removing 
+ Container gdh-e51-1-025-envoy-1 Stopped 
+ Container gdh-e51-1-025-envoy-1 Removing 
+ Container gdh-e51-1-025-opa-1 Removed 
+ Container gdh-e51-1-025-mqtt-1 Removed 
+ Container gdh-e51-1-025-envoy-1 Removed 
+ Network gdh-e51-1-025_default Removing 
+ Network gdh-e51-1-025_default Removed 

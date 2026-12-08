@@ -1,0 +1,81 @@
+{
+  "executado_em_utc": "2026-11-17T14:31:42.347242+00:00",
+  "plataforma": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "opa": null,
+  "ciclos": 40,
+  "ciclos_de_aquecimento": 5,
+  "pausa_entre_sondagens_ms": 5.0,
+  "sha256": {
+    "medir.py": "0e6fb443b97f0ebe1935dbb411b6745fa816bfd3c53bb1b92dbfbd24236b397c",
+    "runtime.py": "2d5e92a22d29eb13799723b2138832f36c1aa74f36294dd50bc90d22b741b2c9"
+  },
+  "transicoes": {
+    "ativacao": {
+      "transicoes": 40,
+      "confirmacao_mqtt_ms": {
+        "min": 0.7914,
+        "mediana": 0.8833,
+        "p95": 1.2497,
+        "max": 1.3916
+      },
+      "confirmacao_opa_ms": {
+        "min": 62.284796,
+        "mediana": 111.513149,
+        "p95": 139.504099,
+        "max": 148.335998
+      },
+      "limite_inferior_ms": {
+        "min": 40.187601,
+        "mediana": 88.569699,
+        "p95": 120.567699,
+        "max": 126.853991
+      },
+      "primeira_resposta_ms": {
+        "min": 72.596899,
+        "mediana": 120.657595,
+        "p95": 149.50489,
+        "max": 156.309898
+      },
+      "largura_intervalo_ms": {
+        "min": 24.592498,
+        "mediana": 30.810799,
+        "p95": 36.9639,
+        "max": 38.525999
+      }
+    },
+    "revogacao": {
+      "transicoes": 40,
+      "confirmacao_mqtt_ms": {
+        "min": 0.7729,
+        "mediana": 0.85955,
+        "p95": 1.2564,
+        "max": 1.8733
+      },
+      "confirmacao_opa_ms": {
+        "min": 50.982101,
+        "mediana": 95.50580049999999,
+        "p95": 141.50499,
+        "max": 268.065306
+      },
+      "limite_inferior_ms": {
+        "min": 0.7979,
+        "mediana": 70.3651485,
+        "p95": 128.447891,
+        "max": 252.070906
+      },
+      "primeira_resposta_ms": {
+        "min": 69.234001,
+        "mediana": 131.026345,
+        "p95": 187.273987,
+        "max": 313.334007
+      },
+      "largura_intervalo_ms": {
+        "min": 55.928498,
+        "mediana": 63.3378485,
+        "p95": 79.320699,
+        "max": 80.484097
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "processador": "Intel Core i7-9750H @ 2.60 GHz",
+  "execucao": "Docker Desktop com WSL2 em um computador, rede interna do Docker Compose",
+  "imagens": {
+    "mqtt": {
+      "tag": "hdt-mosquitto-opa:dev",
+      "id_abreviado": "aa600789bdf6",
+      "versao": "Mosquitto 2.0.22"
+    },
+    "opa": {
+      "tag": "hdt-local-opa:dev",
+      "id_abreviado": "918a6b42cbc9",
+      "versao": "OPA 1.21.2"
+    },
+    "envoy": {
+      "tag": "envoyproxy/envoy:v1.40-latest",
+      "id_abreviado": "a9f8fb10115f",
+      "versao": "Envoy 1.40.1"
+    },
+    "medir": {
+      "tag": "hdt-local-pact:dev",
+      "id_abreviado": "a4f7eae61f35",
+      "versao": "Python 3.12.16"
+    }
+  }
+}

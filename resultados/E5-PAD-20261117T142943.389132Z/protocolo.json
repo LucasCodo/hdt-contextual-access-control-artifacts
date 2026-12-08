@@ -1,0 +1,55 @@
+{
+  "versao": 1,
+  "cpu_por_conteiner": [
+    "0.25",
+    "0.50",
+    "1.00"
+  ],
+  "memoria_mib_por_conteiner": 512,
+  "ciclos_por_execucao": 40,
+  "aquecimento_por_execucao": 5,
+  "pausa_entre_sondagens_ms": 5,
+  "ordem": [
+    [
+      "0.25",
+      "0.50",
+      "1.00"
+    ],
+    [
+      "0.50",
+      "1.00",
+      "0.25"
+    ],
+    [
+      "1.00",
+      "0.25",
+      "0.50"
+    ]
+  ],
+  "imagens": {
+    "envoy": {
+      "tag": "envoyproxy/envoy:v1.40-latest",
+      "id": "sha256:a9f8fb10115fec6a854f63c9c39344ecdc82564208e67d0b546946bf66a3672a"
+    },
+    "medir": {
+      "tag": "hdt-local-pact:dev",
+      "id": "sha256:a4f7eae61f3570e3815fa2a0016e392afdf4f846b0cef09537e61553894eca41"
+    },
+    "mqtt": {
+      "tag": "hdt-mosquitto-opa:dev",
+      "id": "sha256:aa600789bdf686f40c2a055f1a7ef58441c29ee7fb01f194c7ea1e8fa6f31dca"
+    },
+    "opa": {
+      "tag": "hdt-local-opa:dev",
+      "id": "sha256:918a6b42cbc9ce22769229e704e545c7b28dddf2fabd9348416bd41b5f0159b0"
+    }
+  },
+  "sha256": {
+    "compose.yaml": "8c5799b8a3579bef95304bea39a072aaa66899c8e5bf3d56e5a136a641f7ebbf",
+    "medir.py": "0e6fb443b97f0ebe1935dbb411b6745fa816bfd3c53bb1b92dbfbd24236b397c",
+    "envoy.yaml": "f30c84417b8c44e835ec4ecee32b1f2c9be6157b4b950ffaf2f32d6d4180694e",
+    "mosquitto.conf": "d8cf9b7b7298b1a97ac91918a4c235340bee25e69e7bd053099d2fe373563341",
+    "opa.yaml": "3bd910b9ff8984f8f2b6fda1bdbf27757e67303c1bb39dff9bbccb5f04868e79",
+    "padronizar.py": "fb01731f19bded4a8e37dda10fb8a0d08c72c257a24ef8d6c63e48fb22c00cef"
+  }
+}

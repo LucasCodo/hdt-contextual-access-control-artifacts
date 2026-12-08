@@ -1,0 +1,81 @@
+{
+  "executado_em_utc": "2026-11-17T14:04:19.462542+00:00",
+  "plataforma": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "opa": null,
+  "ciclos": 40,
+  "ciclos_de_aquecimento": 5,
+  "pausa_entre_sondagens_ms": 5.0,
+  "sha256": {
+    "medir.py": "0e6fb443b97f0ebe1935dbb411b6745fa816bfd3c53bb1b92dbfbd24236b397c",
+    "runtime.py": "2d5e92a22d29eb13799723b2138832f36c1aa74f36294dd50bc90d22b741b2c9"
+  },
+  "transicoes": {
+    "ativacao": {
+      "transicoes": 40,
+      "confirmacao_mqtt_ms": {
+        "min": 0.8022,
+        "mediana": 1.4889999999999999,
+        "p95": 5.672,
+        "max": 12.250499
+      },
+      "confirmacao_opa_ms": {
+        "min": 77.883405,
+        "mediana": 144.036447,
+        "p95": 264.732388,
+        "max": 327.07817
+      },
+      "limite_inferior_ms": {
+        "min": 48.2038,
+        "mediana": 110.814592,
+        "p95": 205.188301,
+        "max": 259.938376
+      },
+      "primeira_resposta_ms": {
+        "min": 88.818106,
+        "mediana": 155.8714465,
+        "p95": 297.237887,
+        "max": 357.998967
+      },
+      "largura_intervalo_ms": {
+        "min": 35.464998,
+        "mediana": 48.21795,
+        "p95": 98.060591,
+        "max": 116.836395
+      }
+    },
+    "revogacao": {
+      "transicoes": 40,
+      "confirmacao_mqtt_ms": {
+        "min": 0.760799,
+        "mediana": 1.6249,
+        "p95": 3.2036,
+        "max": 12.139101
+      },
+      "confirmacao_opa_ms": {
+        "min": 66.600601,
+        "mediana": 132.837141,
+        "p95": 205.36359,
+        "max": 252.240389
+      },
+      "limite_inferior_ms": {
+        "min": 0.8352,
+        "mediana": 81.744349,
+        "p95": 163.002692,
+        "max": 207.622591
+      },
+      "primeira_resposta_ms": {
+        "min": 81.285701,
+        "mediana": 158.571443,
+        "p95": 252.740188,
+        "max": 305.63602
+      },
+      "largura_intervalo_ms": {
+        "min": 50.098403,
+        "mediana": 80.427547,
+        "p95": 104.981001,
+        "max": 122.179808
+      }
+    }
+  }
+}

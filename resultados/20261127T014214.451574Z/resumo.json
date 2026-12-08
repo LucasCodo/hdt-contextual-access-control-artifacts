@@ -1,0 +1,345 @@
+{
+  "executado_em_utc": "2026-11-27T01:42:14.451574+00:00",
+  "python": "3.12.10",
+  "sistema": "Windows-11-10.0.26300-SP0",
+  "opa": "Version: 1.21.2\nBuild Commit: 3f7474e6b3c631821d8aac25ca444f7e75a56483-dirty\nBuild Timestamp: 2026-10-12T13:42:18Z\nBuild Hostname: \nGo Version: go1.27.2\nPlatform: windows/amd64\nRego Version: v1\nWebAssembly: available",
+  "opa_sha256": "0089fa7ad8cdea7ff9e56ff86fa9202462afb63ef74506e2b547a24b4a987ccb",
+  "nota_sha256": null,
+  "politica_sha256": "2a0d6bb6393bbc5a55a52b0dda0eb05286b3ffacfad1042d9a38d98a22be72ae",
+  "politica_referencia_sha256": null,
+  "matriz_sha256": "a7e326f96ca72575fb7c781ff2fe9c92c6df917ddc3ee3a070c3740984cfe6e7",
+  "consultas_opa": {
+    "vigente": "[{\"indice\": i, \"decisao\": d} | some i, q in input; d := data.hdt.alice.decisao with input as q]",
+    "instante_fixo": "[{\"indice\": i, \"decisao\": d} | some i, q in input; d := data.hdt.alice.decisao with input as q]",
+    "regra_eventual_inativa": "[{\"indice\": i, \"decisao\": d} | some i, q in input; d := data.hdt.alice.decisao with input as q]",
+    "regra_eventual_ativa": "[{\"indice\": i, \"decisao\": d} | some i, q in input; regras_com_evento := object.union(data.hdt.alice.regras, {\"R38\": {\"objeto\": \"/api/v1/sensor-measurements/time-range\", \"acao\": \"GET\", \"sujeitos\": [\"carol\"]}}); d := data.hdt.alice.decisao with input as q with data.hdt.alice.regras as regras_com_evento]",
+    "sem_permissoes_frank": "[{\"indice\": i, \"decisao\": d} | some i, q in input; regras_apos_retirada := object.remove(data.hdt.alice.regras, [\"R35\", \"R36\", \"R37\"]); d := data.hdt.alice.decisao with input as q with data.hdt.alice.regras as regras_apos_retirada]",
+    "grafo_inicial": "[{\"indice\": i, \"decisao\": d} | some i, q in input; d := data.hdt.alice.decisao with input as q with data.hdt.alice.grafo_unidades as {\"U3\": [\"U2\"], \"U2\": [\"U1\"], \"U4\": [\"U1\"], \"U5\": [\"U3\"], \"U1\": []}]",
+    "novo_superior": "[{\"indice\": i, \"decisao\": d} | some i, q in input; d := data.hdt.alice.decisao with input as q with data.hdt.alice.grafo_unidades as {\"U3\": [\"U4\"], \"U2\": [\"U1\"], \"U4\": [\"U1\"], \"U5\": [\"U3\"], \"U1\": []}]"
+  },
+  "grupos": [
+    {
+      "experimento": "E1",
+      "variante": "vigente",
+      "casos": 356,
+      "esperadas_permitir": 63,
+      "esperadas_negar": 293,
+      "autorizacoes_indevidas": 0,
+      "negativas_indevidas": 0,
+      "taxa_autorizacoes_indevidas": 0.0,
+      "taxa_negativas_indevidas": 0.0,
+      "decisoes_corretas": 356,
+      "listas_de_regras_corretas": 356
+    },
+    {
+      "experimento": "E2",
+      "variante": "instante_fixo",
+      "casos": 24,
+      "esperadas_permitir": 21,
+      "esperadas_negar": 3,
+      "autorizacoes_indevidas": 3,
+      "negativas_indevidas": 0,
+      "taxa_autorizacoes_indevidas": 1.0,
+      "taxa_negativas_indevidas": 0.0,
+      "decisoes_corretas": 21,
+      "listas_de_regras_corretas": 21
+    },
+    {
+      "experimento": "E2",
+      "variante": "vigente",
+      "casos": 32,
+      "esperadas_permitir": 25,
+      "esperadas_negar": 7,
+      "autorizacoes_indevidas": 0,
+      "negativas_indevidas": 0,
+      "taxa_autorizacoes_indevidas": 0.0,
+      "taxa_negativas_indevidas": 0.0,
+      "decisoes_corretas": 32,
+      "listas_de_regras_corretas": 32
+    },
+    {
+      "experimento": "E3",
+      "variante": "grafo_inicial",
+      "casos": 8,
+      "esperadas_permitir": 5,
+      "esperadas_negar": 3,
+      "autorizacoes_indevidas": 0,
+      "negativas_indevidas": 0,
+      "taxa_autorizacoes_indevidas": 0.0,
+      "taxa_negativas_indevidas": 0.0,
+      "decisoes_corretas": 8,
+      "listas_de_regras_corretas": 8
+    },
+    {
+      "experimento": "E3",
+      "variante": "novo_superior",
+      "casos": 3,
+      "esperadas_permitir": 2,
+      "esperadas_negar": 1,
+      "autorizacoes_indevidas": 0,
+      "negativas_indevidas": 0,
+      "taxa_autorizacoes_indevidas": 0.0,
+      "taxa_negativas_indevidas": 0.0,
+      "decisoes_corretas": 3,
+      "listas_de_regras_corretas": 3
+    },
+    {
+      "experimento": "E3",
+      "variante": "sem_permissoes_frank",
+      "casos": 6,
+      "esperadas_permitir": 3,
+      "esperadas_negar": 3,
+      "autorizacoes_indevidas": 0,
+      "negativas_indevidas": 0,
+      "taxa_autorizacoes_indevidas": 0.0,
+      "taxa_negativas_indevidas": 0.0,
+      "decisoes_corretas": 6,
+      "listas_de_regras_corretas": 6
+    },
+    {
+      "experimento": "E3",
+      "variante": "vigente",
+      "casos": 7,
+      "esperadas_permitir": 6,
+      "esperadas_negar": 1,
+      "autorizacoes_indevidas": 0,
+      "negativas_indevidas": 0,
+      "taxa_autorizacoes_indevidas": 0.0,
+      "taxa_negativas_indevidas": 0.0,
+      "decisoes_corretas": 7,
+      "listas_de_regras_corretas": 7
+    },
+    {
+      "experimento": "E4",
+      "variante": "regra_eventual_ativa",
+      "casos": 45,
+      "esperadas_permitir": 30,
+      "esperadas_negar": 15,
+      "autorizacoes_indevidas": 0,
+      "negativas_indevidas": 0,
+      "taxa_autorizacoes_indevidas": 0.0,
+      "taxa_negativas_indevidas": 0.0,
+      "decisoes_corretas": 45,
+      "listas_de_regras_corretas": 45
+    },
+    {
+      "experimento": "E4",
+      "variante": "regra_eventual_inativa",
+      "casos": 54,
+      "esperadas_permitir": 30,
+      "esperadas_negar": 24,
+      "autorizacoes_indevidas": 0,
+      "negativas_indevidas": 0,
+      "taxa_autorizacoes_indevidas": 0.0,
+      "taxa_negativas_indevidas": 0.0,
+      "decisoes_corretas": 54,
+      "listas_de_regras_corretas": 54
+    }
+  ],
+  "comparacoes_pareadas": {
+    "instante_observado_vs_fixo": {
+      "pares": 24,
+      "ambos_corretos": 21,
+      "somente_modelo_correto": 3,
+      "somente_comparador_correto": 0,
+      "ambos_incorretos": 0,
+      "casos_com_decisoes_diferentes": [
+        "E2-antes-bob",
+        "E2-fim-bob",
+        "E2-depois-bob"
+      ]
+    }
+  },
+  "ciclo_eventos_e4": [
+    {
+      "etapa": "sem-evento",
+      "evento": null,
+      "episodios_ativos_esperados": [],
+      "episodios_ativos_observados": [],
+      "regra_eventual_em_vigor": false,
+      "estado_correto": true
+    },
+    {
+      "etapa": "outro-tipo",
+      "evento": {
+        "acao": "iniciar",
+        "episodio": "sobrecarga-1",
+        "tipo": "SOBRECARGA_CARDIOVASCULAR_ESFORCO_FISICO"
+      },
+      "episodios_ativos_esperados": [],
+      "episodios_ativos_observados": [],
+      "regra_eventual_em_vigor": false,
+      "estado_correto": true
+    },
+    {
+      "etapa": "inicio-1",
+      "evento": {
+        "acao": "iniciar",
+        "episodio": "estresse-1",
+        "tipo": "ALERTA_ALTERACOES_ESTRESSE"
+      },
+      "episodios_ativos_esperados": [
+        "estresse-1"
+      ],
+      "episodios_ativos_observados": [
+        "estresse-1"
+      ],
+      "regra_eventual_em_vigor": true,
+      "estado_correto": true
+    },
+    {
+      "etapa": "inicio-duplicado",
+      "evento": {
+        "acao": "iniciar",
+        "episodio": "estresse-1",
+        "tipo": "ALERTA_ALTERACOES_ESTRESSE"
+      },
+      "episodios_ativos_esperados": [
+        "estresse-1"
+      ],
+      "episodios_ativos_observados": [
+        "estresse-1"
+      ],
+      "regra_eventual_em_vigor": true,
+      "estado_correto": true
+    },
+    {
+      "etapa": "inicio-2",
+      "evento": {
+        "acao": "iniciar",
+        "episodio": "estresse-2",
+        "tipo": "ALERTA_ALTERACOES_ESTRESSE"
+      },
+      "episodios_ativos_esperados": [
+        "estresse-1",
+        "estresse-2"
+      ],
+      "episodios_ativos_observados": [
+        "estresse-1",
+        "estresse-2"
+      ],
+      "regra_eventual_em_vigor": true,
+      "estado_correto": true
+    },
+    {
+      "etapa": "fim-1",
+      "evento": {
+        "acao": "encerrar",
+        "episodio": "estresse-1",
+        "tipo": "ALERTA_ALTERACOES_ESTRESSE"
+      },
+      "episodios_ativos_esperados": [
+        "estresse-2"
+      ],
+      "episodios_ativos_observados": [
+        "estresse-2"
+      ],
+      "regra_eventual_em_vigor": true,
+      "estado_correto": true
+    },
+    {
+      "etapa": "fim-2",
+      "evento": {
+        "acao": "encerrar",
+        "episodio": "estresse-2",
+        "tipo": "ALERTA_ALTERACOES_ESTRESSE"
+      },
+      "episodios_ativos_esperados": [],
+      "episodios_ativos_observados": [],
+      "regra_eventual_em_vigor": false,
+      "estado_correto": true
+    },
+    {
+      "etapa": "fim-duplicado",
+      "evento": {
+        "acao": "encerrar",
+        "episodio": "estresse-2",
+        "tipo": "ALERTA_ALTERACOES_ESTRESSE"
+      },
+      "episodios_ativos_esperados": [],
+      "episodios_ativos_observados": [],
+      "regra_eventual_em_vigor": false,
+      "estado_correto": true
+    },
+    {
+      "etapa": "inicio-reenviado",
+      "evento": {
+        "acao": "iniciar",
+        "episodio": "estresse-1",
+        "tipo": "ALERTA_ALTERACOES_ESTRESSE"
+      },
+      "episodios_ativos_esperados": [],
+      "episodios_ativos_observados": [],
+      "regra_eventual_em_vigor": false,
+      "estado_correto": true
+    },
+    {
+      "etapa": "novo-episodio",
+      "evento": {
+        "acao": "iniciar",
+        "episodio": "estresse-3",
+        "tipo": "ALERTA_ALTERACOES_ESTRESSE"
+      },
+      "episodios_ativos_esperados": [
+        "estresse-3"
+      ],
+      "episodios_ativos_observados": [
+        "estresse-3"
+      ],
+      "regra_eventual_em_vigor": true,
+      "estado_correto": true
+    },
+    {
+      "etapa": "fim-novo-episodio",
+      "evento": {
+        "acao": "encerrar",
+        "episodio": "estresse-3",
+        "tipo": "ALERTA_ALTERACOES_ESTRESSE"
+      },
+      "episodios_ativos_esperados": [],
+      "episodios_ativos_observados": [],
+      "regra_eventual_em_vigor": false,
+      "estado_correto": true
+    }
+  ],
+  "regras_cobertas_e1": [
+    "R00",
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20",
+    "R21",
+    "R22",
+    "R23",
+    "R24",
+    "R25",
+    "R26",
+    "R27",
+    "R28",
+    "R29",
+    "R30",
+    "R31",
+    "R32",
+    "R33",
+    "R34",
+    "R35",
+    "R36",
+    "R37"
+  ]
+}

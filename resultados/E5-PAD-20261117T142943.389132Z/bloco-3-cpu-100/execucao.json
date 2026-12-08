@@ -1,0 +1,27 @@
+{
+  "bloco": 3,
+  "cpu_por_conteiner": "1.00",
+  "recursos_aplicados": {
+    "envoy": {
+      "cpu_nano": 1000000000,
+      "memoria_bytes": 536870912,
+      "imagem": "sha256:a9f8fb10115fec6a854f63c9c39344ecdc82564208e67d0b546946bf66a3672a"
+    },
+    "medir": {
+      "cpu_nano": 1000000000,
+      "memoria_bytes": 536870912,
+      "imagem": "sha256:a4f7eae61f3570e3815fa2a0016e392afdf4f846b0cef09537e61553894eca41"
+    },
+    "mqtt": {
+      "cpu_nano": 1000000000,
+      "memoria_bytes": 536870912,
+      "imagem": "sha256:aa600789bdf686f40c2a055f1a7ef58441c29ee7fb01f194c7ea1e8fa6f31dca"
+    },
+    "opa": {
+      "cpu_nano": 1000000000,
+      "memoria_bytes": 536870912,
+      "imagem": "sha256:918a6b42cbc9ce22769229e704e545c7b28dddf2fabd9348416bd41b5f0159b0"
+    }
+  },
+  "resultado": "E5-20261117T143426.214028Z"
+}

@@ -1,0 +1,164 @@
+# Canonical hdt-alice access control policy in English BNF syntax (R00-R39)
+
+RULE R00 ALLOW ON GET OWNER_HTTP_READ OR SUBSCRIBE OWNER_MQTT_SUB
+  IF subject.id == "alice" AND subject.monitored == true;
+
+RULE R01 ALLOW ON GET "/api/v1/sensor-measurements/latest"
+  IF ((subject.id == "bob" AND subject.profession == "PHYSICIAN")
+      OR (subject.id == "carol" AND subject.profession == "NURSE"))
+     AND subject.organization == "ORG1"
+     AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R02 ALLOW ON GET "/api/v1/sensor-measurements/time-range"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R03 ALLOW ON POST "/api/v1/bioimpedance"
+  IF subject.id == "carol" AND subject.profession == "NURSE"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R04 ALLOW ON GET "/api/v1/health-classifications/latest/{typeServiceName}"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R05 ALLOW ON GET "/api/v1/health-classifications/time-range"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R06 ALLOW ON GET "/api/v1/sensor-measurements/service/{typeServiceName}"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R07 ALLOW ON GET "/api/v1/sensor-measurements/service/{typeServiceName}/paged"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R08 ALLOW ON GET "/api/v1/sensor-measurements/service/{typeServiceName}/time-range"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R09 ALLOW ON GET "/api/v1/health-classifications/type-service-and-time"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R10 ALLOW ON GET "/api/v1/health-classifications/latest-optimized/{typeServiceName}"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R11 ALLOW ON GET "/api/v1/health-classifications/latest20/{typeServiceName}"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R12 ALLOW ON GET "/api/v1/health-classifications/page-by-type-service"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R13 ALLOW ON GET "/api/v1/health-classifications/latest-classification"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R14 ALLOW ON GET "/api/v1/bioimpedance/{codigo}"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R15 ALLOW ON GET "/api/v1/bioimpedance"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R16 ALLOW ON GET "/api/v1/bioimpedance/date-range"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R17 ALLOW ON GET "/api/v1/bioimpedance/count"
+  IF subject.id == "bob" AND subject.profession == "PHYSICIAN"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00");
+
+RULE R18 ALLOW ON PUBLISH "mhub/hdt/hdt-alice/locationUpdate"
+  IF subject.id == "celular-alice";
+
+RULE R19 ALLOW ON SUBSCRIBE "mhub/hdt/hdt-alice/locationUpdate"
+  IF subject.id == "mobilidade-alice";
+
+RULE R20 ALLOW ON PUBLISH "mhub/hdt/hdt-alice/behaviorEvent"
+  IF subject.id == "celular-alice";
+
+RULE R21 ALLOW ON PUBLISH "mhub/hdt/hdt-alice/commands"
+  IF subject.id == "mobilidade-alice";
+
+RULE R22 ALLOW ON SUBSCRIBE "mhub/hdt/hdt-alice/commands"
+  IF subject.id == "celular-alice";
+
+RULE R23 ALLOW ON PUBLISH "mhub/hdt/hdt-alice/heart_rate"
+  IF subject.id == "celular-alice";
+
+RULE R24 ALLOW ON SUBSCRIBE "mhub/hdt/hdt-alice/heart_rate"
+  IF subject.id == "rtda-alice";
+
+RULE R25 ALLOW ON PUBLISH "mhub/hdt/hdt-alice/blood_pressure"
+  IF subject.id == "celular-alice";
+
+RULE R26 ALLOW ON SUBSCRIBE "mhub/hdt/hdt-alice/blood_pressure"
+  IF subject.id == "rtda-alice";
+
+RULE R27 ALLOW ON PUBLISH "mhub/hdt/hdt-alice/blood_oxygen"
+  IF subject.id == "celular-alice";
+
+RULE R28 ALLOW ON SUBSCRIBE "mhub/hdt/hdt-alice/blood_oxygen"
+  IF subject.id == "rtda-alice";
+
+RULE R29 ALLOW ON PUBLISH "mhub/hdt/hdt-alice/blood_glucose"
+  IF subject.id == "celular-alice";
+
+RULE R30 ALLOW ON SUBSCRIBE "mhub/hdt/hdt-alice/blood_glucose"
+  IF subject.id == "rtda-alice";
+
+RULE R31 ALLOW ON PUBLISH "mhub/hdt/hdt-alice/temperature"
+  IF subject.id == "celular-alice";
+
+RULE R32 ALLOW ON SUBSCRIBE "mhub/hdt/hdt-alice/temperature"
+  IF subject.id == "rtda-alice";
+
+RULE R33 ALLOW ON PUBLISH "mhub/hdt-alice/service_topic/AnalyticsReading"
+  IF subject.id == "rtda-alice";
+
+RULE R34 ALLOW ON SUBSCRIBE "mhub/hdt-alice/service_topic/AnalyticsReading"
+  IF subject.id == "persistencia-alice";
+
+RULE R35 ALLOW ON GET "/api/v1/sensor-measurements/latest"
+  IF subject.id == "frank" AND subject.profession == "PHYSICIAN"
+     AND WINDOW("2026-11-09T09:00:00-03:00", "2026-12-09T09:00:00-03:00");
+
+RULE R36 ALLOW ON GET "/api/v1/sensor-measurements/time-range"
+  IF subject.id == "frank" AND subject.profession == "PHYSICIAN"
+     AND WINDOW("2026-11-09T09:00:00-03:00", "2026-12-09T09:00:00-03:00");
+
+RULE R37 ALLOW ON GET "/api/v1/health-classifications/time-range"
+  IF subject.id == "frank" AND subject.profession == "PHYSICIAN"
+     AND WINDOW("2026-11-09T09:00:00-03:00", "2026-12-09T09:00:00-03:00");
+
+RULE R38 ALLOW ON GET "/api/v1/sensor-measurements/time-range"
+  IF subject.id == "carol" AND subject.profession == "NURSE"
+     AND subject.organization == "ORG1" AND SCOPE("U3")
+     AND WINDOW("2026-11-09T08:00:00-03:00", "2026-11-09T18:00:00-03:00")
+  WHEN EPISODE "ALERTA_ALTERACOES_ESTRESSE";
+
+RULE R39 ALLOW ON GET "/observations"
+  IF subject.profession == "PHYSICIAN"
+  WHEN EVENT "CRITICAL_HIGH" UNTIL "NORMAL";

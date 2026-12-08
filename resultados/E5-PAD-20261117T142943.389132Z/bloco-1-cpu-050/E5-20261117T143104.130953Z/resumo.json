@@ -1,0 +1,81 @@
+{
+  "executado_em_utc": "2026-11-17T14:31:04.130953+00:00",
+  "plataforma": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "opa": null,
+  "ciclos": 40,
+  "ciclos_de_aquecimento": 5,
+  "pausa_entre_sondagens_ms": 5.0,
+  "sha256": {
+    "medir.py": "0e6fb443b97f0ebe1935dbb411b6745fa816bfd3c53bb1b92dbfbd24236b397c",
+    "runtime.py": "2d5e92a22d29eb13799723b2138832f36c1aa74f36294dd50bc90d22b741b2c9"
+  },
+  "transicoes": {
+    "ativacao": {
+      "transicoes": 40,
+      "confirmacao_mqtt_ms": {
+        "min": 0.7926,
+        "mediana": 0.8751,
+        "p95": 1.5663,
+        "max": 2.952
+      },
+      "confirmacao_opa_ms": {
+        "min": 49.790701,
+        "mediana": 115.0006995,
+        "p95": 143.539499,
+        "max": 158.445398
+      },
+      "limite_inferior_ms": {
+        "min": 31.9819,
+        "mediana": 95.0602505,
+        "p95": 121.516299,
+        "max": 129.510099
+      },
+      "primeira_resposta_ms": {
+        "min": 57.259201,
+        "mediana": 124.8498505,
+        "p95": 155.410299,
+        "max": 195.475399
+      },
+      "largura_intervalo_ms": {
+        "min": 22.5743,
+        "mediana": 28.3925,
+        "p95": 73.9591,
+        "max": 88.1961
+      }
+    },
+    "revogacao": {
+      "transicoes": 40,
+      "confirmacao_mqtt_ms": {
+        "min": 0.7755,
+        "mediana": 0.927,
+        "p95": 1.3734,
+        "max": 1.796
+      },
+      "confirmacao_opa_ms": {
+        "min": 44.039099,
+        "mediana": 101.2959505,
+        "p95": 157.373102,
+        "max": 191.3993
+      },
+      "limite_inferior_ms": {
+        "min": 0.7879,
+        "mediana": 71.65625,
+        "p95": 129.8564,
+        "max": 139.4463
+      },
+      "primeira_resposta_ms": {
+        "min": 66.434499,
+        "mediana": 134.93645099999998,
+        "p95": 194.637402,
+        "max": 212.2652
+      },
+      "largura_intervalo_ms": {
+        "min": 42.0185,
+        "mediana": 65.8770995,
+        "p95": 84.991801,
+        "max": 92.761601
+      }
+    }
+  }
+}

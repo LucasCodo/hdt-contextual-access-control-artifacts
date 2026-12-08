@@ -1,0 +1,81 @@
+{
+  "executado_em_utc": "2026-12-08T15:36:52.162488+00:00",
+  "plataforma": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "opa": null,
+  "ciclos": 30,
+  "ciclos_de_aquecimento": 5,
+  "pausa_entre_sondagens_ms": 5.0,
+  "sha256": {
+    "e5_1_breakdown.py": "3ff1ca9ea58fd18f876efeef1c405fff19f6d8b4862a96afb6109c3964439cb5",
+    "runtime.py": "2d5e92a22d29eb13799723b2138832f36c1aa74f36294dd50bc90d22b741b2c9"
+  },
+  "transicoes": {
+    "ativacao": {
+      "transicoes": 30,
+      "delta_mqtt_ms": {
+        "min": 8.857999,
+        "mediana": 44.54969,
+        "p95": 89.846899,
+        "max": 96.852999
+      },
+      "delta_gestor_ms": {
+        "min": 8.0124,
+        "mediana": 10.5154455,
+        "p95": 25.173099,
+        "max": 62.228374
+      },
+      "delta_opa_ms": {
+        "min": 84.606765,
+        "mediana": 282.4082455,
+        "p95": 473.819704,
+        "max": 474.037787
+      },
+      "delta_gw_ms": {
+        "min": 6.7426,
+        "mediana": 9.9088,
+        "p95": 91.305098,
+        "max": 91.465797
+      },
+      "total_ms": {
+        "min": 137.125499,
+        "mediana": 368.111719,
+        "p95": 557.240769,
+        "max": 561.296384
+      }
+    },
+    "revogacao": {
+      "transicoes": 30,
+      "delta_mqtt_ms": {
+        "min": 9.631899,
+        "mediana": 51.5172885,
+        "p95": 91.483998,
+        "max": 100.100759
+      },
+      "delta_gestor_ms": {
+        "min": 7.955497,
+        "mediana": 9.030750000000001,
+        "p95": 13.7524,
+        "max": 23.9787
+      },
+      "delta_opa_ms": {
+        "min": 64.300187,
+        "mediana": 83.3706325,
+        "p95": 277.031997,
+        "max": 350.093896
+      },
+      "delta_gw_ms": {
+        "min": 6.270497,
+        "mediana": 9.9156455,
+        "p95": 84.320565,
+        "max": 96.916297
+      },
+      "total_ms": {
+        "min": 92.357998,
+        "mediana": 163.959415,
+        "p95": 359.312797,
+        "max": 475.946995
+      }
+    }
+  }
+}

@@ -1,0 +1,222 @@
+ Network gdh-e51-3-050_default Creating 
+ Network gdh-e51-3-050_default Created 
+ Container gdh-e51-3-050-opa-1 Creating 
+ Container gdh-e51-3-050-mqtt-1 Creating 
+ Container gdh-e51-3-050-envoy-1 Creating 
+ Container gdh-e51-3-050-opa-1 Created 
+ Container gdh-e51-3-050-envoy-1 Created 
+ Container gdh-e51-3-050-mqtt-1 Created 
+ Container gdh-e51-3-050-medir-1 Creating 
+ Container gdh-e51-3-050-medir-1 Created 
+Attaching to envoy-1, medir-1, mqtt-1, opa-1
+ Container gdh-e51-3-050-mqtt-1 Starting 
+ Container gdh-e51-3-050-envoy-1 Starting 
+ Container gdh-e51-3-050-opa-1 Starting 
+mqtt-1  | 1796744290: mosquitto version 2.0.22 starting
+mqtt-1  | 1796744290: Config loaded from /ensaio/mosquitto.conf.
+mqtt-1  | 1796744290: Opening ipv4 listen socket on port 1883.
+mqtt-1  | 1796744290: Opening ipv6 listen socket on port 1883.
+mqtt-1  | 1796744290: mosquitto version 2.0.22 running
+ Container gdh-e51-3-050-mqtt-1 Started 
+ Container gdh-e51-3-050-envoy-1 Started 
+envoy-1  | [2026-12-08 15:38:11.237][1][warning][main] [source/server/server.cc:1059] There is no configured limit to the number of allowed active downstream connections. Configure a limit in `envoy.resource_monitors.global_downstream_max_connections` resource monitor.
+ Container gdh-e51-3-050-opa-1 Started 
+ Container gdh-e51-3-050-medir-1 Starting 
+opa-1    | {"addrs":["0.0.0.0:8181"],"diagnostic-addrs":[],"fields.time":"2026-12-08T15:38:11.404580653Z","level":"info","msg":"Initializing server.","time":"2026-12-08T15:38:11Z"}
+opa-1    | {"fields.time":"2026-12-08T15:38:11.404941353Z","level":"warning","msg":"OPA running with uid or gid 0. Running OPA with root privileges is not recommended.","time":"2026-12-08T15:38:11Z"}
+opa-1    | {"addr":":9191","dry-run":false,"enable-reflection":false,"level":"info","msg":"Starting gRPC server.","path":"pact/authz/envoy_decision","query":"","time":"2026-12-08T15:38:11Z"}
+ Container gdh-e51-3-050-medir-1 Started 
+opa-1    | {"client_addr":"172.31.0.5:59592","level":"info","msg":"Received request.","req_id":1,"req_method":"GET","req_path":"/health","time":"2026-12-08T15:38:15Z"}
+opa-1    | {"client_addr":"172.31.0.5:59592","level":"info","msg":"Sent response.","req_id":1,"req_method":"GET","req_path":"/health","resp_bytes":3,"resp_duration":0.5336,"resp_status":200,"time":"2026-12-08T15:38:15Z"}
+opa-1    | {"client_addr":"172.31.0.5:59592","level":"info","msg":"Received request.","req_id":2,"req_method":"GET","req_path":"/v1/policies","time":"2026-12-08T15:38:15Z"}
+opa-1    | {"client_addr":"172.31.0.5:59592","level":"info","msg":"Sent response.","req_id":2,"req_method":"GET","req_path":"/v1/policies","resp_bytes":14,"resp_duration":0.1632,"resp_status":200,"time":"2026-12-08T15:38:15Z"}
+opa-1    | {"client_addr":"172.31.0.5:59602","level":"info","msg":"Received request.","req_id":3,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:15Z"}
+opa-1    | {"client_addr":"172.31.0.5:59602","level":"info","msg":"Sent response.","req_id":3,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":33.511504,"resp_status":200,"time":"2026-12-08T15:38:15Z"}
+mqtt-1   | 1796744295: New connection from 172.31.0.5:34947 on port 1883.
+mqtt-1   | 1796744295: New client connected from 172.31.0.5:34947 as pact-e51 (p2, c0, k60).
+mqtt-1   | 1796744296: New connection from 172.31.0.5:41873 on port 1883.
+mqtt-1   | 1796744296: New client connected from 172.31.0.5:41873 as auto-63EE0520-CC2C-54C8-DBA1-A9B24018342B (p2, c1, k60).
+opa-1    | {"client_addr":"172.31.0.5:59612","level":"info","msg":"Received request.","req_id":4,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:16Z"}
+opa-1    | {"client_addr":"172.31.0.5:59612","level":"info","msg":"Sent response.","req_id":4,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":58.635106,"resp_status":200,"time":"2026-12-08T15:38:16Z"}
+opa-1    | {"client_addr":"172.31.0.5:59628","level":"info","msg":"Received request.","req_id":5,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:16Z"}
+opa-1    | {"client_addr":"172.31.0.5:59628","level":"info","msg":"Sent response.","req_id":5,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":36.490904,"resp_status":200,"time":"2026-12-08T15:38:16Z"}
+opa-1    | {"client_addr":"172.31.0.5:59642","level":"info","msg":"Received request.","req_id":6,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:17Z"}
+opa-1    | {"client_addr":"172.31.0.5:59642","level":"info","msg":"Sent response.","req_id":6,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":74.290507,"resp_status":200,"time":"2026-12-08T15:38:17Z"}
+opa-1    | {"client_addr":"172.31.0.5:59658","level":"info","msg":"Received request.","req_id":7,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:17Z"}
+opa-1    | {"client_addr":"172.31.0.5:59658","level":"info","msg":"Sent response.","req_id":7,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":63.078507,"resp_status":200,"time":"2026-12-08T15:38:17Z"}
+opa-1    | {"client_addr":"172.31.0.5:59664","level":"info","msg":"Received request.","req_id":8,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:17Z"}
+opa-1    | {"client_addr":"172.31.0.5:59664","level":"info","msg":"Sent response.","req_id":8,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":65.252307,"resp_status":200,"time":"2026-12-08T15:38:17Z"}
+opa-1    | {"client_addr":"172.31.0.5:59680","level":"info","msg":"Received request.","req_id":9,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:18Z"}
+opa-1    | {"client_addr":"172.31.0.5:59680","level":"info","msg":"Sent response.","req_id":9,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":60.058306,"resp_status":200,"time":"2026-12-08T15:38:18Z"}
+opa-1    | {"client_addr":"172.31.0.5:59682","level":"info","msg":"Received request.","req_id":10,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:18Z"}
+opa-1    | {"client_addr":"172.31.0.5:59682","level":"info","msg":"Sent response.","req_id":10,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":63.031906,"resp_status":200,"time":"2026-12-08T15:38:18Z"}
+opa-1    | {"client_addr":"172.31.0.5:59692","level":"info","msg":"Received request.","req_id":11,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:19Z"}
+opa-1    | {"client_addr":"172.31.0.5:59692","level":"info","msg":"Sent response.","req_id":11,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":58.563306,"resp_status":200,"time":"2026-12-08T15:38:19Z"}
+opa-1    | {"client_addr":"172.31.0.5:59696","level":"info","msg":"Received request.","req_id":12,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:19Z"}
+opa-1    | {"client_addr":"172.31.0.5:59696","level":"info","msg":"Sent response.","req_id":12,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":66.195207,"resp_status":200,"time":"2026-12-08T15:38:19Z"}
+opa-1    | {"client_addr":"172.31.0.5:59706","level":"info","msg":"Received request.","req_id":13,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:19Z"}
+opa-1    | {"client_addr":"172.31.0.5:59706","level":"info","msg":"Sent response.","req_id":13,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":52.472405,"resp_status":200,"time":"2026-12-08T15:38:19Z"}
+opa-1    | {"client_addr":"172.31.0.5:59718","level":"info","msg":"Received request.","req_id":14,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:20Z"}
+opa-1    | {"client_addr":"172.31.0.5:59718","level":"info","msg":"Sent response.","req_id":14,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":64.955206,"resp_status":200,"time":"2026-12-08T15:38:20Z"}
+opa-1    | {"client_addr":"172.31.0.5:59734","level":"info","msg":"Received request.","req_id":15,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:20Z"}
+opa-1    | {"client_addr":"172.31.0.5:59734","level":"info","msg":"Sent response.","req_id":15,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":56.335202,"resp_status":200,"time":"2026-12-08T15:38:20Z"}
+opa-1    | {"client_addr":"172.31.0.5:59750","level":"info","msg":"Received request.","req_id":16,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:20Z"}
+opa-1    | {"client_addr":"172.31.0.5:59750","level":"info","msg":"Sent response.","req_id":16,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":56.525603,"resp_status":200,"time":"2026-12-08T15:38:20Z"}
+opa-1    | {"client_addr":"172.31.0.5:59766","level":"info","msg":"Received request.","req_id":17,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:21Z"}
+opa-1    | {"client_addr":"172.31.0.5:59766","level":"info","msg":"Sent response.","req_id":17,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":64.730403,"resp_status":200,"time":"2026-12-08T15:38:21Z"}
+opa-1    | {"client_addr":"172.31.0.5:59776","level":"info","msg":"Received request.","req_id":18,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:21Z"}
+opa-1    | {"client_addr":"172.31.0.5:59776","level":"info","msg":"Sent response.","req_id":18,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":51.820103,"resp_status":200,"time":"2026-12-08T15:38:21Z"}
+opa-1    | {"client_addr":"172.31.0.5:59792","level":"info","msg":"Received request.","req_id":19,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:21Z"}
+opa-1    | {"client_addr":"172.31.0.5:59792","level":"info","msg":"Sent response.","req_id":19,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":56.488802,"resp_status":200,"time":"2026-12-08T15:38:21Z"}
+opa-1    | {"client_addr":"172.31.0.5:48534","level":"info","msg":"Received request.","req_id":20,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:22Z"}
+opa-1    | {"client_addr":"172.31.0.5:48534","level":"info","msg":"Sent response.","req_id":20,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":37.820902,"resp_status":200,"time":"2026-12-08T15:38:22Z"}
+opa-1    | {"client_addr":"172.31.0.5:48542","level":"info","msg":"Received request.","req_id":21,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:22Z"}
+opa-1    | {"client_addr":"172.31.0.5:48542","level":"info","msg":"Sent response.","req_id":21,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":30.788901,"resp_status":200,"time":"2026-12-08T15:38:22Z"}
+opa-1    | {"client_addr":"172.31.0.5:48558","level":"info","msg":"Received request.","req_id":22,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:22Z"}
+opa-1    | {"client_addr":"172.31.0.5:48558","level":"info","msg":"Sent response.","req_id":22,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":101.189905,"resp_status":200,"time":"2026-12-08T15:38:22Z"}
+opa-1    | {"client_addr":"172.31.0.5:48560","level":"info","msg":"Received request.","req_id":23,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:23Z"}
+opa-1    | {"client_addr":"172.31.0.5:48560","level":"info","msg":"Sent response.","req_id":23,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":34.904702,"resp_status":200,"time":"2026-12-08T15:38:23Z"}
+opa-1    | {"client_addr":"172.31.0.5:48574","level":"info","msg":"Received request.","req_id":24,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:23Z"}
+opa-1    | {"client_addr":"172.31.0.5:48574","level":"info","msg":"Sent response.","req_id":24,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":82.156404,"resp_status":200,"time":"2026-12-08T15:38:23Z"}
+opa-1    | {"client_addr":"172.31.0.5:48588","level":"info","msg":"Received request.","req_id":25,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:24Z"}
+opa-1    | {"client_addr":"172.31.0.5:48588","level":"info","msg":"Sent response.","req_id":25,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":58.160303,"resp_status":200,"time":"2026-12-08T15:38:24Z"}
+opa-1    | {"client_addr":"172.31.0.5:48592","level":"info","msg":"Received request.","req_id":26,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:24Z"}
+opa-1    | {"client_addr":"172.31.0.5:48592","level":"info","msg":"Sent response.","req_id":26,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":61.800302,"resp_status":200,"time":"2026-12-08T15:38:24Z"}
+opa-1    | {"client_addr":"172.31.0.5:48608","level":"info","msg":"Received request.","req_id":27,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:24Z"}
+opa-1    | {"client_addr":"172.31.0.5:48608","level":"info","msg":"Sent response.","req_id":27,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":32.737301,"resp_status":200,"time":"2026-12-08T15:38:24Z"}
+opa-1    | {"client_addr":"172.31.0.5:48610","level":"info","msg":"Received request.","req_id":28,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:25Z"}
+opa-1    | {"client_addr":"172.31.0.5:48610","level":"info","msg":"Sent response.","req_id":28,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":29.411902,"resp_status":200,"time":"2026-12-08T15:38:25Z"}
+opa-1    | {"client_addr":"172.31.0.5:48620","level":"info","msg":"Received request.","req_id":29,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:25Z"}
+opa-1    | {"client_addr":"172.31.0.5:48620","level":"info","msg":"Sent response.","req_id":29,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":32.406901,"resp_status":200,"time":"2026-12-08T15:38:25Z"}
+opa-1    | {"client_addr":"172.31.0.5:48626","level":"info","msg":"Received request.","req_id":30,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:25Z"}
+opa-1    | {"client_addr":"172.31.0.5:48626","level":"info","msg":"Sent response.","req_id":30,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":30.552002,"resp_status":200,"time":"2026-12-08T15:38:25Z"}
+opa-1    | {"client_addr":"172.31.0.5:48638","level":"info","msg":"Received request.","req_id":31,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:26Z"}
+opa-1    | {"client_addr":"172.31.0.5:48638","level":"info","msg":"Sent response.","req_id":31,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":28.895201,"resp_status":200,"time":"2026-12-08T15:38:26Z"}
+opa-1    | {"client_addr":"172.31.0.5:48654","level":"info","msg":"Received request.","req_id":32,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:26Z"}
+opa-1    | {"client_addr":"172.31.0.5:48654","level":"info","msg":"Sent response.","req_id":32,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":30.080802,"resp_status":200,"time":"2026-12-08T15:38:26Z"}
+opa-1    | {"client_addr":"172.31.0.5:48656","level":"info","msg":"Received request.","req_id":33,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:26Z"}
+opa-1    | {"client_addr":"172.31.0.5:48656","level":"info","msg":"Sent response.","req_id":33,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":29.553201,"resp_status":200,"time":"2026-12-08T15:38:26Z"}
+medir-1  | 10/30 ciclos medidos (E5.1)
+opa-1    | {"client_addr":"172.31.0.5:48664","level":"info","msg":"Received request.","req_id":34,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:26Z"}
+opa-1    | {"client_addr":"172.31.0.5:48664","level":"info","msg":"Sent response.","req_id":34,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":94.272004,"resp_status":200,"time":"2026-12-08T15:38:27Z"}
+opa-1    | {"client_addr":"172.31.0.5:48676","level":"info","msg":"Received request.","req_id":35,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:27Z"}
+opa-1    | {"client_addr":"172.31.0.5:48676","level":"info","msg":"Sent response.","req_id":35,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":50.531802,"resp_status":200,"time":"2026-12-08T15:38:27Z"}
+opa-1    | {"client_addr":"172.31.0.5:48688","level":"info","msg":"Received request.","req_id":36,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:27Z"}
+opa-1    | {"client_addr":"172.31.0.5:48688","level":"info","msg":"Sent response.","req_id":36,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":50.753903,"resp_status":200,"time":"2026-12-08T15:38:27Z"}
+opa-1    | {"client_addr":"172.31.0.5:48698","level":"info","msg":"Received request.","req_id":37,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:28Z"}
+opa-1    | {"client_addr":"172.31.0.5:48698","level":"info","msg":"Sent response.","req_id":37,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":27.065101,"resp_status":200,"time":"2026-12-08T15:38:28Z"}
+opa-1    | {"client_addr":"172.31.0.5:48708","level":"info","msg":"Received request.","req_id":38,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:28Z"}
+opa-1    | {"client_addr":"172.31.0.5:48708","level":"info","msg":"Sent response.","req_id":38,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":107.146704,"resp_status":200,"time":"2026-12-08T15:38:28Z"}
+opa-1    | {"client_addr":"172.31.0.5:48718","level":"info","msg":"Received request.","req_id":39,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:28Z"}
+opa-1    | {"client_addr":"172.31.0.5:48718","level":"info","msg":"Sent response.","req_id":39,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":29.765001,"resp_status":200,"time":"2026-12-08T15:38:28Z"}
+opa-1    | {"client_addr":"172.31.0.5:48720","level":"info","msg":"Received request.","req_id":40,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:28Z"}
+opa-1    | {"client_addr":"172.31.0.5:48720","level":"info","msg":"Sent response.","req_id":40,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":30.406001,"resp_status":200,"time":"2026-12-08T15:38:28Z"}
+opa-1    | {"client_addr":"172.31.0.5:48730","level":"info","msg":"Received request.","req_id":41,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:29Z"}
+opa-1    | {"client_addr":"172.31.0.5:48730","level":"info","msg":"Sent response.","req_id":41,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":124.167704,"resp_status":200,"time":"2026-12-08T15:38:29Z"}
+opa-1    | {"client_addr":"172.31.0.5:48740","level":"info","msg":"Received request.","req_id":42,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:29Z"}
+opa-1    | {"client_addr":"172.31.0.5:48740","level":"info","msg":"Sent response.","req_id":42,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":44.369301,"resp_status":200,"time":"2026-12-08T15:38:29Z"}
+opa-1    | {"client_addr":"172.31.0.5:48750","level":"info","msg":"Received request.","req_id":43,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:29Z"}
+opa-1    | {"client_addr":"172.31.0.5:48750","level":"info","msg":"Sent response.","req_id":43,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":28.060701,"resp_status":200,"time":"2026-12-08T15:38:29Z"}
+opa-1    | {"client_addr":"172.31.0.5:48756","level":"info","msg":"Received request.","req_id":44,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:30Z"}
+opa-1    | {"client_addr":"172.31.0.5:48756","level":"info","msg":"Sent response.","req_id":44,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":97.239003,"resp_status":200,"time":"2026-12-08T15:38:30Z"}
+opa-1    | {"client_addr":"172.31.0.5:48758","level":"info","msg":"Received request.","req_id":45,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:30Z"}
+opa-1    | {"client_addr":"172.31.0.5:48758","level":"info","msg":"Sent response.","req_id":45,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":29.699201,"resp_status":200,"time":"2026-12-08T15:38:30Z"}
+opa-1    | {"client_addr":"172.31.0.5:48772","level":"info","msg":"Received request.","req_id":46,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:30Z"}
+opa-1    | {"client_addr":"172.31.0.5:48772","level":"info","msg":"Sent response.","req_id":46,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":30.453001,"resp_status":200,"time":"2026-12-08T15:38:30Z"}
+opa-1    | {"client_addr":"172.31.0.5:48786","level":"info","msg":"Received request.","req_id":47,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:31Z"}
+opa-1    | {"client_addr":"172.31.0.5:48786","level":"info","msg":"Sent response.","req_id":47,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":196.790106,"resp_status":200,"time":"2026-12-08T15:38:31Z"}
+opa-1    | {"client_addr":"172.31.0.5:48794","level":"info","msg":"Received request.","req_id":48,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:31Z"}
+opa-1    | {"client_addr":"172.31.0.5:48794","level":"info","msg":"Sent response.","req_id":48,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":46.879501,"resp_status":200,"time":"2026-12-08T15:38:31Z"}
+opa-1    | {"client_addr":"172.31.0.5:48808","level":"info","msg":"Received request.","req_id":49,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:32Z"}
+opa-1    | {"client_addr":"172.31.0.5:48808","level":"info","msg":"Sent response.","req_id":49,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":154.895205,"resp_status":200,"time":"2026-12-08T15:38:32Z"}
+opa-1    | {"client_addr":"172.31.0.5:38070","level":"info","msg":"Received request.","req_id":50,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:32Z"}
+opa-1    | {"client_addr":"172.31.0.5:38070","level":"info","msg":"Sent response.","req_id":50,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":29.445501,"resp_status":200,"time":"2026-12-08T15:38:32Z"}
+opa-1    | {"client_addr":"172.31.0.5:38082","level":"info","msg":"Received request.","req_id":51,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:32Z"}
+opa-1    | {"client_addr":"172.31.0.5:38082","level":"info","msg":"Sent response.","req_id":51,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":29.209601,"resp_status":200,"time":"2026-12-08T15:38:32Z"}
+opa-1    | {"client_addr":"172.31.0.5:38098","level":"info","msg":"Received request.","req_id":52,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:32Z"}
+opa-1    | {"client_addr":"172.31.0.5:38098","level":"info","msg":"Sent response.","req_id":52,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":131.710904,"resp_status":200,"time":"2026-12-08T15:38:33Z"}
+opa-1    | {"client_addr":"172.31.0.5:38114","level":"info","msg":"Received request.","req_id":53,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:33Z"}
+opa-1    | {"client_addr":"172.31.0.5:38114","level":"info","msg":"Sent response.","req_id":53,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":27.4497,"resp_status":200,"time":"2026-12-08T15:38:33Z"}
+medir-1  | 20/30 ciclos medidos (E5.1)
+opa-1    | {"client_addr":"172.31.0.5:38128","level":"info","msg":"Received request.","req_id":54,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:33Z"}
+opa-1    | {"client_addr":"172.31.0.5:38128","level":"info","msg":"Sent response.","req_id":54,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":197.124806,"resp_status":200,"time":"2026-12-08T15:38:33Z"}
+opa-1    | {"client_addr":"172.31.0.5:38142","level":"info","msg":"Received request.","req_id":55,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:34Z"}
+opa-1    | {"client_addr":"172.31.0.5:38142","level":"info","msg":"Sent response.","req_id":55,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":29.147601,"resp_status":200,"time":"2026-12-08T15:38:34Z"}
+opa-1    | {"client_addr":"172.31.0.5:38158","level":"info","msg":"Received request.","req_id":56,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:34Z"}
+opa-1    | {"client_addr":"172.31.0.5:38158","level":"info","msg":"Sent response.","req_id":56,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":96.456002,"resp_status":200,"time":"2026-12-08T15:38:34Z"}
+opa-1    | {"client_addr":"172.31.0.5:38162","level":"info","msg":"Received request.","req_id":57,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:34Z"}
+opa-1    | {"client_addr":"172.31.0.5:38162","level":"info","msg":"Sent response.","req_id":57,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":27.836601,"resp_status":200,"time":"2026-12-08T15:38:34Z"}
+opa-1    | {"client_addr":"172.31.0.5:38168","level":"info","msg":"Received request.","req_id":58,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:35Z"}
+opa-1    | {"client_addr":"172.31.0.5:38168","level":"info","msg":"Sent response.","req_id":58,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":92.027103,"resp_status":200,"time":"2026-12-08T15:38:35Z"}
+opa-1    | {"client_addr":"172.31.0.5:38184","level":"info","msg":"Received request.","req_id":59,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:35Z"}
+opa-1    | {"client_addr":"172.31.0.5:38184","level":"info","msg":"Sent response.","req_id":59,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":27.679701,"resp_status":200,"time":"2026-12-08T15:38:35Z"}
+opa-1    | {"client_addr":"172.31.0.5:38194","level":"info","msg":"Received request.","req_id":60,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:35Z"}
+opa-1    | {"client_addr":"172.31.0.5:38194","level":"info","msg":"Sent response.","req_id":60,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":170.185505,"resp_status":200,"time":"2026-12-08T15:38:36Z"}
+opa-1    | {"client_addr":"172.31.0.5:38206","level":"info","msg":"Received request.","req_id":61,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:36Z"}
+opa-1    | {"client_addr":"172.31.0.5:38206","level":"info","msg":"Sent response.","req_id":61,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":27.1521,"resp_status":200,"time":"2026-12-08T15:38:36Z"}
+opa-1    | {"client_addr":"172.31.0.5:38216","level":"info","msg":"Received request.","req_id":62,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:36Z"}
+opa-1    | {"client_addr":"172.31.0.5:38216","level":"info","msg":"Sent response.","req_id":62,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":114.140902,"resp_status":200,"time":"2026-12-08T15:38:36Z"}
+opa-1    | {"client_addr":"172.31.0.5:38218","level":"info","msg":"Received request.","req_id":63,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:37Z"}
+opa-1    | {"client_addr":"172.31.0.5:38218","level":"info","msg":"Sent response.","req_id":63,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":27.9017,"resp_status":200,"time":"2026-12-08T15:38:37Z"}
+opa-1    | {"client_addr":"172.31.0.5:38220","level":"info","msg":"Received request.","req_id":64,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:37Z"}
+opa-1    | {"client_addr":"172.31.0.5:38220","level":"info","msg":"Sent response.","req_id":64,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":102.306102,"resp_status":200,"time":"2026-12-08T15:38:37Z"}
+opa-1    | {"client_addr":"172.31.0.5:38222","level":"info","msg":"Received request.","req_id":65,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:37Z"}
+opa-1    | {"client_addr":"172.31.0.5:38222","level":"info","msg":"Sent response.","req_id":65,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":30.625,"resp_status":200,"time":"2026-12-08T15:38:37Z"}
+opa-1    | {"client_addr":"172.31.0.5:38236","level":"info","msg":"Received request.","req_id":66,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:38Z"}
+opa-1    | {"client_addr":"172.31.0.5:38236","level":"info","msg":"Sent response.","req_id":66,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":99.881702,"resp_status":200,"time":"2026-12-08T15:38:38Z"}
+opa-1    | {"client_addr":"172.31.0.5:38250","level":"info","msg":"Received request.","req_id":67,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:38Z"}
+opa-1    | {"client_addr":"172.31.0.5:38250","level":"info","msg":"Sent response.","req_id":67,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":30.225101,"resp_status":200,"time":"2026-12-08T15:38:38Z"}
+opa-1    | {"client_addr":"172.31.0.5:38254","level":"info","msg":"Received request.","req_id":68,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:38Z"}
+opa-1    | {"client_addr":"172.31.0.5:38254","level":"info","msg":"Sent response.","req_id":68,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":157.805103,"resp_status":200,"time":"2026-12-08T15:38:38Z"}
+opa-1    | {"client_addr":"172.31.0.5:38260","level":"info","msg":"Received request.","req_id":69,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:39Z"}
+opa-1    | {"client_addr":"172.31.0.5:38260","level":"info","msg":"Sent response.","req_id":69,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":29.164301,"resp_status":200,"time":"2026-12-08T15:38:39Z"}
+opa-1    | {"client_addr":"172.31.0.5:38268","level":"info","msg":"Received request.","req_id":70,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:39Z"}
+opa-1    | {"client_addr":"172.31.0.5:38268","level":"info","msg":"Sent response.","req_id":70,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":190.729904,"resp_status":200,"time":"2026-12-08T15:38:39Z"}
+opa-1    | {"client_addr":"172.31.0.5:38270","level":"info","msg":"Received request.","req_id":71,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:40Z"}
+opa-1    | {"client_addr":"172.31.0.5:38270","level":"info","msg":"Sent response.","req_id":71,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":31.2804,"resp_status":200,"time":"2026-12-08T15:38:40Z"}
+opa-1    | {"client_addr":"172.31.0.5:38272","level":"info","msg":"Received request.","req_id":72,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:40Z"}
+opa-1    | {"client_addr":"172.31.0.5:38272","level":"info","msg":"Sent response.","req_id":72,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":199.805904,"resp_status":200,"time":"2026-12-08T15:38:40Z"}
+opa-1    | {"client_addr":"172.31.0.5:38280","level":"info","msg":"Received request.","req_id":73,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:38:40Z"}
+opa-1    | {"client_addr":"172.31.0.5:38280","level":"info","msg":"Sent response.","req_id":73,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":29.211101,"resp_status":200,"time":"2026-12-08T15:38:40Z"}
+mqtt-1   | 1796744321: Client auto-63EE0520-CC2C-54C8-DBA1-A9B24018342B disconnected.
+medir-1  | 30/30 ciclos medidos (E5.1)
+mqtt-1   | 1796744321: Client pact-e51 disconnected.
+opa-1    | {"client_addr":"172.31.0.5:38290","level":"info","msg":"Received request.","req_id":74,"req_method":"GET","req_path":"/v1/status","time":"2026-12-08T15:38:41Z"}
+opa-1    | {"client_addr":"172.31.0.5:38290","level":"info","msg":"Sent response.","req_id":74,"req_method":"GET","req_path":"/v1/status","resp_bytes":73,"resp_duration":0.2331,"resp_status":500,"time":"2026-12-08T15:38:41Z"}
+medir-1  | E5.1 salvo em /resultados/E51-20261208T153841.294344Z
+[Kmedir-1 exited with code 0
+ Compose Stopping Aborting on container exit...
+ Container gdh-e51-3-050-medir-1 Stopping 
+ Container gdh-e51-3-050-medir-1 Stopped 
+ Container gdh-e51-3-050-envoy-1 Stopping 
+ Container gdh-e51-3-050-opa-1 Stopping 
+ Container gdh-e51-3-050-mqtt-1 Stopping 
+envoy-1  | [2026-12-08 15:38:41.651][1][warning][main] [source/server/server.cc:1028] caught ENVOY_SIGTERM
+opa-1    | {"level":"info","msg":"Shutting down...","time":"2026-12-08T15:38:41Z"}
+opa-1    | {"level":"info","msg":"Server shutdown.","time":"2026-12-08T15:38:41Z"}
+opa-1    | {"level":"info","msg":"Listener exited.","time":"2026-12-08T15:38:41Z"}
+mqtt-1   | 1796744321: mosquitto version 2.0.22 terminating
+ Container gdh-e51-3-050-envoy-1 Stopped 
+[Kenvoy-1 exited with code 0
+ Container gdh-e51-3-050-opa-1 Stopped 
+[Kopa-1 exited with code 0
+ Container gdh-e51-3-050-mqtt-1 Stopped 
+[Kmqtt-1 exited with code 0
+ Container gdh-e51-3-050-medir-1 Stopping 
+ Container gdh-e51-3-050-medir-1 Stopped 
+ Container gdh-e51-3-050-medir-1 Removing 
+ Container gdh-e51-3-050-medir-1 Removed 
+ Container gdh-e51-3-050-mqtt-1 Stopping 
+ Container gdh-e51-3-050-envoy-1 Stopping 
+ Container gdh-e51-3-050-opa-1 Stopping 
+ Container gdh-e51-3-050-mqtt-1 Stopped 
+ Container gdh-e51-3-050-mqtt-1 Removing 
+ Container gdh-e51-3-050-envoy-1 Stopped 
+ Container gdh-e51-3-050-envoy-1 Removing 
+ Container gdh-e51-3-050-opa-1 Stopped 
+ Container gdh-e51-3-050-opa-1 Removing 
+ Container gdh-e51-3-050-envoy-1 Removed 
+ Container gdh-e51-3-050-mqtt-1 Removed 
+ Container gdh-e51-3-050-opa-1 Removed 
+ Network gdh-e51-3-050_default Removing 
+ Network gdh-e51-3-050_default Removed 

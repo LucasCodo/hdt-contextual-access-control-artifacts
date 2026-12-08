@@ -1,0 +1,14 @@
+{
+  "maquina": "i7-9750H local",
+  "processador": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
+  "sistema_host": "Windows-11-10.0.26300-SP0",
+  "docker": {
+    "cpus": 12,
+    "memoria_bytes": 8240377856,
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "sistema": "Docker Desktop",
+    "versao": "29.9.3"
+  },
+  "compose": "5.7.0",
+  "inicio_utc": "2026-11-17T14:29:43.389132+00:00"
+}

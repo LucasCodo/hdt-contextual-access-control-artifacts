@@ -1,0 +1,35 @@
+services:
+  mqtt:
+    image: hdt-mosquitto-opa:dev
+    pull_policy: never
+    entrypoint: [mosquitto, -c, /ensaio/mosquitto.conf]
+    volumes:
+      - ./mosquitto.conf:/ensaio/mosquitto.conf:ro
+  opa:
+    image: hdt-local-opa:dev
+    pull_policy: never
+    entrypoint: [/usr/local/bin/opa]
+    command: [run, --server, --addr=0.0.0.0:8181, --config-file=/ensaio/opa.yaml]
+    volumes:
+      - ./opa.yaml:/ensaio/opa.yaml:ro
+  envoy:
+    image: envoyproxy/envoy:v1.40-latest
+    pull_policy: never
+    command: [-c, /ensaio/envoy.yaml, --log-level, warning]
+    volumes:
+      - ./envoy.yaml:/ensaio/envoy.yaml:ro
+  medir:
+    image: hdt-local-pact:dev
+    pull_policy: never
+    entrypoint: [python, -B, /ensaio/medir.py]
+    environment:
+      PYTHONPATH: /app
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - ./medir.py:/ensaio/medir.py:ro
+      - ../resultados:/resultados
+    depends_on: [mqtt, opa, envoy]
+
+networks:
+  default:
+    internal: true

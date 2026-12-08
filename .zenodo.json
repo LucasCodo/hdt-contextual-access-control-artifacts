@@ -1,0 +1,29 @@
+{
+  "title": "Artefatos Experimentais: Um Modelo de Controle de Acesso Contextual para Gêmeos Digitais Humanos em Saúde Laboral e Mental",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Silva, Lucas Santos",
+      "affiliation": "Universidade Federal do Maranhão (UFMA)"
+    },
+    {
+      "name": "Ribeiro Filho, José Daniel Pereira",
+      "affiliation": "Universidade Federal do Maranhão (UFMA)"
+    },
+    {
+      "name": "Silva, Francisco José da Silva e",
+      "affiliation": "Universidade Federal do Maranhão (UFMA)"
+    }
+  ],
+  "keywords": [
+    "human digital twin",
+    "access control",
+    "open policy agent",
+    "rego",
+    "occupational health",
+    "contextual authorization"
+  ],
+  "description": "<p>Artefatos experimentais completos (<strong>E1–E6</strong>) do artigo <em>\"Um Modelo de Controle de Acesso Contextual para Gêmeos Digitais Humanos em Saúde Laboral e Mental\"</em>.</p><ul><li><strong>E1–E4</strong> (<code>executar.py</code>, <code>casos.py</code>, <code>politica_alice.rego</code>): conformidade das 38 regras basais, reavaliação temporal, reconfiguração organizacional, revogação de consentimento e ciclo de eventos (511 casos).</li><li><strong>E5</strong> (<code>latencia/</code>): medição ponta a ponta em contêineres (Mosquitto, OPA, Envoy e gestor de políticas) sob cotas de 0,25, 0,50 e 1,00 vCPU. O arquivo complementar com as imagens Docker <code>linux/amd64</code> (<code>imagens-docker-e5-linux-amd64.tar.gz</code>) encontra-se anexado como asset na release correspondente do GitHub.</li><li><strong>E6</strong> (<code>bnf/</code>): gramática BNF em inglês, compilador/validador estático para Rego v1, 15 casos malformados, expiração <code>EVENT ... FOR</code> e ablação causal nos três eixos.</li><li><strong>Resultados arquivados</strong> (<code>resultados/</code>): saídas CSV/JSON, hashes SHA-256 e gráficos vetoriais citados no manuscrito.</li></ul>"
+}

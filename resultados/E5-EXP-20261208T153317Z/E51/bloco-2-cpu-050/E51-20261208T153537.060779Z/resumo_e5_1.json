@@ -1,0 +1,81 @@
+{
+  "executado_em_utc": "2026-12-08T15:35:37.060779+00:00",
+  "plataforma": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "opa": null,
+  "ciclos": 30,
+  "ciclos_de_aquecimento": 5,
+  "pausa_entre_sondagens_ms": 5.0,
+  "sha256": {
+    "e5_1_breakdown.py": "3ff1ca9ea58fd18f876efeef1c405fff19f6d8b4862a96afb6109c3964439cb5",
+    "runtime.py": "2d5e92a22d29eb13799723b2138832f36c1aa74f36294dd50bc90d22b741b2c9"
+  },
+  "transicoes": {
+    "ativacao": {
+      "transicoes": 30,
+      "delta_mqtt_ms": {
+        "min": 21.534597,
+        "mediana": 65.865654,
+        "p95": 98.456602,
+        "max": 99.355902
+      },
+      "delta_gestor_ms": {
+        "min": 8.515201,
+        "mediana": 10.917349,
+        "p95": 15.687997,
+        "max": 63.897302
+      },
+      "delta_opa_ms": {
+        "min": 46.295603,
+        "mediana": 57.127551,
+        "p95": 139.324281,
+        "max": 267.420306
+      },
+      "delta_gw_ms": {
+        "min": 6.963299,
+        "mediana": 9.531749000000001,
+        "p95": 58.492501,
+        "max": 80.574502
+      },
+      "total_ms": {
+        "min": 105.436286,
+        "mediana": 150.011056,
+        "p95": 255.735205,
+        "max": 442.59971
+      }
+    },
+    "revogacao": {
+      "transicoes": 30,
+      "delta_mqtt_ms": {
+        "min": 8.711799,
+        "mediana": 57.7966525,
+        "p95": 89.081002,
+        "max": 96.571606
+      },
+      "delta_gestor_ms": {
+        "min": 7.7646,
+        "mediana": 9.12885,
+        "p95": 11.515299,
+        "max": 11.7417
+      },
+      "delta_opa_ms": {
+        "min": 43.986901,
+        "mediana": 52.9714515,
+        "p95": 292.089417,
+        "max": 320.596057
+      },
+      "delta_gw_ms": {
+        "min": 6.875399,
+        "mediana": 23.738498999999997,
+        "p95": 42.187995,
+        "max": 61.782301
+      },
+      "total_ms": {
+        "min": 78.675101,
+        "mediana": 146.9377805,
+        "p95": 346.87842,
+        "max": 447.15554
+      }
+    }
+  }
+}

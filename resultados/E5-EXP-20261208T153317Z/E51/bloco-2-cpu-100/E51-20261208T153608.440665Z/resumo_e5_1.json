@@ -1,0 +1,81 @@
+{
+  "executado_em_utc": "2026-12-08T15:36:08.440665+00:00",
+  "plataforma": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "opa": null,
+  "ciclos": 30,
+  "ciclos_de_aquecimento": 5,
+  "pausa_entre_sondagens_ms": 5.0,
+  "sha256": {
+    "e5_1_breakdown.py": "3ff1ca9ea58fd18f876efeef1c405fff19f6d8b4862a96afb6109c3964439cb5",
+    "runtime.py": "2d5e92a22d29eb13799723b2138832f36c1aa74f36294dd50bc90d22b741b2c9"
+  },
+  "transicoes": {
+    "ativacao": {
+      "transicoes": 30,
+      "delta_mqtt_ms": {
+        "min": 9.4493,
+        "mediana": 48.751998,
+        "p95": 99.8111,
+        "max": 100.176591
+      },
+      "delta_gestor_ms": {
+        "min": 7.7747,
+        "mediana": 9.7385,
+        "p95": 14.110198,
+        "max": 15.4911
+      },
+      "delta_opa_ms": {
+        "min": 45.0706,
+        "mediana": 66.66489849999999,
+        "p95": 99.2056,
+        "max": 110.489689
+      },
+      "delta_gw_ms": {
+        "min": 6.432799,
+        "mediana": 9.7691995,
+        "p95": 15.8895,
+        "max": 40.300499
+      },
+      "total_ms": {
+        "min": 85.022591,
+        "mediana": 139.794744,
+        "p95": 231.164578,
+        "max": 234.380291
+      }
+    },
+    "revogacao": {
+      "transicoes": 30,
+      "delta_mqtt_ms": {
+        "min": 10.858799,
+        "mediana": 53.4437975,
+        "p95": 99.408896,
+        "max": 99.897096
+      },
+      "delta_gestor_ms": {
+        "min": 8.2123,
+        "mediana": 9.432348999999999,
+        "p95": 11.9637,
+        "max": 13.1079
+      },
+      "delta_opa_ms": {
+        "min": 45.410995,
+        "mediana": 47.756097499999996,
+        "p95": 67.509793,
+        "max": 86.5364
+      },
+      "delta_gw_ms": {
+        "min": 7.1666,
+        "mediana": 28.156100000000002,
+        "p95": 42.1491,
+        "max": 42.226
+      },
+      "total_ms": {
+        "min": 75.608193,
+        "mediana": 142.8560935,
+        "p95": 186.592292,
+        "max": 195.183392
+      }
+    }
+  }
+}

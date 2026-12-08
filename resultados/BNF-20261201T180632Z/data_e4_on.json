@@ -1,0 +1,24 @@
+{
+  "organization": {
+    "unit_graph": {
+      "U3": [
+        "U2"
+      ],
+      "U2": [
+        "U1"
+      ],
+      "U4": [
+        "U1"
+      ],
+      "U5": [
+        "U3"
+      ],
+      "U1": []
+    }
+  },
+  "active_episodes": [
+    "ALERTA_ALTERACOES_ESTRESSE"
+  ],
+  "active_event_windows": {},
+  "active_event_latches": {}
+}

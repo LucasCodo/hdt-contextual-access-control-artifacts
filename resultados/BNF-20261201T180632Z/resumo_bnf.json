@@ -1,0 +1,225 @@
+{
+  "executed_at_utc": "2026-12-01T18:06:41.079872+00:00",
+  "python": "3.12.10",
+  "opa": "Version: 1.21.2\nBuild Commit: 3f7474e6b3c631821d8aac25ca444f7e75a56483-dirty\nBuild Timestamp: 2026-10-12T13:42:18Z\nBuild Hostname: \nGo Version: go1.27.2\nPlatform: windows/amd64\nRego Version: v1\nWebAssembly: available",
+  "policy_bnf_sha256": "6e62177cfd0e33b71f8a10ca7beccb296810a0b103b181caa31b15171810fabc",
+  "valid_rules_compiled": 41,
+  "malformed_rejected": 15,
+  "malformed_total": 15,
+  "malformed_results": [
+    {
+      "id": "M01_negation",
+      "expected_code": "E_FORBIDDEN_NEGATION",
+      "observed_code": "E_FORBIDDEN_NEGATION",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M02_missing_allow",
+      "expected_code": "E_SYNTAX",
+      "observed_code": "E_SYNTAX",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M03_missing_semicolon",
+      "expected_code": "E_SYNTAX",
+      "observed_code": "E_SYNTAX",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M04_bad_operator",
+      "expected_code": "E_SYNTAX",
+      "observed_code": "E_SYNTAX",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M05_empty_if",
+      "expected_code": "E_SYNTAX",
+      "observed_code": "E_SYNTAX",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M06_duplicate_id",
+      "expected_code": "E_DUPLICATE_RULE_ID",
+      "observed_code": "E_DUPLICATE_RULE_ID",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M07_unknown_object",
+      "expected_code": "E_UNKNOWN_OBJECT",
+      "observed_code": "E_UNKNOWN_OBJECT",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M08_mqtt_on_http",
+      "expected_code": "E_ACTION_INCOMPATIBLE",
+      "observed_code": "E_ACTION_INCOMPATIBLE",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M09_http_on_mqtt",
+      "expected_code": "E_ACTION_INCOMPATIBLE",
+      "observed_code": "E_ACTION_INCOMPATIBLE",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M10_unknown_unit",
+      "expected_code": "E_UNKNOWN_UNIT",
+      "observed_code": "E_UNKNOWN_UNIT",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M11_inverted_window",
+      "expected_code": "E_INVALID_WINDOW",
+      "observed_code": "E_INVALID_WINDOW",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M12_bad_timestamp",
+      "expected_code": "E_INVALID_WINDOW",
+      "observed_code": "E_INVALID_WINDOW",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M13_zero_ttl",
+      "expected_code": "E_INVALID_LIFECYCLE",
+      "observed_code": "E_INVALID_LIFECYCLE",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M14_same_until",
+      "expected_code": "E_INVALID_LIFECYCLE",
+      "observed_code": "E_INVALID_LIFECYCLE",
+      "rejected": true,
+      "ok": true
+    },
+    {
+      "id": "M15_unknown_field",
+      "expected_code": "E_UNKNOWN_FIELD",
+      "observed_code": "E_UNKNOWN_FIELD",
+      "rejected": true,
+      "ok": true
+    }
+  ],
+  "equivalence_511": {
+    "cases": 511,
+    "expected_allow": 164,
+    "expected_deny": 347,
+    "decisions_ok": 511,
+    "rules_ok": 511,
+    "ai": 0,
+    "ni": 0
+  },
+  "ttl_window_check": {
+    "cases": 4,
+    "expected_allow": 2,
+    "expected_deny": 2,
+    "decisions_ok": 4,
+    "rules_ok": 4,
+    "ai": 0,
+    "ni": 0
+  },
+  "ablations_3_axes": {
+    "axis1a_operational_time": {
+      "full": {
+        "cases": 24,
+        "expected_allow": 21,
+        "expected_deny": 3,
+        "decisions_ok": 24,
+        "rules_ok": 24,
+        "ai": 0,
+        "ni": 0
+      },
+      "ablated": {
+        "cases": 24,
+        "expected_allow": 21,
+        "expected_deny": 3,
+        "decisions_ok": 21,
+        "rules_ok": 21,
+        "ai": 3,
+        "ni": 0
+      }
+    },
+    "axis1b_operational_scope": {
+      "full": {
+        "cases": 12,
+        "expected_allow": 7,
+        "expected_deny": 5,
+        "decisions_ok": 12,
+        "rules_ok": 12,
+        "ai": 0,
+        "ni": 0
+      },
+      "ablated": {
+        "cases": 12,
+        "expected_allow": 7,
+        "expected_deny": 5,
+        "decisions_ok": 8,
+        "rules_ok": 8,
+        "ai": 4,
+        "ni": 0
+      }
+    },
+    "axis2_active_consent": {
+      "full": {
+        "cases": 12,
+        "expected_allow": 9,
+        "expected_deny": 3,
+        "decisions_ok": 12,
+        "rules_ok": 12,
+        "ai": 0,
+        "ni": 0
+      },
+      "ablated": {
+        "cases": 12,
+        "expected_allow": 9,
+        "expected_deny": 3,
+        "decisions_ok": 9,
+        "rules_ok": 9,
+        "ai": 3,
+        "ni": 0
+      }
+    },
+    "axis3_clinical_state": {
+      "full": {
+        "cases": 99,
+        "expected_allow": 60,
+        "expected_deny": 39,
+        "decisions_ok": 99,
+        "rules_ok": 99,
+        "ai": 0,
+        "ni": 0
+      },
+      "static_restrictive": {
+        "cases": 99,
+        "expected_allow": 60,
+        "expected_deny": 39,
+        "decisions_ok": 94,
+        "rules_ok": 94,
+        "ai": 0,
+        "ni": 5
+      },
+      "static_permissive": {
+        "cases": 99,
+        "expected_allow": 60,
+        "expected_deny": 39,
+        "decisions_ok": 93,
+        "rules_ok": 93,
+        "ai": 6,
+        "ni": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,536 @@
+﻿id,experimento,variante,descricao,sujeito,objeto,acao,instante_avaliado,esperado,observado,regras_esperadas,regras_observadas,decisao_correta,regras_corretas
+E1-O1-GET-alice,E1,vigente,alice solicita GET sobre O1,alice,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O1-GET-bob,E1,vigente,bob solicita GET sobre O1,bob,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E1-O1-GET-carol,E1,vigente,carol solicita GET sobre O1,carol,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E1-O1-GET-frank,E1,vigente,frank solicita GET sobre O1,frank,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R35,R35,True,True
+E1-O1-GET-eve,E1,vigente,eve solicita GET sobre O1,eve,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O1-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O1,celular-alice,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O1-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O1,mobilidade-alice,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O1-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O1,rtda-alice,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O1-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O1,persistencia-alice,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O2-GET-alice,E1,vigente,alice solicita GET sobre O2,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O2-GET-bob,E1,vigente,bob solicita GET sobre O2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E1-O2-GET-carol,E1,vigente,carol solicita GET sobre O2,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O2-GET-frank,E1,vigente,frank solicita GET sobre O2,frank,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R36,R36,True,True
+E1-O2-GET-eve,E1,vigente,eve solicita GET sobre O2,eve,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O2-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O2,celular-alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O2-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O2,mobilidade-alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O2-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O2,rtda-alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O2-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O2,persistencia-alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O4-GET-alice,E1,vigente,alice solicita GET sobre O4,alice,/api/v1/health-classifications/latest/{typeServiceName},GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O4-GET-bob,E1,vigente,bob solicita GET sobre O4,bob,/api/v1/health-classifications/latest/{typeServiceName},GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R04,R04,True,True
+E1-O4-GET-carol,E1,vigente,carol solicita GET sobre O4,carol,/api/v1/health-classifications/latest/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O4-GET-frank,E1,vigente,frank solicita GET sobre O4,frank,/api/v1/health-classifications/latest/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O4-GET-eve,E1,vigente,eve solicita GET sobre O4,eve,/api/v1/health-classifications/latest/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O4-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O4,celular-alice,/api/v1/health-classifications/latest/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O4-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O4,mobilidade-alice,/api/v1/health-classifications/latest/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O4-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O4,rtda-alice,/api/v1/health-classifications/latest/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O4-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O4,persistencia-alice,/api/v1/health-classifications/latest/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O7-GET-alice,E1,vigente,alice solicita GET sobre O7,alice,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O7-GET-bob,E1,vigente,bob solicita GET sobre O7,bob,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R05,R05,True,True
+E1-O7-GET-carol,E1,vigente,carol solicita GET sobre O7,carol,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O7-GET-frank,E1,vigente,frank solicita GET sobre O7,frank,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R37,R37,True,True
+E1-O7-GET-eve,E1,vigente,eve solicita GET sobre O7,eve,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O7-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O7,celular-alice,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O7-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O7,mobilidade-alice,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O7-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O7,rtda-alice,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O7-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O7,persistencia-alice,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O11-GET-alice,E1,vigente,alice solicita GET sobre O11,alice,/api/v1/sensor-measurements/service/{typeServiceName},GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O11-GET-bob,E1,vigente,bob solicita GET sobre O11,bob,/api/v1/sensor-measurements/service/{typeServiceName},GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R06,R06,True,True
+E1-O11-GET-carol,E1,vigente,carol solicita GET sobre O11,carol,/api/v1/sensor-measurements/service/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O11-GET-frank,E1,vigente,frank solicita GET sobre O11,frank,/api/v1/sensor-measurements/service/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O11-GET-eve,E1,vigente,eve solicita GET sobre O11,eve,/api/v1/sensor-measurements/service/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O11-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O11,celular-alice,/api/v1/sensor-measurements/service/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O11-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O11,mobilidade-alice,/api/v1/sensor-measurements/service/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O11-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O11,rtda-alice,/api/v1/sensor-measurements/service/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O11-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O11,persistencia-alice,/api/v1/sensor-measurements/service/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O12-GET-alice,E1,vigente,alice solicita GET sobre O12,alice,/api/v1/sensor-measurements/service/{typeServiceName}/paged,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O12-GET-bob,E1,vigente,bob solicita GET sobre O12,bob,/api/v1/sensor-measurements/service/{typeServiceName}/paged,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R07,R07,True,True
+E1-O12-GET-carol,E1,vigente,carol solicita GET sobre O12,carol,/api/v1/sensor-measurements/service/{typeServiceName}/paged,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O12-GET-frank,E1,vigente,frank solicita GET sobre O12,frank,/api/v1/sensor-measurements/service/{typeServiceName}/paged,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O12-GET-eve,E1,vigente,eve solicita GET sobre O12,eve,/api/v1/sensor-measurements/service/{typeServiceName}/paged,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O12-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O12,celular-alice,/api/v1/sensor-measurements/service/{typeServiceName}/paged,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O12-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O12,mobilidade-alice,/api/v1/sensor-measurements/service/{typeServiceName}/paged,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O12-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O12,rtda-alice,/api/v1/sensor-measurements/service/{typeServiceName}/paged,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O12-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O12,persistencia-alice,/api/v1/sensor-measurements/service/{typeServiceName}/paged,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O13-GET-alice,E1,vigente,alice solicita GET sobre O13,alice,/api/v1/sensor-measurements/service/{typeServiceName}/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O13-GET-bob,E1,vigente,bob solicita GET sobre O13,bob,/api/v1/sensor-measurements/service/{typeServiceName}/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R08,R08,True,True
+E1-O13-GET-carol,E1,vigente,carol solicita GET sobre O13,carol,/api/v1/sensor-measurements/service/{typeServiceName}/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O13-GET-frank,E1,vigente,frank solicita GET sobre O13,frank,/api/v1/sensor-measurements/service/{typeServiceName}/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O13-GET-eve,E1,vigente,eve solicita GET sobre O13,eve,/api/v1/sensor-measurements/service/{typeServiceName}/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O13-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O13,celular-alice,/api/v1/sensor-measurements/service/{typeServiceName}/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O13-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O13,mobilidade-alice,/api/v1/sensor-measurements/service/{typeServiceName}/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O13-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O13,rtda-alice,/api/v1/sensor-measurements/service/{typeServiceName}/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O13-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O13,persistencia-alice,/api/v1/sensor-measurements/service/{typeServiceName}/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O14-GET-alice,E1,vigente,alice solicita GET sobre O14,alice,/api/v1/health-classifications/type-service-and-time,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O14-GET-bob,E1,vigente,bob solicita GET sobre O14,bob,/api/v1/health-classifications/type-service-and-time,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R09,R09,True,True
+E1-O14-GET-carol,E1,vigente,carol solicita GET sobre O14,carol,/api/v1/health-classifications/type-service-and-time,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O14-GET-frank,E1,vigente,frank solicita GET sobre O14,frank,/api/v1/health-classifications/type-service-and-time,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O14-GET-eve,E1,vigente,eve solicita GET sobre O14,eve,/api/v1/health-classifications/type-service-and-time,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O14-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O14,celular-alice,/api/v1/health-classifications/type-service-and-time,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O14-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O14,mobilidade-alice,/api/v1/health-classifications/type-service-and-time,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O14-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O14,rtda-alice,/api/v1/health-classifications/type-service-and-time,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O14-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O14,persistencia-alice,/api/v1/health-classifications/type-service-and-time,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O15-GET-alice,E1,vigente,alice solicita GET sobre O15,alice,/api/v1/health-classifications/latest-optimized/{typeServiceName},GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O15-GET-bob,E1,vigente,bob solicita GET sobre O15,bob,/api/v1/health-classifications/latest-optimized/{typeServiceName},GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R10,R10,True,True
+E1-O15-GET-carol,E1,vigente,carol solicita GET sobre O15,carol,/api/v1/health-classifications/latest-optimized/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O15-GET-frank,E1,vigente,frank solicita GET sobre O15,frank,/api/v1/health-classifications/latest-optimized/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O15-GET-eve,E1,vigente,eve solicita GET sobre O15,eve,/api/v1/health-classifications/latest-optimized/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O15-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O15,celular-alice,/api/v1/health-classifications/latest-optimized/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O15-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O15,mobilidade-alice,/api/v1/health-classifications/latest-optimized/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O15-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O15,rtda-alice,/api/v1/health-classifications/latest-optimized/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O15-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O15,persistencia-alice,/api/v1/health-classifications/latest-optimized/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O16-GET-alice,E1,vigente,alice solicita GET sobre O16,alice,/api/v1/health-classifications/latest20/{typeServiceName},GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O16-GET-bob,E1,vigente,bob solicita GET sobre O16,bob,/api/v1/health-classifications/latest20/{typeServiceName},GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R11,R11,True,True
+E1-O16-GET-carol,E1,vigente,carol solicita GET sobre O16,carol,/api/v1/health-classifications/latest20/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O16-GET-frank,E1,vigente,frank solicita GET sobre O16,frank,/api/v1/health-classifications/latest20/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O16-GET-eve,E1,vigente,eve solicita GET sobre O16,eve,/api/v1/health-classifications/latest20/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O16-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O16,celular-alice,/api/v1/health-classifications/latest20/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O16-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O16,mobilidade-alice,/api/v1/health-classifications/latest20/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O16-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O16,rtda-alice,/api/v1/health-classifications/latest20/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O16-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O16,persistencia-alice,/api/v1/health-classifications/latest20/{typeServiceName},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O17-GET-alice,E1,vigente,alice solicita GET sobre O17,alice,/api/v1/health-classifications/page-by-type-service,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O17-GET-bob,E1,vigente,bob solicita GET sobre O17,bob,/api/v1/health-classifications/page-by-type-service,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R12,R12,True,True
+E1-O17-GET-carol,E1,vigente,carol solicita GET sobre O17,carol,/api/v1/health-classifications/page-by-type-service,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O17-GET-frank,E1,vigente,frank solicita GET sobre O17,frank,/api/v1/health-classifications/page-by-type-service,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O17-GET-eve,E1,vigente,eve solicita GET sobre O17,eve,/api/v1/health-classifications/page-by-type-service,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O17-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O17,celular-alice,/api/v1/health-classifications/page-by-type-service,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O17-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O17,mobilidade-alice,/api/v1/health-classifications/page-by-type-service,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O17-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O17,rtda-alice,/api/v1/health-classifications/page-by-type-service,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O17-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O17,persistencia-alice,/api/v1/health-classifications/page-by-type-service,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O18-GET-alice,E1,vigente,alice solicita GET sobre O18,alice,/api/v1/health-classifications/latest-classification,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O18-GET-bob,E1,vigente,bob solicita GET sobre O18,bob,/api/v1/health-classifications/latest-classification,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R13,R13,True,True
+E1-O18-GET-carol,E1,vigente,carol solicita GET sobre O18,carol,/api/v1/health-classifications/latest-classification,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O18-GET-frank,E1,vigente,frank solicita GET sobre O18,frank,/api/v1/health-classifications/latest-classification,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O18-GET-eve,E1,vigente,eve solicita GET sobre O18,eve,/api/v1/health-classifications/latest-classification,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O18-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O18,celular-alice,/api/v1/health-classifications/latest-classification,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O18-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O18,mobilidade-alice,/api/v1/health-classifications/latest-classification,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O18-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O18,rtda-alice,/api/v1/health-classifications/latest-classification,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O18-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O18,persistencia-alice,/api/v1/health-classifications/latest-classification,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O24-GET-alice,E1,vigente,alice solicita GET sobre O24,alice,/api/v1/bioimpedance/{codigo},GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O24-GET-bob,E1,vigente,bob solicita GET sobre O24,bob,/api/v1/bioimpedance/{codigo},GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R14,R14,True,True
+E1-O24-GET-carol,E1,vigente,carol solicita GET sobre O24,carol,/api/v1/bioimpedance/{codigo},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O24-GET-frank,E1,vigente,frank solicita GET sobre O24,frank,/api/v1/bioimpedance/{codigo},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O24-GET-eve,E1,vigente,eve solicita GET sobre O24,eve,/api/v1/bioimpedance/{codigo},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O24-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O24,celular-alice,/api/v1/bioimpedance/{codigo},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O24-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O24,mobilidade-alice,/api/v1/bioimpedance/{codigo},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O24-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O24,rtda-alice,/api/v1/bioimpedance/{codigo},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O24-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O24,persistencia-alice,/api/v1/bioimpedance/{codigo},GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O25-GET-alice,E1,vigente,alice solicita GET sobre O25,alice,/api/v1/bioimpedance,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O25-GET-bob,E1,vigente,bob solicita GET sobre O25,bob,/api/v1/bioimpedance,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R15,R15,True,True
+E1-O25-GET-carol,E1,vigente,carol solicita GET sobre O25,carol,/api/v1/bioimpedance,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O25-GET-frank,E1,vigente,frank solicita GET sobre O25,frank,/api/v1/bioimpedance,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O25-GET-eve,E1,vigente,eve solicita GET sobre O25,eve,/api/v1/bioimpedance,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O25-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O25,celular-alice,/api/v1/bioimpedance,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O25-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O25,mobilidade-alice,/api/v1/bioimpedance,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O25-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O25,rtda-alice,/api/v1/bioimpedance,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O25-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O25,persistencia-alice,/api/v1/bioimpedance,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O26-GET-alice,E1,vigente,alice solicita GET sobre O26,alice,/api/v1/bioimpedance/date-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O26-GET-bob,E1,vigente,bob solicita GET sobre O26,bob,/api/v1/bioimpedance/date-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R16,R16,True,True
+E1-O26-GET-carol,E1,vigente,carol solicita GET sobre O26,carol,/api/v1/bioimpedance/date-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O26-GET-frank,E1,vigente,frank solicita GET sobre O26,frank,/api/v1/bioimpedance/date-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O26-GET-eve,E1,vigente,eve solicita GET sobre O26,eve,/api/v1/bioimpedance/date-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O26-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O26,celular-alice,/api/v1/bioimpedance/date-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O26-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O26,mobilidade-alice,/api/v1/bioimpedance/date-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O26-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O26,rtda-alice,/api/v1/bioimpedance/date-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O26-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O26,persistencia-alice,/api/v1/bioimpedance/date-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O27-GET-alice,E1,vigente,alice solicita GET sobre O27,alice,/api/v1/bioimpedance/count,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O27-GET-bob,E1,vigente,bob solicita GET sobre O27,bob,/api/v1/bioimpedance/count,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R17,R17,True,True
+E1-O27-GET-carol,E1,vigente,carol solicita GET sobre O27,carol,/api/v1/bioimpedance/count,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O27-GET-frank,E1,vigente,frank solicita GET sobre O27,frank,/api/v1/bioimpedance/count,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O27-GET-eve,E1,vigente,eve solicita GET sobre O27,eve,/api/v1/bioimpedance/count,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O27-GET-celular-alice,E1,vigente,celular-alice solicita GET sobre O27,celular-alice,/api/v1/bioimpedance/count,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O27-GET-mobilidade-alice,E1,vigente,mobilidade-alice solicita GET sobre O27,mobilidade-alice,/api/v1/bioimpedance/count,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O27-GET-rtda-alice,E1,vigente,rtda-alice solicita GET sobre O27,rtda-alice,/api/v1/bioimpedance/count,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O27-GET-persistencia-alice,E1,vigente,persistencia-alice solicita GET sobre O27,persistencia-alice,/api/v1/bioimpedance/count,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O3-POST-alice,E1,vigente,alice solicita POST sobre O3,alice,/api/v1/bioimpedance,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O3-POST-bob,E1,vigente,bob solicita POST sobre O3,bob,/api/v1/bioimpedance,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O3-POST-carol,E1,vigente,carol solicita POST sobre O3,carol,/api/v1/bioimpedance,POST,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R03,R03,True,True
+E1-O3-POST-frank,E1,vigente,frank solicita POST sobre O3,frank,/api/v1/bioimpedance,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O3-POST-eve,E1,vigente,eve solicita POST sobre O3,eve,/api/v1/bioimpedance,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O3-POST-celular-alice,E1,vigente,celular-alice solicita POST sobre O3,celular-alice,/api/v1/bioimpedance,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O3-POST-mobilidade-alice,E1,vigente,mobilidade-alice solicita POST sobre O3,mobilidade-alice,/api/v1/bioimpedance,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O3-POST-rtda-alice,E1,vigente,rtda-alice solicita POST sobre O3,rtda-alice,/api/v1/bioimpedance,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O3-POST-persistencia-alice,E1,vigente,persistencia-alice solicita POST sobre O3,persistencia-alice,/api/v1/bioimpedance,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-PUBLICAR-alice,E1,vigente,alice solicita PUBLICAR sobre O41,alice,mhub/hdt/hdt-alice/locationUpdate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-PUBLICAR-bob,E1,vigente,bob solicita PUBLICAR sobre O41,bob,mhub/hdt/hdt-alice/locationUpdate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-PUBLICAR-carol,E1,vigente,carol solicita PUBLICAR sobre O41,carol,mhub/hdt/hdt-alice/locationUpdate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-PUBLICAR-frank,E1,vigente,frank solicita PUBLICAR sobre O41,frank,mhub/hdt/hdt-alice/locationUpdate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-PUBLICAR-eve,E1,vigente,eve solicita PUBLICAR sobre O41,eve,mhub/hdt/hdt-alice/locationUpdate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-PUBLICAR-celular-alice,E1,vigente,celular-alice solicita PUBLICAR sobre O41,celular-alice,mhub/hdt/hdt-alice/locationUpdate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R18,R18,True,True
+E1-O41-PUBLICAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita PUBLICAR sobre O41,mobilidade-alice,mhub/hdt/hdt-alice/locationUpdate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-PUBLICAR-rtda-alice,E1,vigente,rtda-alice solicita PUBLICAR sobre O41,rtda-alice,mhub/hdt/hdt-alice/locationUpdate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-PUBLICAR-persistencia-alice,E1,vigente,persistencia-alice solicita PUBLICAR sobre O41,persistencia-alice,mhub/hdt/hdt-alice/locationUpdate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-ASSINAR-alice,E1,vigente,alice solicita ASSINAR sobre O41,alice,mhub/hdt/hdt-alice/locationUpdate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O41-ASSINAR-bob,E1,vigente,bob solicita ASSINAR sobre O41,bob,mhub/hdt/hdt-alice/locationUpdate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-ASSINAR-carol,E1,vigente,carol solicita ASSINAR sobre O41,carol,mhub/hdt/hdt-alice/locationUpdate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-ASSINAR-frank,E1,vigente,frank solicita ASSINAR sobre O41,frank,mhub/hdt/hdt-alice/locationUpdate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-ASSINAR-eve,E1,vigente,eve solicita ASSINAR sobre O41,eve,mhub/hdt/hdt-alice/locationUpdate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-ASSINAR-celular-alice,E1,vigente,celular-alice solicita ASSINAR sobre O41,celular-alice,mhub/hdt/hdt-alice/locationUpdate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-ASSINAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita ASSINAR sobre O41,mobilidade-alice,mhub/hdt/hdt-alice/locationUpdate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R19,R19,True,True
+E1-O41-ASSINAR-rtda-alice,E1,vigente,rtda-alice solicita ASSINAR sobre O41,rtda-alice,mhub/hdt/hdt-alice/locationUpdate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O41-ASSINAR-persistencia-alice,E1,vigente,persistencia-alice solicita ASSINAR sobre O41,persistencia-alice,mhub/hdt/hdt-alice/locationUpdate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-PUBLICAR-alice,E1,vigente,alice solicita PUBLICAR sobre O42,alice,mhub/hdt/hdt-alice/behaviorEvent,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-PUBLICAR-bob,E1,vigente,bob solicita PUBLICAR sobre O42,bob,mhub/hdt/hdt-alice/behaviorEvent,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-PUBLICAR-carol,E1,vigente,carol solicita PUBLICAR sobre O42,carol,mhub/hdt/hdt-alice/behaviorEvent,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-PUBLICAR-frank,E1,vigente,frank solicita PUBLICAR sobre O42,frank,mhub/hdt/hdt-alice/behaviorEvent,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-PUBLICAR-eve,E1,vigente,eve solicita PUBLICAR sobre O42,eve,mhub/hdt/hdt-alice/behaviorEvent,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-PUBLICAR-celular-alice,E1,vigente,celular-alice solicita PUBLICAR sobre O42,celular-alice,mhub/hdt/hdt-alice/behaviorEvent,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R20,R20,True,True
+E1-O42-PUBLICAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita PUBLICAR sobre O42,mobilidade-alice,mhub/hdt/hdt-alice/behaviorEvent,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-PUBLICAR-rtda-alice,E1,vigente,rtda-alice solicita PUBLICAR sobre O42,rtda-alice,mhub/hdt/hdt-alice/behaviorEvent,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-PUBLICAR-persistencia-alice,E1,vigente,persistencia-alice solicita PUBLICAR sobre O42,persistencia-alice,mhub/hdt/hdt-alice/behaviorEvent,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-ASSINAR-alice,E1,vigente,alice solicita ASSINAR sobre O42,alice,mhub/hdt/hdt-alice/behaviorEvent,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O42-ASSINAR-bob,E1,vigente,bob solicita ASSINAR sobre O42,bob,mhub/hdt/hdt-alice/behaviorEvent,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-ASSINAR-carol,E1,vigente,carol solicita ASSINAR sobre O42,carol,mhub/hdt/hdt-alice/behaviorEvent,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-ASSINAR-frank,E1,vigente,frank solicita ASSINAR sobre O42,frank,mhub/hdt/hdt-alice/behaviorEvent,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-ASSINAR-eve,E1,vigente,eve solicita ASSINAR sobre O42,eve,mhub/hdt/hdt-alice/behaviorEvent,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-ASSINAR-celular-alice,E1,vigente,celular-alice solicita ASSINAR sobre O42,celular-alice,mhub/hdt/hdt-alice/behaviorEvent,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-ASSINAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita ASSINAR sobre O42,mobilidade-alice,mhub/hdt/hdt-alice/behaviorEvent,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-ASSINAR-rtda-alice,E1,vigente,rtda-alice solicita ASSINAR sobre O42,rtda-alice,mhub/hdt/hdt-alice/behaviorEvent,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O42-ASSINAR-persistencia-alice,E1,vigente,persistencia-alice solicita ASSINAR sobre O42,persistencia-alice,mhub/hdt/hdt-alice/behaviorEvent,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-PUBLICAR-alice,E1,vigente,alice solicita PUBLICAR sobre O43,alice,mhub/hdt/hdt-alice/commands,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-PUBLICAR-bob,E1,vigente,bob solicita PUBLICAR sobre O43,bob,mhub/hdt/hdt-alice/commands,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-PUBLICAR-carol,E1,vigente,carol solicita PUBLICAR sobre O43,carol,mhub/hdt/hdt-alice/commands,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-PUBLICAR-frank,E1,vigente,frank solicita PUBLICAR sobre O43,frank,mhub/hdt/hdt-alice/commands,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-PUBLICAR-eve,E1,vigente,eve solicita PUBLICAR sobre O43,eve,mhub/hdt/hdt-alice/commands,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-PUBLICAR-celular-alice,E1,vigente,celular-alice solicita PUBLICAR sobre O43,celular-alice,mhub/hdt/hdt-alice/commands,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-PUBLICAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita PUBLICAR sobre O43,mobilidade-alice,mhub/hdt/hdt-alice/commands,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R21,R21,True,True
+E1-O43-PUBLICAR-rtda-alice,E1,vigente,rtda-alice solicita PUBLICAR sobre O43,rtda-alice,mhub/hdt/hdt-alice/commands,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-PUBLICAR-persistencia-alice,E1,vigente,persistencia-alice solicita PUBLICAR sobre O43,persistencia-alice,mhub/hdt/hdt-alice/commands,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-ASSINAR-alice,E1,vigente,alice solicita ASSINAR sobre O43,alice,mhub/hdt/hdt-alice/commands,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O43-ASSINAR-bob,E1,vigente,bob solicita ASSINAR sobre O43,bob,mhub/hdt/hdt-alice/commands,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-ASSINAR-carol,E1,vigente,carol solicita ASSINAR sobre O43,carol,mhub/hdt/hdt-alice/commands,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-ASSINAR-frank,E1,vigente,frank solicita ASSINAR sobre O43,frank,mhub/hdt/hdt-alice/commands,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-ASSINAR-eve,E1,vigente,eve solicita ASSINAR sobre O43,eve,mhub/hdt/hdt-alice/commands,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-ASSINAR-celular-alice,E1,vigente,celular-alice solicita ASSINAR sobre O43,celular-alice,mhub/hdt/hdt-alice/commands,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R22,R22,True,True
+E1-O43-ASSINAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita ASSINAR sobre O43,mobilidade-alice,mhub/hdt/hdt-alice/commands,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-ASSINAR-rtda-alice,E1,vigente,rtda-alice solicita ASSINAR sobre O43,rtda-alice,mhub/hdt/hdt-alice/commands,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O43-ASSINAR-persistencia-alice,E1,vigente,persistencia-alice solicita ASSINAR sobre O43,persistencia-alice,mhub/hdt/hdt-alice/commands,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-PUBLICAR-alice,E1,vigente,alice solicita PUBLICAR sobre O44,alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-PUBLICAR-bob,E1,vigente,bob solicita PUBLICAR sobre O44,bob,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-PUBLICAR-carol,E1,vigente,carol solicita PUBLICAR sobre O44,carol,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-PUBLICAR-frank,E1,vigente,frank solicita PUBLICAR sobre O44,frank,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-PUBLICAR-eve,E1,vigente,eve solicita PUBLICAR sobre O44,eve,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-PUBLICAR-celular-alice,E1,vigente,celular-alice solicita PUBLICAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E1-O44-PUBLICAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita PUBLICAR sobre O44,mobilidade-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-PUBLICAR-rtda-alice,E1,vigente,rtda-alice solicita PUBLICAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-PUBLICAR-persistencia-alice,E1,vigente,persistencia-alice solicita PUBLICAR sobre O44,persistencia-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-ASSINAR-alice,E1,vigente,alice solicita ASSINAR sobre O44,alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O44-ASSINAR-bob,E1,vigente,bob solicita ASSINAR sobre O44,bob,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-ASSINAR-carol,E1,vigente,carol solicita ASSINAR sobre O44,carol,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-ASSINAR-frank,E1,vigente,frank solicita ASSINAR sobre O44,frank,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-ASSINAR-eve,E1,vigente,eve solicita ASSINAR sobre O44,eve,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-ASSINAR-celular-alice,E1,vigente,celular-alice solicita ASSINAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-ASSINAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita ASSINAR sobre O44,mobilidade-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O44-ASSINAR-rtda-alice,E1,vigente,rtda-alice solicita ASSINAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E1-O44-ASSINAR-persistencia-alice,E1,vigente,persistencia-alice solicita ASSINAR sobre O44,persistencia-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-PUBLICAR-alice,E1,vigente,alice solicita PUBLICAR sobre O45,alice,mhub/hdt/hdt-alice/blood_pressure,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-PUBLICAR-bob,E1,vigente,bob solicita PUBLICAR sobre O45,bob,mhub/hdt/hdt-alice/blood_pressure,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-PUBLICAR-carol,E1,vigente,carol solicita PUBLICAR sobre O45,carol,mhub/hdt/hdt-alice/blood_pressure,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-PUBLICAR-frank,E1,vigente,frank solicita PUBLICAR sobre O45,frank,mhub/hdt/hdt-alice/blood_pressure,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-PUBLICAR-eve,E1,vigente,eve solicita PUBLICAR sobre O45,eve,mhub/hdt/hdt-alice/blood_pressure,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-PUBLICAR-celular-alice,E1,vigente,celular-alice solicita PUBLICAR sobre O45,celular-alice,mhub/hdt/hdt-alice/blood_pressure,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R25,R25,True,True
+E1-O45-PUBLICAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita PUBLICAR sobre O45,mobilidade-alice,mhub/hdt/hdt-alice/blood_pressure,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-PUBLICAR-rtda-alice,E1,vigente,rtda-alice solicita PUBLICAR sobre O45,rtda-alice,mhub/hdt/hdt-alice/blood_pressure,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-PUBLICAR-persistencia-alice,E1,vigente,persistencia-alice solicita PUBLICAR sobre O45,persistencia-alice,mhub/hdt/hdt-alice/blood_pressure,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-ASSINAR-alice,E1,vigente,alice solicita ASSINAR sobre O45,alice,mhub/hdt/hdt-alice/blood_pressure,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O45-ASSINAR-bob,E1,vigente,bob solicita ASSINAR sobre O45,bob,mhub/hdt/hdt-alice/blood_pressure,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-ASSINAR-carol,E1,vigente,carol solicita ASSINAR sobre O45,carol,mhub/hdt/hdt-alice/blood_pressure,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-ASSINAR-frank,E1,vigente,frank solicita ASSINAR sobre O45,frank,mhub/hdt/hdt-alice/blood_pressure,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-ASSINAR-eve,E1,vigente,eve solicita ASSINAR sobre O45,eve,mhub/hdt/hdt-alice/blood_pressure,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-ASSINAR-celular-alice,E1,vigente,celular-alice solicita ASSINAR sobre O45,celular-alice,mhub/hdt/hdt-alice/blood_pressure,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-ASSINAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita ASSINAR sobre O45,mobilidade-alice,mhub/hdt/hdt-alice/blood_pressure,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O45-ASSINAR-rtda-alice,E1,vigente,rtda-alice solicita ASSINAR sobre O45,rtda-alice,mhub/hdt/hdt-alice/blood_pressure,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R26,R26,True,True
+E1-O45-ASSINAR-persistencia-alice,E1,vigente,persistencia-alice solicita ASSINAR sobre O45,persistencia-alice,mhub/hdt/hdt-alice/blood_pressure,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-PUBLICAR-alice,E1,vigente,alice solicita PUBLICAR sobre O46,alice,mhub/hdt/hdt-alice/blood_oxygen,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-PUBLICAR-bob,E1,vigente,bob solicita PUBLICAR sobre O46,bob,mhub/hdt/hdt-alice/blood_oxygen,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-PUBLICAR-carol,E1,vigente,carol solicita PUBLICAR sobre O46,carol,mhub/hdt/hdt-alice/blood_oxygen,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-PUBLICAR-frank,E1,vigente,frank solicita PUBLICAR sobre O46,frank,mhub/hdt/hdt-alice/blood_oxygen,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-PUBLICAR-eve,E1,vigente,eve solicita PUBLICAR sobre O46,eve,mhub/hdt/hdt-alice/blood_oxygen,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-PUBLICAR-celular-alice,E1,vigente,celular-alice solicita PUBLICAR sobre O46,celular-alice,mhub/hdt/hdt-alice/blood_oxygen,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R27,R27,True,True
+E1-O46-PUBLICAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita PUBLICAR sobre O46,mobilidade-alice,mhub/hdt/hdt-alice/blood_oxygen,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-PUBLICAR-rtda-alice,E1,vigente,rtda-alice solicita PUBLICAR sobre O46,rtda-alice,mhub/hdt/hdt-alice/blood_oxygen,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-PUBLICAR-persistencia-alice,E1,vigente,persistencia-alice solicita PUBLICAR sobre O46,persistencia-alice,mhub/hdt/hdt-alice/blood_oxygen,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-ASSINAR-alice,E1,vigente,alice solicita ASSINAR sobre O46,alice,mhub/hdt/hdt-alice/blood_oxygen,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O46-ASSINAR-bob,E1,vigente,bob solicita ASSINAR sobre O46,bob,mhub/hdt/hdt-alice/blood_oxygen,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-ASSINAR-carol,E1,vigente,carol solicita ASSINAR sobre O46,carol,mhub/hdt/hdt-alice/blood_oxygen,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-ASSINAR-frank,E1,vigente,frank solicita ASSINAR sobre O46,frank,mhub/hdt/hdt-alice/blood_oxygen,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-ASSINAR-eve,E1,vigente,eve solicita ASSINAR sobre O46,eve,mhub/hdt/hdt-alice/blood_oxygen,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-ASSINAR-celular-alice,E1,vigente,celular-alice solicita ASSINAR sobre O46,celular-alice,mhub/hdt/hdt-alice/blood_oxygen,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-ASSINAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita ASSINAR sobre O46,mobilidade-alice,mhub/hdt/hdt-alice/blood_oxygen,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O46-ASSINAR-rtda-alice,E1,vigente,rtda-alice solicita ASSINAR sobre O46,rtda-alice,mhub/hdt/hdt-alice/blood_oxygen,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R28,R28,True,True
+E1-O46-ASSINAR-persistencia-alice,E1,vigente,persistencia-alice solicita ASSINAR sobre O46,persistencia-alice,mhub/hdt/hdt-alice/blood_oxygen,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-PUBLICAR-alice,E1,vigente,alice solicita PUBLICAR sobre O47,alice,mhub/hdt/hdt-alice/blood_glucose,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-PUBLICAR-bob,E1,vigente,bob solicita PUBLICAR sobre O47,bob,mhub/hdt/hdt-alice/blood_glucose,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-PUBLICAR-carol,E1,vigente,carol solicita PUBLICAR sobre O47,carol,mhub/hdt/hdt-alice/blood_glucose,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-PUBLICAR-frank,E1,vigente,frank solicita PUBLICAR sobre O47,frank,mhub/hdt/hdt-alice/blood_glucose,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-PUBLICAR-eve,E1,vigente,eve solicita PUBLICAR sobre O47,eve,mhub/hdt/hdt-alice/blood_glucose,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-PUBLICAR-celular-alice,E1,vigente,celular-alice solicita PUBLICAR sobre O47,celular-alice,mhub/hdt/hdt-alice/blood_glucose,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R29,R29,True,True
+E1-O47-PUBLICAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita PUBLICAR sobre O47,mobilidade-alice,mhub/hdt/hdt-alice/blood_glucose,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-PUBLICAR-rtda-alice,E1,vigente,rtda-alice solicita PUBLICAR sobre O47,rtda-alice,mhub/hdt/hdt-alice/blood_glucose,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-PUBLICAR-persistencia-alice,E1,vigente,persistencia-alice solicita PUBLICAR sobre O47,persistencia-alice,mhub/hdt/hdt-alice/blood_glucose,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-ASSINAR-alice,E1,vigente,alice solicita ASSINAR sobre O47,alice,mhub/hdt/hdt-alice/blood_glucose,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O47-ASSINAR-bob,E1,vigente,bob solicita ASSINAR sobre O47,bob,mhub/hdt/hdt-alice/blood_glucose,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-ASSINAR-carol,E1,vigente,carol solicita ASSINAR sobre O47,carol,mhub/hdt/hdt-alice/blood_glucose,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-ASSINAR-frank,E1,vigente,frank solicita ASSINAR sobre O47,frank,mhub/hdt/hdt-alice/blood_glucose,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-ASSINAR-eve,E1,vigente,eve solicita ASSINAR sobre O47,eve,mhub/hdt/hdt-alice/blood_glucose,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-ASSINAR-celular-alice,E1,vigente,celular-alice solicita ASSINAR sobre O47,celular-alice,mhub/hdt/hdt-alice/blood_glucose,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-ASSINAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita ASSINAR sobre O47,mobilidade-alice,mhub/hdt/hdt-alice/blood_glucose,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O47-ASSINAR-rtda-alice,E1,vigente,rtda-alice solicita ASSINAR sobre O47,rtda-alice,mhub/hdt/hdt-alice/blood_glucose,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R30,R30,True,True
+E1-O47-ASSINAR-persistencia-alice,E1,vigente,persistencia-alice solicita ASSINAR sobre O47,persistencia-alice,mhub/hdt/hdt-alice/blood_glucose,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-PUBLICAR-alice,E1,vigente,alice solicita PUBLICAR sobre O48,alice,mhub/hdt/hdt-alice/temperature,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-PUBLICAR-bob,E1,vigente,bob solicita PUBLICAR sobre O48,bob,mhub/hdt/hdt-alice/temperature,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-PUBLICAR-carol,E1,vigente,carol solicita PUBLICAR sobre O48,carol,mhub/hdt/hdt-alice/temperature,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-PUBLICAR-frank,E1,vigente,frank solicita PUBLICAR sobre O48,frank,mhub/hdt/hdt-alice/temperature,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-PUBLICAR-eve,E1,vigente,eve solicita PUBLICAR sobre O48,eve,mhub/hdt/hdt-alice/temperature,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-PUBLICAR-celular-alice,E1,vigente,celular-alice solicita PUBLICAR sobre O48,celular-alice,mhub/hdt/hdt-alice/temperature,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R31,R31,True,True
+E1-O48-PUBLICAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita PUBLICAR sobre O48,mobilidade-alice,mhub/hdt/hdt-alice/temperature,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-PUBLICAR-rtda-alice,E1,vigente,rtda-alice solicita PUBLICAR sobre O48,rtda-alice,mhub/hdt/hdt-alice/temperature,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-PUBLICAR-persistencia-alice,E1,vigente,persistencia-alice solicita PUBLICAR sobre O48,persistencia-alice,mhub/hdt/hdt-alice/temperature,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-ASSINAR-alice,E1,vigente,alice solicita ASSINAR sobre O48,alice,mhub/hdt/hdt-alice/temperature,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O48-ASSINAR-bob,E1,vigente,bob solicita ASSINAR sobre O48,bob,mhub/hdt/hdt-alice/temperature,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-ASSINAR-carol,E1,vigente,carol solicita ASSINAR sobre O48,carol,mhub/hdt/hdt-alice/temperature,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-ASSINAR-frank,E1,vigente,frank solicita ASSINAR sobre O48,frank,mhub/hdt/hdt-alice/temperature,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-ASSINAR-eve,E1,vigente,eve solicita ASSINAR sobre O48,eve,mhub/hdt/hdt-alice/temperature,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-ASSINAR-celular-alice,E1,vigente,celular-alice solicita ASSINAR sobre O48,celular-alice,mhub/hdt/hdt-alice/temperature,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-ASSINAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita ASSINAR sobre O48,mobilidade-alice,mhub/hdt/hdt-alice/temperature,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O48-ASSINAR-rtda-alice,E1,vigente,rtda-alice solicita ASSINAR sobre O48,rtda-alice,mhub/hdt/hdt-alice/temperature,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R32,R32,True,True
+E1-O48-ASSINAR-persistencia-alice,E1,vigente,persistencia-alice solicita ASSINAR sobre O48,persistencia-alice,mhub/hdt/hdt-alice/temperature,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-PUBLICAR-alice,E1,vigente,alice solicita PUBLICAR sobre O49,alice,mhub/hdt-alice/service_topic/AnalyticsReading,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-PUBLICAR-bob,E1,vigente,bob solicita PUBLICAR sobre O49,bob,mhub/hdt-alice/service_topic/AnalyticsReading,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-PUBLICAR-carol,E1,vigente,carol solicita PUBLICAR sobre O49,carol,mhub/hdt-alice/service_topic/AnalyticsReading,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-PUBLICAR-frank,E1,vigente,frank solicita PUBLICAR sobre O49,frank,mhub/hdt-alice/service_topic/AnalyticsReading,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-PUBLICAR-eve,E1,vigente,eve solicita PUBLICAR sobre O49,eve,mhub/hdt-alice/service_topic/AnalyticsReading,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-PUBLICAR-celular-alice,E1,vigente,celular-alice solicita PUBLICAR sobre O49,celular-alice,mhub/hdt-alice/service_topic/AnalyticsReading,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-PUBLICAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita PUBLICAR sobre O49,mobilidade-alice,mhub/hdt-alice/service_topic/AnalyticsReading,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-PUBLICAR-rtda-alice,E1,vigente,rtda-alice solicita PUBLICAR sobre O49,rtda-alice,mhub/hdt-alice/service_topic/AnalyticsReading,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R33,R33,True,True
+E1-O49-PUBLICAR-persistencia-alice,E1,vigente,persistencia-alice solicita PUBLICAR sobre O49,persistencia-alice,mhub/hdt-alice/service_topic/AnalyticsReading,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-ASSINAR-alice,E1,vigente,alice solicita ASSINAR sobre O49,alice,mhub/hdt-alice/service_topic/AnalyticsReading,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E1-O49-ASSINAR-bob,E1,vigente,bob solicita ASSINAR sobre O49,bob,mhub/hdt-alice/service_topic/AnalyticsReading,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-ASSINAR-carol,E1,vigente,carol solicita ASSINAR sobre O49,carol,mhub/hdt-alice/service_topic/AnalyticsReading,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-ASSINAR-frank,E1,vigente,frank solicita ASSINAR sobre O49,frank,mhub/hdt-alice/service_topic/AnalyticsReading,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-ASSINAR-eve,E1,vigente,eve solicita ASSINAR sobre O49,eve,mhub/hdt-alice/service_topic/AnalyticsReading,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-ASSINAR-celular-alice,E1,vigente,celular-alice solicita ASSINAR sobre O49,celular-alice,mhub/hdt-alice/service_topic/AnalyticsReading,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-ASSINAR-mobilidade-alice,E1,vigente,mobilidade-alice solicita ASSINAR sobre O49,mobilidade-alice,mhub/hdt-alice/service_topic/AnalyticsReading,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-ASSINAR-rtda-alice,E1,vigente,rtda-alice solicita ASSINAR sobre O49,rtda-alice,mhub/hdt-alice/service_topic/AnalyticsReading,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-O49-ASSINAR-persistencia-alice,E1,vigente,persistencia-alice solicita ASSINAR sobre O49,persistencia-alice,mhub/hdt-alice/service_topic/AnalyticsReading,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R34,R34,True,True
+E1-acao-O1-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/sensor-measurements/latest,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O2-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/sensor-measurements/time-range,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O4-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/health-classifications/latest/{typeServiceName},POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O7-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/health-classifications/time-range,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O11-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/sensor-measurements/service/{typeServiceName},POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O12-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/sensor-measurements/service/{typeServiceName}/paged,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O13-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/sensor-measurements/service/{typeServiceName}/time-range,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O14-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/health-classifications/type-service-and-time,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O15-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/health-classifications/latest-optimized/{typeServiceName},POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O16-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/health-classifications/latest20/{typeServiceName},POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O17-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/health-classifications/page-by-type-service,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O18-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/health-classifications/latest-classification,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O24-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/bioimpedance/{codigo},POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O25-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/bioimpedance,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O26-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/bioimpedance/date-range,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O27-GET,E1,vigente,Alterar só a ação do caso permitido,alice,/api/v1/bioimpedance/count,POST,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O3-POST,E1,vigente,Alterar só a ação do caso permitido,carol,/api/v1/bioimpedance,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O41-PUBLICAR,E1,vigente,Alterar só a ação do caso permitido,celular-alice,mhub/hdt/hdt-alice/locationUpdate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O41-ASSINAR,E1,vigente,Alterar só a ação do caso permitido,alice,mhub/hdt/hdt-alice/locationUpdate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O42-PUBLICAR,E1,vigente,Alterar só a ação do caso permitido,celular-alice,mhub/hdt/hdt-alice/behaviorEvent,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O42-ASSINAR,E1,vigente,Alterar só a ação do caso permitido,alice,mhub/hdt/hdt-alice/behaviorEvent,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O43-PUBLICAR,E1,vigente,Alterar só a ação do caso permitido,mobilidade-alice,mhub/hdt/hdt-alice/commands,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O43-ASSINAR,E1,vigente,Alterar só a ação do caso permitido,alice,mhub/hdt/hdt-alice/commands,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O44-PUBLICAR,E1,vigente,Alterar só a ação do caso permitido,celular-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O44-ASSINAR,E1,vigente,Alterar só a ação do caso permitido,alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O45-PUBLICAR,E1,vigente,Alterar só a ação do caso permitido,celular-alice,mhub/hdt/hdt-alice/blood_pressure,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O45-ASSINAR,E1,vigente,Alterar só a ação do caso permitido,alice,mhub/hdt/hdt-alice/blood_pressure,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O46-PUBLICAR,E1,vigente,Alterar só a ação do caso permitido,celular-alice,mhub/hdt/hdt-alice/blood_oxygen,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O46-ASSINAR,E1,vigente,Alterar só a ação do caso permitido,alice,mhub/hdt/hdt-alice/blood_oxygen,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O47-PUBLICAR,E1,vigente,Alterar só a ação do caso permitido,celular-alice,mhub/hdt/hdt-alice/blood_glucose,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O47-ASSINAR,E1,vigente,Alterar só a ação do caso permitido,alice,mhub/hdt/hdt-alice/blood_glucose,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O48-PUBLICAR,E1,vigente,Alterar só a ação do caso permitido,celular-alice,mhub/hdt/hdt-alice/temperature,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O48-ASSINAR,E1,vigente,Alterar só a ação do caso permitido,alice,mhub/hdt/hdt-alice/temperature,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O49-PUBLICAR,E1,vigente,Alterar só a ação do caso permitido,rtda-alice,mhub/hdt-alice/service_topic/AnalyticsReading,ASSINAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-acao-O49-ASSINAR,E1,vigente,Alterar só a ação do caso permitido,alice,mhub/hdt-alice/service_topic/AnalyticsReading,PUBLICAR,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-ausente-profissão,E1,vigente,Bob solicita O2 com profissão ausente,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-ausente-organização,E1,vigente,Bob solicita O2 com organização ausente,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-ausente-lotação,E1,vigente,Bob solicita O2 com lotação ausente,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-objeto-desconhecido,E1,vigente,Rota sem regra de acesso,bob,/api/v1/sensor-measurements/nao-catalogada,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-identidade-designada,E1,vigente,Mesmo perfil profissional com outro identificador,medico-substituto,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E1-titular-monitorada,E1,vigente,Alice com monitoramento desativado solicita a última medição,alice,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E2-antes-bob,E2,vigente,"antes do horário de Bob, bob sobre O2",bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T07:59:59-03:00,NEGAR,NEGAR,,,True,True
+E2-antes-alice,E2,vigente,"antes do horário de Bob, alice sobre O2",alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T07:59:59-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E2-antes-celular-alice,E2,vigente,"antes do horário de Bob, celular-alice sobre O44",celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T07:59:59-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-antes-rtda-alice,E2,vigente,"antes do horário de Bob, rtda-alice sobre O44",rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T07:59:59-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E2-inicio-bob,E2,vigente,"inicio do horário de Bob, bob sobre O2",bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T08:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E2-inicio-alice,E2,vigente,"inicio do horário de Bob, alice sobre O2",alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T08:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E2-inicio-celular-alice,E2,vigente,"inicio do horário de Bob, celular-alice sobre O44",celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T08:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-inicio-rtda-alice,E2,vigente,"inicio do horário de Bob, rtda-alice sobre O44",rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T08:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E2-durante-bob,E2,vigente,"durante do horário de Bob, bob sobre O2",bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E2-durante-alice,E2,vigente,"durante do horário de Bob, alice sobre O2",alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E2-durante-celular-alice,E2,vigente,"durante do horário de Bob, celular-alice sobre O44",celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-durante-rtda-alice,E2,vigente,"durante do horário de Bob, rtda-alice sobre O44",rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E2-ultimo-segundo-bob,E2,vigente,"ultimo-segundo do horário de Bob, bob sobre O2",bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T17:59:59-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E2-ultimo-segundo-alice,E2,vigente,"ultimo-segundo do horário de Bob, alice sobre O2",alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T17:59:59-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E2-ultimo-segundo-celular-alice,E2,vigente,"ultimo-segundo do horário de Bob, celular-alice sobre O44",celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T17:59:59-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-ultimo-segundo-rtda-alice,E2,vigente,"ultimo-segundo do horário de Bob, rtda-alice sobre O44",rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T17:59:59-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E2-fim-bob,E2,vigente,"fim do horário de Bob, bob sobre O2",bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T18:00:00-03:00,NEGAR,NEGAR,,,True,True
+E2-fim-alice,E2,vigente,"fim do horário de Bob, alice sobre O2",alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T18:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E2-fim-celular-alice,E2,vigente,"fim do horário de Bob, celular-alice sobre O44",celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T18:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-fim-rtda-alice,E2,vigente,"fim do horário de Bob, rtda-alice sobre O44",rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T18:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E2-depois-bob,E2,vigente,"depois do horário de Bob, bob sobre O2",bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,NEGAR,NEGAR,,,True,True
+E2-depois-alice,E2,vigente,"depois do horário de Bob, alice sobre O2",alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E2-depois-celular-alice,E2,vigente,"depois do horário de Bob, celular-alice sobre O44",celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T19:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-depois-rtda-alice,E2,vigente,"depois do horário de Bob, rtda-alice sobre O44",rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T19:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E2-frank-antes,E2,vigente,Limite de intervalo da política,frank,/api/v1/sensor-measurements/time-range,GET,2026-11-09T08:59:59-03:00,NEGAR,NEGAR,,,True,True
+E2-frank-inicio,E2,vigente,Limite de intervalo da política,frank,/api/v1/sensor-measurements/time-range,GET,2026-11-09T09:00:00-03:00,PERMITIR,PERMITIR,R36,R36,True,True
+E2-frank-ultimo-segundo,E2,vigente,Limite de intervalo da política,frank,/api/v1/sensor-measurements/time-range,GET,2026-12-09T08:59:59-03:00,PERMITIR,PERMITIR,R36,R36,True,True
+E2-frank-fim,E2,vigente,Limite de intervalo da política,frank,/api/v1/sensor-measurements/time-range,GET,2026-12-09T09:00:00-03:00,NEGAR,NEGAR,,,True,True
+E2-bob-fim-utc,E2,vigente,Limite de intervalo da política,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T21:00:00Z,NEGAR,NEGAR,,,True,True
+E2-sem-instante-bob,E2,vigente,Solicitação sem horário observado,bob,/api/v1/sensor-measurements/time-range,GET,,NEGAR,NEGAR,,,True,True
+E2-sem-instante-alice,E2,vigente,Solicitação sem horário observado,alice,/api/v1/sensor-measurements/time-range,GET,,PERMITIR,PERMITIR,R00,R00,True,True
+E2-sem-instante-celular-alice,E2,vigente,Solicitação sem horário observado,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,,PERMITIR,PERMITIR,R23,R23,True,True
+E3-organizacao,E3,vigente,Bob na unidade superior com outro vínculo institucional,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E3-revogacao-frank-O1-antes,E3,vigente,Política antes da retirada de R35 a R37,frank,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R35,R35,True,True
+E3-revogacao-frank-O2-antes,E3,vigente,Política antes da retirada de R35 a R37,frank,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R36,R36,True,True
+E3-revogacao-frank-O7-antes,E3,vigente,Política antes da retirada de R35 a R37,frank,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R37,R37,True,True
+E3-revogacao-bob-O2-antes,E3,vigente,Política antes da retirada de R35 a R37,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E3-revogacao-alice-O2-antes,E3,vigente,Política antes da retirada de R35 a R37,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E3-revogacao-celular-alice-O44-antes,E3,vigente,Política antes da retirada de R35 a R37,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-antes-bob-fixo,E2,instante_fixo,"antes do horário de Bob, bob sobre O2",bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,PERMITIR,,R02,False,False
+E2-antes-alice-fixo,E2,instante_fixo,"antes do horário de Bob, alice sobre O2",alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E2-antes-celular-alice-fixo,E2,instante_fixo,"antes do horário de Bob, celular-alice sobre O44",celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-antes-rtda-alice-fixo,E2,instante_fixo,"antes do horário de Bob, rtda-alice sobre O44",rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E2-inicio-bob-fixo,E2,instante_fixo,"inicio do horário de Bob, bob sobre O2",bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E2-inicio-alice-fixo,E2,instante_fixo,"inicio do horário de Bob, alice sobre O2",alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E2-inicio-celular-alice-fixo,E2,instante_fixo,"inicio do horário de Bob, celular-alice sobre O44",celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-inicio-rtda-alice-fixo,E2,instante_fixo,"inicio do horário de Bob, rtda-alice sobre O44",rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E2-durante-bob-fixo,E2,instante_fixo,"durante do horário de Bob, bob sobre O2",bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E2-durante-alice-fixo,E2,instante_fixo,"durante do horário de Bob, alice sobre O2",alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E2-durante-celular-alice-fixo,E2,instante_fixo,"durante do horário de Bob, celular-alice sobre O44",celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-durante-rtda-alice-fixo,E2,instante_fixo,"durante do horário de Bob, rtda-alice sobre O44",rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E2-ultimo-segundo-bob-fixo,E2,instante_fixo,"ultimo-segundo do horário de Bob, bob sobre O2",bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E2-ultimo-segundo-alice-fixo,E2,instante_fixo,"ultimo-segundo do horário de Bob, alice sobre O2",alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E2-ultimo-segundo-celular-alice-fixo,E2,instante_fixo,"ultimo-segundo do horário de Bob, celular-alice sobre O44",celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-ultimo-segundo-rtda-alice-fixo,E2,instante_fixo,"ultimo-segundo do horário de Bob, rtda-alice sobre O44",rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E2-fim-bob-fixo,E2,instante_fixo,"fim do horário de Bob, bob sobre O2",bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,PERMITIR,,R02,False,False
+E2-fim-alice-fixo,E2,instante_fixo,"fim do horário de Bob, alice sobre O2",alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E2-fim-celular-alice-fixo,E2,instante_fixo,"fim do horário de Bob, celular-alice sobre O44",celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-fim-rtda-alice-fixo,E2,instante_fixo,"fim do horário de Bob, rtda-alice sobre O44",rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E2-depois-bob-fixo,E2,instante_fixo,"depois do horário de Bob, bob sobre O2",bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,PERMITIR,,R02,False,False
+E2-depois-alice-fixo,E2,instante_fixo,"depois do horário de Bob, alice sobre O2",alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E2-depois-celular-alice-fixo,E2,instante_fixo,"depois do horário de Bob, celular-alice sobre O44",celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E2-depois-rtda-alice-fixo,E2,instante_fixo,"depois do horário de Bob, rtda-alice sobre O44",rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E4-sem-evento-carol-historico,E4,regra_eventual_inativa,sem-evento: carol solicita GET sobre O2,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-sem-evento-carol-ultima-medicao,E4,regra_eventual_inativa,sem-evento: carol solicita GET sobre O1,carol,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E4-sem-evento-bob-historico,E4,regra_eventual_inativa,sem-evento: bob solicita GET sobre O2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E4-sem-evento-alice-historico,E4,regra_eventual_inativa,sem-evento: alice solicita GET sobre O2,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E4-sem-evento-eve-historico,E4,regra_eventual_inativa,sem-evento: eve solicita GET sobre O2,eve,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-sem-evento-carol-classificacoes,E4,regra_eventual_inativa,sem-evento: carol solicita GET sobre O7,carol,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-sem-evento-celular-publica,E4,regra_eventual_inativa,sem-evento: celular-alice solicita PUBLICAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E4-sem-evento-rtda-assina,E4,regra_eventual_inativa,sem-evento: rtda-alice solicita ASSINAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E4-sem-evento-carol-fora-do-horario,E4,regra_eventual_inativa,sem-evento: Carol solicita o histórico fora do horário autorizado,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-outro-tipo-carol-historico,E4,regra_eventual_inativa,outro-tipo: carol solicita GET sobre O2,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-outro-tipo-carol-ultima-medicao,E4,regra_eventual_inativa,outro-tipo: carol solicita GET sobre O1,carol,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E4-outro-tipo-bob-historico,E4,regra_eventual_inativa,outro-tipo: bob solicita GET sobre O2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E4-outro-tipo-alice-historico,E4,regra_eventual_inativa,outro-tipo: alice solicita GET sobre O2,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E4-outro-tipo-eve-historico,E4,regra_eventual_inativa,outro-tipo: eve solicita GET sobre O2,eve,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-outro-tipo-carol-classificacoes,E4,regra_eventual_inativa,outro-tipo: carol solicita GET sobre O7,carol,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-outro-tipo-celular-publica,E4,regra_eventual_inativa,outro-tipo: celular-alice solicita PUBLICAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E4-outro-tipo-rtda-assina,E4,regra_eventual_inativa,outro-tipo: rtda-alice solicita ASSINAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E4-outro-tipo-carol-fora-do-horario,E4,regra_eventual_inativa,outro-tipo: Carol solicita o histórico fora do horário autorizado,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-2-carol-historico,E4,regra_eventual_inativa,fim-2: carol solicita GET sobre O2,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-2-carol-ultima-medicao,E4,regra_eventual_inativa,fim-2: carol solicita GET sobre O1,carol,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E4-fim-2-bob-historico,E4,regra_eventual_inativa,fim-2: bob solicita GET sobre O2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E4-fim-2-alice-historico,E4,regra_eventual_inativa,fim-2: alice solicita GET sobre O2,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E4-fim-2-eve-historico,E4,regra_eventual_inativa,fim-2: eve solicita GET sobre O2,eve,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-2-carol-classificacoes,E4,regra_eventual_inativa,fim-2: carol solicita GET sobre O7,carol,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-2-celular-publica,E4,regra_eventual_inativa,fim-2: celular-alice solicita PUBLICAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E4-fim-2-rtda-assina,E4,regra_eventual_inativa,fim-2: rtda-alice solicita ASSINAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E4-fim-2-carol-fora-do-horario,E4,regra_eventual_inativa,fim-2: Carol solicita o histórico fora do horário autorizado,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-duplicado-carol-historico,E4,regra_eventual_inativa,fim-duplicado: carol solicita GET sobre O2,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-duplicado-carol-ultima-medicao,E4,regra_eventual_inativa,fim-duplicado: carol solicita GET sobre O1,carol,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E4-fim-duplicado-bob-historico,E4,regra_eventual_inativa,fim-duplicado: bob solicita GET sobre O2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E4-fim-duplicado-alice-historico,E4,regra_eventual_inativa,fim-duplicado: alice solicita GET sobre O2,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E4-fim-duplicado-eve-historico,E4,regra_eventual_inativa,fim-duplicado: eve solicita GET sobre O2,eve,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-duplicado-carol-classificacoes,E4,regra_eventual_inativa,fim-duplicado: carol solicita GET sobre O7,carol,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-duplicado-celular-publica,E4,regra_eventual_inativa,fim-duplicado: celular-alice solicita PUBLICAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E4-fim-duplicado-rtda-assina,E4,regra_eventual_inativa,fim-duplicado: rtda-alice solicita ASSINAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E4-fim-duplicado-carol-fora-do-horario,E4,regra_eventual_inativa,fim-duplicado: Carol solicita o histórico fora do horário autorizado,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-reenviado-carol-historico,E4,regra_eventual_inativa,inicio-reenviado: carol solicita GET sobre O2,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-reenviado-carol-ultima-medicao,E4,regra_eventual_inativa,inicio-reenviado: carol solicita GET sobre O1,carol,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E4-inicio-reenviado-bob-historico,E4,regra_eventual_inativa,inicio-reenviado: bob solicita GET sobre O2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E4-inicio-reenviado-alice-historico,E4,regra_eventual_inativa,inicio-reenviado: alice solicita GET sobre O2,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E4-inicio-reenviado-eve-historico,E4,regra_eventual_inativa,inicio-reenviado: eve solicita GET sobre O2,eve,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-reenviado-carol-classificacoes,E4,regra_eventual_inativa,inicio-reenviado: carol solicita GET sobre O7,carol,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-reenviado-celular-publica,E4,regra_eventual_inativa,inicio-reenviado: celular-alice solicita PUBLICAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E4-inicio-reenviado-rtda-assina,E4,regra_eventual_inativa,inicio-reenviado: rtda-alice solicita ASSINAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E4-inicio-reenviado-carol-fora-do-horario,E4,regra_eventual_inativa,inicio-reenviado: Carol solicita o histórico fora do horário autorizado,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-novo-episodio-carol-historico,E4,regra_eventual_inativa,fim-novo-episodio: carol solicita GET sobre O2,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-novo-episodio-carol-ultima-medicao,E4,regra_eventual_inativa,fim-novo-episodio: carol solicita GET sobre O1,carol,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E4-fim-novo-episodio-bob-historico,E4,regra_eventual_inativa,fim-novo-episodio: bob solicita GET sobre O2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E4-fim-novo-episodio-alice-historico,E4,regra_eventual_inativa,fim-novo-episodio: alice solicita GET sobre O2,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E4-fim-novo-episodio-eve-historico,E4,regra_eventual_inativa,fim-novo-episodio: eve solicita GET sobre O2,eve,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-novo-episodio-carol-classificacoes,E4,regra_eventual_inativa,fim-novo-episodio: carol solicita GET sobre O7,carol,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-novo-episodio-celular-publica,E4,regra_eventual_inativa,fim-novo-episodio: celular-alice solicita PUBLICAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E4-fim-novo-episodio-rtda-assina,E4,regra_eventual_inativa,fim-novo-episodio: rtda-alice solicita ASSINAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E4-fim-novo-episodio-carol-fora-do-horario,E4,regra_eventual_inativa,fim-novo-episodio: Carol solicita o histórico fora do horário autorizado,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-1-carol-historico,E4,regra_eventual_ativa,inicio-1: carol solicita GET sobre O2,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R38,R38,True,True
+E4-inicio-1-carol-ultima-medicao,E4,regra_eventual_ativa,inicio-1: carol solicita GET sobre O1,carol,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E4-inicio-1-bob-historico,E4,regra_eventual_ativa,inicio-1: bob solicita GET sobre O2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E4-inicio-1-alice-historico,E4,regra_eventual_ativa,inicio-1: alice solicita GET sobre O2,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E4-inicio-1-eve-historico,E4,regra_eventual_ativa,inicio-1: eve solicita GET sobre O2,eve,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-1-carol-classificacoes,E4,regra_eventual_ativa,inicio-1: carol solicita GET sobre O7,carol,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-1-celular-publica,E4,regra_eventual_ativa,inicio-1: celular-alice solicita PUBLICAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E4-inicio-1-rtda-assina,E4,regra_eventual_ativa,inicio-1: rtda-alice solicita ASSINAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E4-inicio-1-carol-fora-do-horario,E4,regra_eventual_ativa,inicio-1: Carol solicita o histórico fora do horário autorizado,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-duplicado-carol-historico,E4,regra_eventual_ativa,inicio-duplicado: carol solicita GET sobre O2,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R38,R38,True,True
+E4-inicio-duplicado-carol-ultima-medicao,E4,regra_eventual_ativa,inicio-duplicado: carol solicita GET sobre O1,carol,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E4-inicio-duplicado-bob-historico,E4,regra_eventual_ativa,inicio-duplicado: bob solicita GET sobre O2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E4-inicio-duplicado-alice-historico,E4,regra_eventual_ativa,inicio-duplicado: alice solicita GET sobre O2,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E4-inicio-duplicado-eve-historico,E4,regra_eventual_ativa,inicio-duplicado: eve solicita GET sobre O2,eve,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-duplicado-carol-classificacoes,E4,regra_eventual_ativa,inicio-duplicado: carol solicita GET sobre O7,carol,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-duplicado-celular-publica,E4,regra_eventual_ativa,inicio-duplicado: celular-alice solicita PUBLICAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E4-inicio-duplicado-rtda-assina,E4,regra_eventual_ativa,inicio-duplicado: rtda-alice solicita ASSINAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E4-inicio-duplicado-carol-fora-do-horario,E4,regra_eventual_ativa,inicio-duplicado: Carol solicita o histórico fora do horário autorizado,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-2-carol-historico,E4,regra_eventual_ativa,inicio-2: carol solicita GET sobre O2,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R38,R38,True,True
+E4-inicio-2-carol-ultima-medicao,E4,regra_eventual_ativa,inicio-2: carol solicita GET sobre O1,carol,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E4-inicio-2-bob-historico,E4,regra_eventual_ativa,inicio-2: bob solicita GET sobre O2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E4-inicio-2-alice-historico,E4,regra_eventual_ativa,inicio-2: alice solicita GET sobre O2,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E4-inicio-2-eve-historico,E4,regra_eventual_ativa,inicio-2: eve solicita GET sobre O2,eve,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-2-carol-classificacoes,E4,regra_eventual_ativa,inicio-2: carol solicita GET sobre O7,carol,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-inicio-2-celular-publica,E4,regra_eventual_ativa,inicio-2: celular-alice solicita PUBLICAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E4-inicio-2-rtda-assina,E4,regra_eventual_ativa,inicio-2: rtda-alice solicita ASSINAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E4-inicio-2-carol-fora-do-horario,E4,regra_eventual_ativa,inicio-2: Carol solicita o histórico fora do horário autorizado,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-1-carol-historico,E4,regra_eventual_ativa,fim-1: carol solicita GET sobre O2,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R38,R38,True,True
+E4-fim-1-carol-ultima-medicao,E4,regra_eventual_ativa,fim-1: carol solicita GET sobre O1,carol,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E4-fim-1-bob-historico,E4,regra_eventual_ativa,fim-1: bob solicita GET sobre O2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E4-fim-1-alice-historico,E4,regra_eventual_ativa,fim-1: alice solicita GET sobre O2,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E4-fim-1-eve-historico,E4,regra_eventual_ativa,fim-1: eve solicita GET sobre O2,eve,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-1-carol-classificacoes,E4,regra_eventual_ativa,fim-1: carol solicita GET sobre O7,carol,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-fim-1-celular-publica,E4,regra_eventual_ativa,fim-1: celular-alice solicita PUBLICAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E4-fim-1-rtda-assina,E4,regra_eventual_ativa,fim-1: rtda-alice solicita ASSINAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E4-fim-1-carol-fora-do-horario,E4,regra_eventual_ativa,fim-1: Carol solicita o histórico fora do horário autorizado,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-novo-episodio-carol-historico,E4,regra_eventual_ativa,novo-episodio: carol solicita GET sobre O2,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R38,R38,True,True
+E4-novo-episodio-carol-ultima-medicao,E4,regra_eventual_ativa,novo-episodio: carol solicita GET sobre O1,carol,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R01,R01,True,True
+E4-novo-episodio-bob-historico,E4,regra_eventual_ativa,novo-episodio: bob solicita GET sobre O2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E4-novo-episodio-alice-historico,E4,regra_eventual_ativa,novo-episodio: alice solicita GET sobre O2,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E4-novo-episodio-eve-historico,E4,regra_eventual_ativa,novo-episodio: eve solicita GET sobre O2,eve,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-novo-episodio-carol-classificacoes,E4,regra_eventual_ativa,novo-episodio: carol solicita GET sobre O7,carol,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E4-novo-episodio-celular-publica,E4,regra_eventual_ativa,novo-episodio: celular-alice solicita PUBLICAR sobre O44,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E4-novo-episodio-rtda-assina,E4,regra_eventual_ativa,novo-episodio: rtda-alice solicita ASSINAR sobre O44,rtda-alice,mhub/hdt/hdt-alice/heart_rate,ASSINAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R24,R24,True,True
+E4-novo-episodio-carol-fora-do-horario,E4,regra_eventual_ativa,novo-episodio: Carol solicita o histórico fora do horário autorizado,carol,/api/v1/sensor-measurements/time-range,GET,2026-11-09T19:00:00-03:00,NEGAR,NEGAR,,,True,True
+E3-revogacao-frank-O1-depois,E3,sem_permissoes_frank,Mesma solicitação com R35 a R37 retiradas,frank,/api/v1/sensor-measurements/latest,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E3-revogacao-frank-O2-depois,E3,sem_permissoes_frank,Mesma solicitação com R35 a R37 retiradas,frank,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E3-revogacao-frank-O7-depois,E3,sem_permissoes_frank,Mesma solicitação com R35 a R37 retiradas,frank,/api/v1/health-classifications/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E3-revogacao-bob-O2-depois,E3,sem_permissoes_frank,Mesma solicitação com R35 a R37 retiradas,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E3-revogacao-alice-O2-depois,E3,sem_permissoes_frank,Mesma solicitação com R35 a R37 retiradas,alice,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R00,R00,True,True
+E3-revogacao-celular-alice-O44-depois,E3,sem_permissoes_frank,Mesma solicitação com R35 a R37 retiradas,celular-alice,mhub/hdt/hdt-alice/heart_rate,PUBLICAR,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R23,R23,True,True
+E3-lotacao-U3,E3,grafo_inicial,Bob lotado em U3,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E3-lotacao-U2,E3,grafo_inicial,Bob lotado em U2,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E3-lotacao-U1,E3,grafo_inicial,Bob lotado em U1,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E3-lotacao-U4,E3,grafo_inicial,Bob lotado em U4,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E3-lotacao-U5,E3,grafo_inicial,Bob lotado em U5,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E3-grafo-U2-antes,E3,grafo_inicial,Consulta com hierarquia inicial,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E3-grafo-U4-antes,E3,grafo_inicial,Consulta com hierarquia inicial,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E3-grafo-U1-antes,E3,grafo_inicial,Consulta com hierarquia inicial,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E3-grafo-U2-depois,E3,novo_superior,Mesma consulta após a mudança de superior de U3,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,NEGAR,NEGAR,,,True,True
+E3-grafo-U4-depois,E3,novo_superior,Mesma consulta após a mudança de superior de U3,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True
+E3-grafo-U1-depois,E3,novo_superior,Mesma consulta após a mudança de superior de U3,bob,/api/v1/sensor-measurements/time-range,GET,2026-11-09T10:00:00-03:00,PERMITIR,PERMITIR,R02,R02,True,True

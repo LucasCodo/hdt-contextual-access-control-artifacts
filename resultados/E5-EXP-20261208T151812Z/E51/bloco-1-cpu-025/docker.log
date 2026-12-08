@@ -1,0 +1,105 @@
+ Network gdh-e51-1-025_default Creating 
+ Network gdh-e51-1-025_default Created 
+ Container gdh-e51-1-025-envoy-1 Creating 
+ Container gdh-e51-1-025-opa-1 Creating 
+ Container gdh-e51-1-025-mqtt-1 Creating 
+ Container gdh-e51-1-025-envoy-1 Created 
+ Container gdh-e51-1-025-opa-1 Created 
+ Container gdh-e51-1-025-mqtt-1 Created 
+ Container gdh-e51-1-025-medir-1 Creating 
+ Container gdh-e51-1-025-medir-1 Created 
+Attaching to envoy-1, medir-1, mqtt-1, opa-1
+ Container gdh-e51-1-025-mqtt-1 Starting 
+ Container gdh-e51-1-025-opa-1 Starting 
+ Container gdh-e51-1-025-envoy-1 Starting 
+mqtt-1  | 1796743094: mosquitto version 2.0.22 starting
+mqtt-1  | 1796743094: Config loaded from /ensaio/mosquitto.conf.
+mqtt-1  | 1796743094: Opening ipv4 listen socket on port 1883.
+mqtt-1  | 1796743094: Opening ipv6 listen socket on port 1883.
+mqtt-1  | 1796743094: mosquitto version 2.0.22 running
+ Container gdh-e51-1-025-mqtt-1 Started 
+ Container gdh-e51-1-025-opa-1 Started 
+opa-1   | {"addrs":["0.0.0.0:8181"],"diagnostic-addrs":[],"fields.time":"2026-12-08T15:18:15.191434459Z","level":"info","msg":"Initializing server.","time":"2026-12-08T15:18:15Z"}
+opa-1   | {"fields.time":"2026-12-08T15:18:15.192417859Z","level":"warning","msg":"OPA running with uid or gid 0. Running OPA with root privileges is not recommended.","time":"2026-12-08T15:18:15Z"}
+opa-1   | {"addr":":9191","dry-run":false,"enable-reflection":false,"level":"info","msg":"Starting gRPC server.","path":"pact/authz/envoy_decision","query":"","time":"2026-12-08T15:18:15Z"}
+ Container gdh-e51-1-025-envoy-1 Started 
+ Container gdh-e51-1-025-medir-1 Starting 
+ Container gdh-e51-1-025-medir-1 Started 
+envoy-1  | [2026-12-08 15:18:15.705][1][warning][main] [source/server/server.cc:1059] There is no configured limit to the number of allowed active downstream connections. Configure a limit in `envoy.resource_monitors.global_downstream_max_connections` resource monitor.
+opa-1    | {"client_addr":"172.31.0.5:57480","level":"info","msg":"Received request.","req_id":1,"req_method":"GET","req_path":"/health","time":"2026-12-08T15:18:23Z"}
+opa-1    | {"client_addr":"172.31.0.5:57480","level":"info","msg":"Sent response.","req_id":1,"req_method":"GET","req_path":"/health","resp_bytes":3,"resp_duration":0.8517,"resp_status":200,"time":"2026-12-08T15:18:23Z"}
+opa-1    | {"client_addr":"172.31.0.5:57480","level":"info","msg":"Received request.","req_id":2,"req_method":"GET","req_path":"/v1/policies","time":"2026-12-08T15:18:23Z"}
+opa-1    | {"client_addr":"172.31.0.5:57480","level":"info","msg":"Sent response.","req_id":2,"req_method":"GET","req_path":"/v1/policies","resp_bytes":14,"resp_duration":0.1401,"resp_status":200,"time":"2026-12-08T15:18:23Z"}
+opa-1    | {"client_addr":"172.31.0.5:57490","level":"info","msg":"Received request.","req_id":3,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:18:23Z"}
+opa-1    | {"client_addr":"172.31.0.5:57490","level":"info","msg":"Sent response.","req_id":3,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":690,"resp_duration":17.5353,"resp_status":400,"time":"2026-12-08T15:18:23Z"}
+medir-1  | Traceback (most recent call last):
+medir-1  |   File "/ensaio/e5_1_breakdown.py", line 232, in <module>
+medir-1  |     main()
+medir-1  |   File "/ensaio/e5_1_breakdown.py", line 224, in main
+medir-1  |     records, opa_version = asyncio.run(measure(identity, args.ciclos))
+medir-1  |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+medir-1  |     return runner.run(main)
+medir-1  |            ^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+medir-1  |     return self._loop.run_until_complete(task)
+medir-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+medir-1  |     return future.result()
+medir-1  |            ^^^^^^^^^^^^^^^
+medir-1  |   File "/ensaio/e5_1_breakdown.py", line 136, in measure
+medir-1  |     await runtime.configure(sheets)
+medir-1  |   File "/app/pact/runtime.py", line 98, in configure
+medir-1  |     await self.publish()
+medir-1  |   File "/ensaio/e5_1_breakdown.py", line 67, in publish
+medir-1  |     await super().publish()
+medir-1  |   File "/app/pact/runtime.py", line 113, in publish
+medir-1  |     await publish_policy(
+medir-1  |   File "/app/pact/publication.py", line 159, in publish_policy
+medir-1  |     await publish_module(installation.opa_endpoint, module, transport)
+medir-1  |   File "/ensaio/e5_1_breakdown.py", line 61, in timed_publish_module
+medir-1  |     return await orig_publish_module(endpoint, module, transport)
+medir-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/app/pact/publication.py", line 171, in publish_module
+medir-1  |     response.raise_for_status()
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+medir-1  |     raise HTTPStatusError(message, request=request, response=self)
+medir-1  | httpx.HTTPStatusError: Client error '400 Bad Request' for url 'http://opa:8181/v1/policies/pact'
+medir-1  | For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+[Kmedir-1 exited with code 1
+ Compose Stopping Aborting on container exit...
+ Container gdh-e51-1-025-medir-1 Stopping 
+ Container gdh-e51-1-025-medir-1 Stopped 
+ Container gdh-e51-1-025-mqtt-1 Stopping 
+ Container gdh-e51-1-025-envoy-1 Stopping 
+ Container gdh-e51-1-025-opa-1 Stopping 
+envoy-1  | [2026-12-08 15:18:24.499][1][warning][main] [source/server/server.cc:1028] caught ENVOY_SIGTERM
+opa-1    | {"level":"info","msg":"Shutting down...","time":"2026-12-08T15:18:24Z"}
+opa-1    | {"level":"info","msg":"Server shutdown.","time":"2026-12-08T15:18:24Z"}
+opa-1    | {"level":"info","msg":"Listener exited.","time":"2026-12-08T15:18:24Z"}
+mqtt-1   | 1796743104: mosquitto version 2.0.22 terminating
+ Container gdh-e51-1-025-opa-1 Stopped 
+[Kopa-1 exited with code 0
+ Container gdh-e51-1-025-envoy-1 Stopped 
+[Kenvoy-1 exited with code 0
+ Container gdh-e51-1-025-mqtt-1 Stopped 
+[Kmqtt-1 exited with code 0
+
+ Container gdh-e51-1-025-medir-1 Stopping 
+ Container gdh-e51-1-025-medir-1 Stopped 
+ Container gdh-e51-1-025-medir-1 Removing 
+ Container gdh-e51-1-025-medir-1 Removed 
+ Container gdh-e51-1-025-opa-1 Stopping 
+ Container gdh-e51-1-025-mqtt-1 Stopping 
+ Container gdh-e51-1-025-envoy-1 Stopping 
+ Container gdh-e51-1-025-opa-1 Stopped 
+ Container gdh-e51-1-025-opa-1 Removing 
+ Container gdh-e51-1-025-mqtt-1 Stopped 
+ Container gdh-e51-1-025-mqtt-1 Removing 
+ Container gdh-e51-1-025-envoy-1 Stopped 
+ Container gdh-e51-1-025-envoy-1 Removing 
+ Container gdh-e51-1-025-mqtt-1 Removed 
+ Container gdh-e51-1-025-opa-1 Removed 
+ Container gdh-e51-1-025-envoy-1 Removed 
+ Network gdh-e51-1-025_default Removing 
+ Network gdh-e51-1-025_default Removed 

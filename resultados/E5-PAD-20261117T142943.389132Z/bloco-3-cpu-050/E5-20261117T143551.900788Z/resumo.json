@@ -1,0 +1,81 @@
+{
+  "executado_em_utc": "2026-11-17T14:35:51.900788+00:00",
+  "plataforma": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "opa": null,
+  "ciclos": 40,
+  "ciclos_de_aquecimento": 5,
+  "pausa_entre_sondagens_ms": 5.0,
+  "sha256": {
+    "medir.py": "0e6fb443b97f0ebe1935dbb411b6745fa816bfd3c53bb1b92dbfbd24236b397c",
+    "runtime.py": "2d5e92a22d29eb13799723b2138832f36c1aa74f36294dd50bc90d22b741b2c9"
+  },
+  "transicoes": {
+    "ativacao": {
+      "transicoes": 40,
+      "confirmacao_mqtt_ms": {
+        "min": 0.7852,
+        "mediana": 0.94925,
+        "p95": 1.5806,
+        "max": 13.948803
+      },
+      "confirmacao_opa_ms": {
+        "min": 54.961811,
+        "mediana": 113.734466,
+        "p95": 188.394414,
+        "max": 298.374874
+      },
+      "limite_inferior_ms": {
+        "min": 37.2523,
+        "mediana": 92.398713,
+        "p95": 134.271303,
+        "max": 172.101885
+      },
+      "primeira_resposta_ms": {
+        "min": 66.671413,
+        "mediana": 123.50887549999999,
+        "p95": 203.284682,
+        "max": 306.964073
+      },
+      "largura_intervalo_ms": {
+        "min": 24.518898,
+        "mediana": 31.129651,
+        "p95": 81.518493,
+        "max": 134.862188
+      }
+    },
+    "revogacao": {
+      "transicoes": 40,
+      "confirmacao_mqtt_ms": {
+        "min": 0.790301,
+        "mediana": 0.9499,
+        "p95": 1.3459,
+        "max": 1.536999
+      },
+      "confirmacao_opa_ms": {
+        "min": 46.946201,
+        "mediana": 88.71194700000001,
+        "p95": 139.720511,
+        "max": 146.41283
+      },
+      "limite_inferior_ms": {
+        "min": 0.8507,
+        "mediana": 63.2607035,
+        "p95": 124.049602,
+        "max": 129.902889
+      },
+      "primeira_resposta_ms": {
+        "min": 67.035094,
+        "mediana": 127.01494600000001,
+        "p95": 184.602238,
+        "max": 189.785484
+      },
+      "largura_intervalo_ms": {
+        "min": 55.532204,
+        "mediana": 64.207407,
+        "p95": 83.068301,
+        "max": 90.884219
+      }
+    }
+  }
+}

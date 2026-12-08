@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "Se você utilizar estes artefatos experimentais, por favor cite conforme os metadados abaixo."
+type: software
+title: "Artefatos experimentais: Um Modelo de Controle de Acesso Contextual para Gêmeos Digitais Humanos em Saúde Laboral e Mental"
+authors:
+  - family-names: "Silva"
+    given-names: "Lucas Santos"
+    affiliation: "Universidade Federal do Maranhão (UFMA)"
+    email: "lucas.ss3@ufma.br"
+  - family-names: "Ribeiro Filho"
+    given-names: "José Daniel Pereira"
+    affiliation: "Universidade Federal do Maranhão (UFMA)"
+    email: "josedaniel@lsdi.ufma.br"
+  - family-names: "Silva"
+    given-names: "Francisco José da Silva e"
+    affiliation: "Universidade Federal do Maranhão (UFMA)"
+    email: "francisco.silva@ufma.br"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/LucasCodo/hdt-contextual-access-control-artifacts"
+keywords:
+  - "human digital twin"
+  - "access control"
+  - "open policy agent"
+  - "rego"
+  - "occupational health"
+  - "contextual authorization"
+preferred-citation:
+  type: conference-paper
+  title: "Um Modelo de Controle de Acesso Contextual para Gêmeos Digitais Humanos em Saúde Laboral e Mental"
+  authors:
+    - family-names: "Silva"
+      given-names: "Lucas Santos"
+      affiliation: "Universidade Federal do Maranhão (UFMA)"
+    - family-names: "Ribeiro Filho"
+      given-names: "José Daniel Pereira"
+      affiliation: "Universidade Federal do Maranhão (UFMA)"
+    - family-names: "Silva"
+      given-names: "Francisco José da Silva e"
+      affiliation: "Universidade Federal do Maranhão (UFMA)"
+  year: 2027

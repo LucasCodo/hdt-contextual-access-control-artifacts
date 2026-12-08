@@ -1,0 +1,46 @@
+{
+  "services": {
+    "mqtt": {
+      "cpus": 1.0,
+      "mem_limit": "512m"
+    },
+    "opa": {
+      "cpus": 1.0,
+      "mem_limit": "512m"
+    },
+    "envoy": {
+      "cpus": 1.0,
+      "mem_limit": "512m"
+    },
+    "medir": {
+      "cpus": 1.0,
+      "mem_limit": "512m",
+      "entrypoint": [
+        "python",
+        "-B",
+        "/ensaio/e5_1_breakdown.py",
+        "--ciclos",
+        "30"
+      ],
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "C:/Users/luss1/Desktop/Mestrado/Novo artigo/experimentos/latencia/medir.py",
+          "target": "/ensaio/medir.py",
+          "read_only": true
+        },
+        {
+          "type": "bind",
+          "source": "C:/Users/luss1/Desktop/Mestrado/Novo artigo/experimentos/latencia/e5_1_breakdown.py",
+          "target": "/ensaio/e5_1_breakdown.py",
+          "read_only": true
+        },
+        {
+          "type": "bind",
+          "source": "C:/Users/luss1/Desktop/Mestrado/Novo artigo/experimentos/resultados/E5-EXP-20261208T153317Z/E51/bloco-1-cpu-100",
+          "target": "/resultados"
+        }
+      ]
+    }
+  }
+}

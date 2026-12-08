@@ -1,0 +1,27 @@
+{
+  "services": {
+    "envoy": {
+      "cpus": 0.5,
+      "mem_limit": "512m"
+    },
+    "medir": {
+      "cpus": 0.5,
+      "mem_limit": "512m",
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "./resultados/E5-PAD-20261117T142943.389132Z/bloco-3-cpu-050",
+          "target": "/resultados"
+        }
+      ]
+    },
+    "mqtt": {
+      "cpus": 0.5,
+      "mem_limit": "512m"
+    },
+    "opa": {
+      "cpus": 0.5,
+      "mem_limit": "512m"
+    }
+  }
+}

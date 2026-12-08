@@ -1,0 +1,24 @@
+{
+  "organization": {
+    "unit_graph": {
+      "U3": [
+        "U2"
+      ],
+      "U2": [
+        "U1"
+      ],
+      "U4": [
+        "U1"
+      ],
+      "U5": [
+        "U3"
+      ],
+      "U1": []
+    }
+  },
+  "active_episodes": [],
+  "active_event_windows": {
+    "STRESS_SPIKE": "2026-11-09T10:00:00-03:00"
+  },
+  "active_event_latches": {}
+}

@@ -1,0 +1,16 @@
+<policy>    ::= <rule>+
+<rule>      ::= "RULE" <id> "ALLOW" "ON" <access> "IF" <cond> [ "WHEN" <lifecycle> ] ";"
+<access>    ::= <action> <target> | <access> "OR" <action> <target>
+<target>    ::= <string> | <object_set_id>
+<action>    ::= "GET" | "POST" | "PUT" | "PATCH" | "DELETE" | "PUBLISH" | "SUBSCRIBE"
+<cond>      ::= <conj> | <cond> "OR" <conj>
+<conj>      ::= <atom> | <conj> "AND" <atom>
+<atom>      ::= "(" <cond> ")" | <pred>
+<pred>      ::= <term> <op> <term>
+              | "SCOPE" "(" <unit_id> ")"
+              | "WINDOW" "(" <iso_time> "," <iso_time> ")"
+<op>        ::= "==" | "!=" | "<" | "<=" | ">" | ">=" | "IN" | "NOT_IN"
+<term>      ::= <field> | <literal> | <set>
+<lifecycle> ::= "EPISODE" <event_id>
+              | "EVENT" <event_id> "UNTIL" <event_id>
+              | "EVENT" <event_id> "FOR" <seconds>

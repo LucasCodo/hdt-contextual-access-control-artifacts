@@ -1,0 +1,16 @@
+﻿id,expected_code,observed_code,rejected,ok
+M01_negation,E_FORBIDDEN_NEGATION,E_FORBIDDEN_NEGATION,True,True
+M02_missing_allow,E_SYNTAX,E_SYNTAX,True,True
+M03_missing_semicolon,E_SYNTAX,E_SYNTAX,True,True
+M04_bad_operator,E_SYNTAX,E_SYNTAX,True,True
+M05_empty_if,E_SYNTAX,E_SYNTAX,True,True
+M06_duplicate_id,E_DUPLICATE_RULE_ID,E_DUPLICATE_RULE_ID,True,True
+M07_unknown_object,E_UNKNOWN_OBJECT,E_UNKNOWN_OBJECT,True,True
+M08_mqtt_on_http,E_ACTION_INCOMPATIBLE,E_ACTION_INCOMPATIBLE,True,True
+M09_http_on_mqtt,E_ACTION_INCOMPATIBLE,E_ACTION_INCOMPATIBLE,True,True
+M10_unknown_unit,E_UNKNOWN_UNIT,E_UNKNOWN_UNIT,True,True
+M11_inverted_window,E_INVALID_WINDOW,E_INVALID_WINDOW,True,True
+M12_bad_timestamp,E_INVALID_WINDOW,E_INVALID_WINDOW,True,True
+M13_zero_ttl,E_INVALID_LIFECYCLE,E_INVALID_LIFECYCLE,True,True
+M14_same_until,E_INVALID_LIFECYCLE,E_INVALID_LIFECYCLE,True,True
+M15_unknown_field,E_UNKNOWN_FIELD,E_UNKNOWN_FIELD,True,True

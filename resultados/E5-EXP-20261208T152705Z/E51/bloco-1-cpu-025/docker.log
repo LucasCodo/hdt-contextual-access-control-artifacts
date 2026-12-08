@@ -1,0 +1,161 @@
+ Network gdh-e51-1-025_default Creating 
+ Network gdh-e51-1-025_default Created 
+ Container gdh-e51-1-025-envoy-1 Creating 
+ Container gdh-e51-1-025-opa-1 Creating 
+ Container gdh-e51-1-025-mqtt-1 Creating 
+ Container gdh-e51-1-025-opa-1 Created 
+ Container gdh-e51-1-025-envoy-1 Created 
+ Container gdh-e51-1-025-mqtt-1 Created 
+ Container gdh-e51-1-025-medir-1 Creating 
+ Container gdh-e51-1-025-medir-1 Created 
+Attaching to envoy-1, medir-1, mqtt-1, opa-1
+ Container gdh-e51-1-025-mqtt-1 Starting 
+ Container gdh-e51-1-025-envoy-1 Starting 
+ Container gdh-e51-1-025-opa-1 Starting 
+ Container gdh-e51-1-025-mqtt-1 Started 
+mqtt-1  | 1796743626: mosquitto version 2.0.22 starting
+mqtt-1  | 1796743626: Config loaded from /ensaio/mosquitto.conf.
+mqtt-1  | 1796743626: Opening ipv4 listen socket on port 1883.
+mqtt-1  | 1796743626: Opening ipv6 listen socket on port 1883.
+mqtt-1  | 1796743626: mosquitto version 2.0.22 running
+ Container gdh-e51-1-025-envoy-1 Started 
+ Container gdh-e51-1-025-opa-1 Started 
+ Container gdh-e51-1-025-medir-1 Starting 
+ Container gdh-e51-1-025-medir-1 Started 
+envoy-1  | [2026-12-08 15:27:07.515][1][warning][main] [source/server/server.cc:1059] There is no configured limit to the number of allowed active downstream connections. Configure a limit in `envoy.resource_monitors.global_downstream_max_connections` resource monitor.
+opa-1    | {"addrs":["0.0.0.0:8181"],"diagnostic-addrs":[],"fields.time":"2026-12-08T15:27:07.718050876Z","level":"info","msg":"Initializing server.","time":"2026-12-08T15:27:07Z"}
+opa-1    | {"fields.time":"2026-12-08T15:27:07.724485376Z","level":"warning","msg":"OPA running with uid or gid 0. Running OPA with root privileges is not recommended.","time":"2026-12-08T15:27:07Z"}
+opa-1    | {"addr":":9191","dry-run":false,"enable-reflection":false,"level":"info","msg":"Starting gRPC server.","path":"pact/authz/envoy_decision","query":"","time":"2026-12-08T15:27:07Z"}
+opa-1    | {"client_addr":"172.31.0.5:45162","level":"info","msg":"Received request.","req_id":1,"req_method":"GET","req_path":"/health","time":"2026-12-08T15:27:15Z"}
+opa-1    | {"client_addr":"172.31.0.5:45162","level":"info","msg":"Sent response.","req_id":1,"req_method":"GET","req_path":"/health","resp_bytes":3,"resp_duration":0.7429,"resp_status":200,"time":"2026-12-08T15:27:15Z"}
+opa-1    | {"client_addr":"172.31.0.5:45162","level":"info","msg":"Received request.","req_id":2,"req_method":"GET","req_path":"/v1/policies","time":"2026-12-08T15:27:15Z"}
+opa-1    | {"client_addr":"172.31.0.5:45162","level":"info","msg":"Sent response.","req_id":2,"req_method":"GET","req_path":"/v1/policies","resp_bytes":14,"resp_duration":0.1966,"resp_status":200,"time":"2026-12-08T15:27:15Z"}
+opa-1    | {"client_addr":"172.31.0.5:45172","level":"info","msg":"Received request.","req_id":3,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:27:15Z"}
+opa-1    | {"client_addr":"172.31.0.5:45172","level":"info","msg":"Sent response.","req_id":3,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":113.503301,"resp_status":200,"time":"2026-12-08T15:27:15Z"}
+mqtt-1   | 1796743635: New connection from 172.31.0.5:46029 on port 1883.
+mqtt-1   | 1796743635: New client connected from 172.31.0.5:46029 as pact-e51 (p2, c0, k60).
+mqtt-1   | 1796743635: New connection from 172.31.0.5:37375 on port 1883.
+mqtt-1   | 1796743635: New client connected from 172.31.0.5:37375 as auto-127EB56C-2D42-C8C0-13B4-C9DFB6473B7C (p2, c1, k60).
+opa-1    | {"client_addr":"172.31.0.5:45188","level":"info","msg":"Received request.","req_id":4,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T15:27:15Z"}
+opa-1    | {"client_addr":"172.31.0.5:45188","level":"info","msg":"Sent response.","req_id":4,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":137.5409,"resp_status":200,"time":"2026-12-08T15:27:15Z"}
+mqtt-1   | 1796743643: Client auto-127EB56C-2D42-C8C0-13B4-C9DFB6473B7C disconnected.
+mqtt-1   | 1796743643: Client pact-e51 disconnected.
+medir-1  | Traceback (most recent call last):
+medir-1  |   File "/ensaio/e5_1_breakdown.py", line 124, in transition
+medir-1  |     status = await query(gateway, doctor)
+medir-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/ensaio/medir.py", line 151, in query
+medir-1  |     response = await gateway.get("/observations", headers=headers)
+medir-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpx/_client.py", line 1768, in get
+medir-1  |     return await self.request(
+medir-1  |            ^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpx/_client.py", line 1540, in request
+medir-1  |     return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+medir-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpx/_client.py", line 1629, in send
+medir-1  |     response = await self._send_handling_auth(
+medir-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpx/_client.py", line 1657, in _send_handling_auth
+medir-1  |     response = await self._send_handling_redirects(
+medir-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpx/_client.py", line 1694, in _send_handling_redirects
+medir-1  |     response = await self._send_single_request(request)
+medir-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpx/_client.py", line 1730, in _send_single_request
+medir-1  |     response = await transport.handle_async_request(request)
+medir-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpx/_transports/default.py", line 394, in handle_async_request
+medir-1  |     resp = await self._pool.handle_async_request(req)
+medir-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+medir-1  |     raise exc from None
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+medir-1  |     response = await connection.handle_async_request(
+medir-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpcore/_async/connection.py", line 103, in handle_async_request
+medir-1  |     return await self._connection.handle_async_request(request)
+medir-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpcore/_async/http11.py", line 136, in handle_async_request
+medir-1  |     raise exc
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpcore/_async/http11.py", line 106, in handle_async_request
+medir-1  |     ) = await self._receive_response_headers(**kwargs)
+medir-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpcore/_async/http11.py", line 177, in _receive_response_headers
+medir-1  |     event = await self._receive_event(timeout=timeout)
+medir-1  |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpcore/_async/http11.py", line 217, in _receive_event
+medir-1  |     data = await self._network_stream.read(
+medir-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/httpcore/_backends/anyio.py", line 35, in read
+medir-1  |     return await self._stream.receive(max_bytes=max_bytes)
+medir-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 1407, in receive
+medir-1  |     await self._protocol.read_event.wait()
+medir-1  |   File "/usr/local/lib/python3.12/asyncio/locks.py", line 212, in wait
+medir-1  |     await fut
+medir-1  | asyncio.exceptions.CancelledError
+medir-1  | 
+medir-1  | The above exception was the direct cause of the following exception:
+medir-1  | 
+medir-1  | Traceback (most recent call last):
+medir-1  |   File "/ensaio/e5_1_breakdown.py", line 270, in <module>
+medir-1  |     main()
+medir-1  |   File "/ensaio/e5_1_breakdown.py", line 262, in main
+medir-1  |     records, opa_version = asyncio.run(measure(identity, args.ciclos))
+medir-1  |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+medir-1  |     return runner.run(main)
+medir-1  |            ^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+medir-1  |     return self._loop.run_until_complete(task)
+medir-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+medir-1  |     return future.result()
+medir-1  |            ^^^^^^^^^^^^^^^
+medir-1  |   File "/ensaio/e5_1_breakdown.py", line 192, in measure
+medir-1  |     record = await transition(
+medir-1  |              ^^^^^^^^^^^^^^^^^
+medir-1  |   File "/ensaio/e5_1_breakdown.py", line 122, in transition
+medir-1  |     async with asyncio.timeout(TIMEOUT_S):
+medir-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+medir-1  |   File "/usr/local/lib/python3.12/asyncio/timeouts.py", line 115, in __aexit__
+medir-1  |     raise TimeoutError from exc_val
+medir-1  | TimeoutError
+[Kmedir-1 exited with code 1
+ Compose Stopping Aborting on container exit...
+ Container gdh-e51-1-025-medir-1 Stopping 
+ Container gdh-e51-1-025-medir-1 Stopped 
+ Container gdh-e51-1-025-opa-1 Stopping 
+ Container gdh-e51-1-025-mqtt-1 Stopping 
+ Container gdh-e51-1-025-envoy-1 Stopping 
+opa-1    | {"level":"info","msg":"Shutting down...","time":"2026-12-08T15:27:24Z"}
+opa-1    | {"level":"info","msg":"Server shutdown.","time":"2026-12-08T15:27:24Z"}
+opa-1    | {"level":"info","msg":"Listener exited.","time":"2026-12-08T15:27:24Z"}
+envoy-1  | [2026-12-08 15:27:24.518][1][warning][main] [source/server/server.cc:1028] caught ENVOY_SIGTERM
+mqtt-1   | 1796743644: mosquitto version 2.0.22 terminating
+ Container gdh-e51-1-025-opa-1 Stopped 
+[Kopa-1 exited with code 0
+ Container gdh-e51-1-025-envoy-1 Stopped 
+[Kenvoy-1 exited with code 0
+ Container gdh-e51-1-025-mqtt-1 Stopped 
+[Kmqtt-1 exited with code 0
+
+ Container gdh-e51-1-025-medir-1 Stopping 
+ Container gdh-e51-1-025-medir-1 Stopped 
+ Container gdh-e51-1-025-medir-1 Removing 
+ Container gdh-e51-1-025-medir-1 Removed 
+ Container gdh-e51-1-025-opa-1 Stopping 
+ Container gdh-e51-1-025-envoy-1 Stopping 
+ Container gdh-e51-1-025-mqtt-1 Stopping 
+ Container gdh-e51-1-025-opa-1 Stopped 
+ Container gdh-e51-1-025-opa-1 Removing 
+ Container gdh-e51-1-025-envoy-1 Stopped 
+ Container gdh-e51-1-025-envoy-1 Removing 
+ Container gdh-e51-1-025-mqtt-1 Stopped 
+ Container gdh-e51-1-025-mqtt-1 Removing 
+ Container gdh-e51-1-025-opa-1 Removed 
+ Container gdh-e51-1-025-envoy-1 Removed 
+ Container gdh-e51-1-025-mqtt-1 Removed 
+ Network gdh-e51-1-025_default Removing 
+ Network gdh-e51-1-025_default Removed 
