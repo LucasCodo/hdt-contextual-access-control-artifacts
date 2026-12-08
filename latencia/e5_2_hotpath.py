@@ -18,7 +18,6 @@ from medir import (
     ENVOY,
     OPA,
     TWIN,
-    ExperimentalIdentity,
     Origin,
     wait_for_http,
 )

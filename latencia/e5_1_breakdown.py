@@ -38,7 +38,8 @@ from medir import (
     wait_for,
     wait_for_http,
 )
-from pact.config import Capability, Installation, Parameter
+import pact.config as pact_config
+from pact.config import Capability, Installation
 import pact.publication as pact_publication
 from pact.mqtt_events import MqttEvents, MqttSettings
 import pact.runtime as pact_runtime
@@ -46,16 +47,14 @@ from pact.runtime import EventRuntime
 
 
 def policy_e5():
+    role_binding = "subject.profession" if hasattr(pact_config, "Parameter") else "identity.professional_role"
     installation = Installation(
         "Ensaio E5", "", f"{OPA}/v1/policies/pact",
         (
             Capability("observations", "resource", "Observações", "", "/observations",
                        actions=("GET",), recipient_id="api"),
-            Capability("observations_range", "resource", "Observações por intervalo", "", "/observations/range",
-                       actions=("GET",), recipient_id="api",
-                       parameters=(Parameter("limit", "query", "integer", required=False),)),
         ),
-        (Capability("role", "attribute", "Função", "", "subject.profession", "string"),),
+        (Capability("role", "attribute", "Função", "", role_binding, "string"),),
         {"api": {
             "id": "api", "issuer": ISSUER, "http_origin": "http://medir:8080",
             "certificate_uri": "spiffe://hdt/e5/api", "attributes": {"entity_type": "component"},
@@ -91,23 +90,24 @@ class BreakdownRuntime(EventRuntime):
 
     async def publish(self):
         changes_pending = self.pending
-        orig_publish_module = pact_publication.publish_module
+        pub_attr = "publish_module" if hasattr(pact_publication, "publish_module") else "publish_policy"
+        orig_pub = getattr(pact_publication, pub_attr)
 
-        async def timed_publish_module(endpoint, module, transport=None):
+        async def timed_publish(*args, **kwargs):
             self.t2_before_opa_ns = time.perf_counter_ns()
             try:
-                return await orig_publish_module(endpoint, module, transport)
+                return await orig_pub(*args, **kwargs)
             except httpx.HTTPStatusError as exc:
                 print("OPA HTTP ERROR:", exc.response.status_code, exc.response.text, flush=True)
                 raise
             finally:
                 self.t3_after_opa_ns = time.perf_counter_ns()
 
-        pact_publication.publish_module = timed_publish_module
+        setattr(pact_publication, pub_attr, timed_publish)
         try:
             await super().publish()
         finally:
-            pact_publication.publish_module = orig_publish_module
+            setattr(pact_publication, pub_attr, orig_pub)
         if changes_pending and not self.pending:
             self.publications += 1
 

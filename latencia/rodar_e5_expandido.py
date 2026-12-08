@@ -264,13 +264,15 @@ def measure_pact_manager_idle():
     name = f"{project}-gestor-1"
     samples = []
     code = (
-        "import asyncio, tempfile, time; "
+        "import tempfile, time; "
         "from pathlib import Path; "
+        "import pact.config as pact_config; "
         "from pact.runtime import EventRuntime; "
         "from pact.config import Capability, Installation; "
+        "binding = 'subject.profession' if hasattr(pact_config, 'Parameter') else 'identity.professional_role'; "
         "inst = Installation('E5', '', 'http://127.0.0.1:8181/v1/policies/pact', "
         "(Capability('obs', 'resource', 'Obs', '', '/observations', actions=('GET',), recipient_id='api'),), "
-        "(Capability('role', 'attribute', 'Role', '', 'subject.profession', 'string'),), "
+        "(Capability('role', 'attribute', 'Role', '', binding, 'string'),), "
         "{'api': {'id':'api','issuer':'https://e5.local','http_origin':'http://127.0.0.1:8080','certificate_uri':'spiffe://hdt/e5/api','attributes':{'entity_type':'component'}}}); "
         "rt = EventRuntime(inst, 'owner', Path(tempfile.mkdtemp())/'pact.db', 'hdt-e5'); "
         "time.sleep(10)"
