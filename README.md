@@ -16,19 +16,26 @@ O cenário de avaliação modela a trabalhadora fictícia **Alice**, acompanhada
 │   ├── alice_policy.hdtpol     # Política canônica (R00–R39)
 │   ├── compiler.py             # Parser, validador estático e transpilador BNF -> Rego v1
 │   └── run_bnf_experiments.py  # Executor de E6 (validação estática, equivalência e ablação)
-├── latencia/                   # Experimento E5 (propagação em contêineres)
+├── latencia/                   # Experimento E5 (propagação e desempenho em contêineres)
 │   ├── compose.yaml            # Topologia isolada (Mosquitto, OPA, Envoy e medidor)
 │   ├── medir.py                # Medição de latência e checagem de decisões HTTP
 │   ├── padronizar.py           # Campanha com limites de 0,25 / 0,50 / 1,00 vCPU
 │   ├── comparar.py             # Validação de campanhas e geração de gráfico PDF
+│   ├── rodar_e5_expandido.py   # Orquestrador de E5.1, E5.2a, E5.2b e E5.3
+│   ├── e5_1_breakdown.py       # E5.1: breakdown por estágio (MQTT -> pact -> OPA -> Envoy)
+│   ├── e5_2_hotpath.py         # E5.2a: sobrecarga do hot path (baseline vs. authz)
+│   ├── e5_2b_escala_regras.py  # E5.2b: escala do tempo de decisão por nº de regras
 │   ├── envoy.yaml              # Configuração do gateway Envoy (JWT + ext_authz gRPC)
+│   ├── envoy_authz.yaml        # Envoy com ext_authz habilitado (E5.2a)
+│   ├── envoy_baseline.yaml     # Envoy sem ext_authz para baseline (E5.2a)
 │   ├── opa.yaml                # Plugin envoy_ext_authz_grpc do OPA
 │   └── mosquitto.conf          # Broker MQTT privado do ensaio
 ├── resultados/                 # Resultados arquivados citados no artigo
 │   ├── 20261127T014214.451574Z/       # E1–E4 (511 casos)
 │   ├── BNF-20261201T180632Z/          # E6 (BNF, 511 casos + TTL + ablação nos 3 eixos)
 │   ├── E5-20261117T140419.462542Z/    # E5 piloto (40 ciclos)
-│   └── E5-PAD-20261117T142943.389132Z/# E5 campanha padronizada (3 blocos x 3 limites de CPU)
+│   ├── E5-PAD-20261117T142943.389132Z/# E5 campanha padronizada (3 blocos x 3 limites de CPU)
+│   └── E5-EXP-20261208T153317Z/       # E5 expandido (E5.1, E5.2a, E5.2b e E5.3)
 ├── requirements.txt            # Dependência opcional (reportlab para gráfico do E5)
 ├── CITATION.cff                # Metadados de citação
 ├── .zenodo.json                # Metadados de integração GitHub -> Zenodo
@@ -135,6 +142,17 @@ python -B comparar.py "../resultados/<pasta-da-campanha>"
 Arquivos arquivados do E5:
 - Piloto: [resumo.json](resultados/E5-20261117T140419.462542Z/resumo.json) · [latencias.csv](resultados/E5-20261117T140419.462542Z/latencias.csv)
 - Campanha padronizada: [protocolo.json](resultados/E5-PAD-20261117T142943.389132Z/protocolo.json) · [ambiente.json](resultados/E5-PAD-20261117T142943.389132Z/ambiente.json) · [grafico.csv](resultados/E5-PAD-20261117T142943.389132Z/grafico.csv) · [grafico.pdf](resultados/E5-PAD-20261117T142943.389132Z/grafico.pdf)
+
+### Experimentos expandidos: E5.1, E5.2a, E5.2b e E5.3
+
+Para reproduzir a decomposição por estágio (**E5.1**), a sobrecarga do *hot path* com Envoy (`envoy_baseline.yaml` vs. `envoy_authz.yaml`, **E5.2a**), a escala do tempo de decisão conforme o número de regras (**E5.2b**) e o *footprint* de recursos dos contêineres (**E5.3**):
+
+```bash
+cd latencia
+python -B rodar_e5_expandido.py
+```
+
+Arquivos arquivados do E5 expandido: [resumo_consolidado.json](resultados/E5-EXP-20261208T153317Z/resumo_consolidado.json) · [resumo_e5_3.json](resultados/E5-EXP-20261208T153317Z/resumo_e5_3.json).
 
 ---
 

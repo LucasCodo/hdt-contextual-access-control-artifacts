@@ -23,25 +23,25 @@
       "volumes": [
         {
           "type": "bind",
-          "source": "C:/Users/luss1/Desktop/Mestrado/Novo artigo/experimentos/latencia/medir.py",
+          "source": "./latencia/medir.py",
           "target": "/ensaio/medir.py",
           "read_only": true
         },
         {
           "type": "bind",
-          "source": "C:/Users/luss1/Desktop/Mestrado/Novo artigo/experimentos/latencia/e5_2b_escala_regras.py",
+          "source": "./latencia/e5_2b_escala_regras.py",
           "target": "/ensaio/e5_2b_escala_regras.py",
           "read_only": true
         },
         {
           "type": "bind",
-          "source": "C:/Users/luss1/Desktop/Mestrado/Novo artigo/experimentos",
+          "source": ".",
           "target": "/exp",
           "read_only": true
         },
         {
           "type": "bind",
-          "source": "C:/Users/luss1/Desktop/Mestrado/Novo artigo/experimentos/resultados/E5-EXP-20261208T153317Z/E52b",
+          "source": "./resultados/E5-EXP-20261208T153317Z/E52b",
           "target": "/resultados"
         }
       ]
