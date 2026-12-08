@@ -1,0 +1,41 @@
+{
+  "executado_em_utc": "20261208T165550Z",
+  "cenarios": [
+    {
+      "regras": 41,
+      "profundidade": 3,
+      "atualizacao_opa": {
+        "mediana_ms": 14.0641,
+        "p95_ms": 18.327999
+      },
+      "avaliacao_decisao": {
+        "mediana_ms": 0.1744,
+        "p95_ms": 0.32
+      }
+    },
+    {
+      "regras": 200,
+      "profundidade": 5,
+      "atualizacao_opa": {
+        "mediana_ms": 26.893506,
+        "p95_ms": 73.419518
+      },
+      "avaliacao_decisao": {
+        "mediana_ms": 0.17454999999999998,
+        "p95_ms": 0.3093
+      }
+    },
+    {
+      "regras": 1000,
+      "profundidade": 10,
+      "atualizacao_opa": {
+        "mediana_ms": 194.116928,
+        "p95_ms": 205.436529
+      },
+      "avaliacao_decisao": {
+        "mediana_ms": 0.17570000000000002,
+        "p95_ms": 0.3064
+      }
+    }
+  ]
+}

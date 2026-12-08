@@ -1,0 +1,54 @@
+{
+  "idle": {
+    "mqtt": {
+      "mem_mib_mediana": 1.84,
+      "cpu_pct_mediana": 0.04,
+      "amostras": 3
+    },
+    "opa": {
+      "mem_mib_mediana": 15.89,
+      "cpu_pct_mediana": 0.0,
+      "amostras": 3
+    },
+    "envoy": {
+      "mem_mib_mediana": 16.53,
+      "cpu_pct_mediana": 0.67,
+      "amostras": 3
+    },
+    "gestor": {
+      "mem_mib_mediana": 33.29,
+      "cpu_pct_mediana": 0.0,
+      "amostras": 5
+    },
+    "total": {
+      "mem_mib_mediana": 67.55000000000001,
+      "cpu_pct_mediana": 0.7100000000000001
+    }
+  },
+  "carga_50vu": {
+    "mqtt": {
+      "mem_mib_mediana": 1.84,
+      "cpu_pct_mediana": 0.03,
+      "amostras": 3
+    },
+    "opa": {
+      "mem_mib_mediana": 21.5,
+      "cpu_pct_mediana": 31.95,
+      "amostras": 3
+    },
+    "envoy": {
+      "mem_mib_mediana": 17.74,
+      "cpu_pct_mediana": 12.16,
+      "amostras": 3
+    },
+    "gestor": {
+      "mem_mib_mediana": 33.29,
+      "cpu_pct_mediana": 0.0,
+      "amostras": 5
+    },
+    "total": {
+      "mem_mib_mediana": 74.37,
+      "cpu_pct_mediana": 44.14
+    }
+  }
+}

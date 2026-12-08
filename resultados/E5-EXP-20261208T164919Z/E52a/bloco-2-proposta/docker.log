@@ -1,0 +1,75 @@
+ Network gdh-e52ac-2-proposta_default Creating 
+ Network gdh-e52ac-2-proposta_default Created 
+ Container gdh-e52ac-2-proposta-opa-1 Creating 
+ Container gdh-e52ac-2-proposta-envoy-1 Creating 
+ Container gdh-e52ac-2-proposta-mqtt-1 Creating 
+ Container gdh-e52ac-2-proposta-opa-1 Created 
+ Container gdh-e52ac-2-proposta-envoy-1 Created 
+ Container gdh-e52ac-2-proposta-mqtt-1 Created 
+ Container gdh-e52ac-2-proposta-medir-1 Creating 
+ Container gdh-e52ac-2-proposta-medir-1 Created 
+Attaching to envoy-1, medir-1, mqtt-1, opa-1
+ Container gdh-e52ac-2-proposta-envoy-1 Starting 
+ Container gdh-e52ac-2-proposta-mqtt-1 Starting 
+ Container gdh-e52ac-2-proposta-opa-1 Starting 
+ Container gdh-e52ac-2-proposta-envoy-1 Started 
+envoy-1  | [2026-12-08 16:51:16.429][1][warning][main] [source/server/server.cc:1059] There is no configured limit to the number of allowed active downstream connections. Configure a limit in `envoy.resource_monitors.global_downstream_max_connections` resource monitor.
+mqtt-1   | 1796748676: mosquitto version 2.0.22 starting
+mqtt-1   | 1796748676: Config loaded from /ensaio/mosquitto.conf.
+mqtt-1   | 1796748676: Opening ipv4 listen socket on port 1883.
+mqtt-1   | 1796748676: Opening ipv6 listen socket on port 1883.
+mqtt-1   | 1796748676: mosquitto version 2.0.22 running
+ Container gdh-e52ac-2-proposta-mqtt-1 Started 
+ Container gdh-e52ac-2-proposta-opa-1 Started 
+ Container gdh-e52ac-2-proposta-medir-1 Starting 
+opa-1    | {"addrs":["0.0.0.0:8181"],"diagnostic-addrs":[],"fields.time":"2026-12-08T16:51:16.943691623Z","level":"info","msg":"Initializing server.","time":"2026-12-08T16:51:16Z"}
+opa-1    | {"fields.time":"2026-12-08T16:51:16.943970723Z","level":"warning","msg":"OPA running with uid or gid 0. Running OPA with root privileges is not recommended.","time":"2026-12-08T16:51:16Z"}
+opa-1    | {"addr":":9191","dry-run":false,"enable-reflection":false,"level":"info","msg":"Starting gRPC server.","path":"pact/authz/envoy_decision","query":"","time":"2026-12-08T16:51:16Z"}
+ Container gdh-e52ac-2-proposta-medir-1 Started 
+opa-1    | {"client_addr":"172.31.0.5:54696","level":"info","msg":"Received request.","req_id":1,"req_method":"GET","req_path":"/health","time":"2026-12-08T16:51:18Z"}
+opa-1    | {"client_addr":"172.31.0.5:54696","level":"info","msg":"Sent response.","req_id":1,"req_method":"GET","req_path":"/health","resp_bytes":3,"resp_duration":0.4101,"resp_status":200,"time":"2026-12-08T16:51:18Z"}
+opa-1    | {"client_addr":"172.31.0.5:54708","level":"info","msg":"Received request.","req_id":2,"req_method":"PUT","req_path":"/v1/policies/pact","time":"2026-12-08T16:51:18Z"}
+opa-1    | {"client_addr":"172.31.0.5:54708","level":"info","msg":"Sent response.","req_id":2,"req_method":"PUT","req_path":"/v1/policies/pact","resp_bytes":3,"resp_duration":28.768402,"resp_status":200,"time":"2026-12-08T16:51:18Z"}
+medir-1  | Modo proposta: 1 VUs (3.0s warmup + 8.0s)...
+medir-1  |   1 VUs -> 197.6 req/s, P50=4.61 ms, P95=6.70 ms, erros=0
+medir-1  | Modo proposta: 10 VUs (3.0s warmup + 8.0s)...
+medir-1  |   10 VUs -> 235.5 req/s, P50=29.65 ms, P95=100.23 ms, erros=0
+medir-1  | Modo proposta: 50 VUs (3.0s warmup + 8.0s)...
+medir-1  |   50 VUs -> 173.3 req/s, P50=194.76 ms, P95=775.70 ms, erros=0
+medir-1  | Modo proposta: 100 VUs (3.0s warmup + 8.0s)...
+medir-1  |   100 VUs -> 174.7 req/s, P50=383.93 ms, P95=1506.61 ms, erros=0
+[Kmedir-1 exited with code 0
+ Compose Stopping Aborting on container exit...
+ Container gdh-e52ac-2-proposta-medir-1 Stopping 
+ Container gdh-e52ac-2-proposta-medir-1 Stopped 
+ Container gdh-e52ac-2-proposta-opa-1 Stopping 
+ Container gdh-e52ac-2-proposta-envoy-1 Stopping 
+ Container gdh-e52ac-2-proposta-mqtt-1 Stopping 
+envoy-1  | [2026-12-08 16:52:06.417][1][warning][main] [source/server/server.cc:1028] caught ENVOY_SIGTERM
+opa-1    | {"level":"info","msg":"Shutting down...","time":"2026-12-08T16:52:06Z"}
+opa-1    | {"level":"info","msg":"Server shutdown.","time":"2026-12-08T16:52:06Z"}
+mqtt-1   | 1796748726: mosquitto version 2.0.22 terminating
+ Container gdh-e52ac-2-proposta-opa-1 Stopped 
+[Kopa-1 exited with code 0
+ Container gdh-e52ac-2-proposta-envoy-1 Stopped 
+ Container gdh-e52ac-2-proposta-mqtt-1 Stopped 
+[Kenvoy-1 exited with code 0
+[Kmqtt-1 exited with code 0
+ Container gdh-e52ac-2-proposta-medir-1 Stopping 
+ Container gdh-e52ac-2-proposta-medir-1 Stopped 
+ Container gdh-e52ac-2-proposta-medir-1 Removing 
+ Container gdh-e52ac-2-proposta-medir-1 Removed 
+ Container gdh-e52ac-2-proposta-envoy-1 Stopping 
+ Container gdh-e52ac-2-proposta-mqtt-1 Stopping 
+ Container gdh-e52ac-2-proposta-opa-1 Stopping 
+ Container gdh-e52ac-2-proposta-envoy-1 Stopped 
+ Container gdh-e52ac-2-proposta-envoy-1 Removing 
+ Container gdh-e52ac-2-proposta-mqtt-1 Stopped 
+ Container gdh-e52ac-2-proposta-mqtt-1 Removing 
+ Container gdh-e52ac-2-proposta-opa-1 Stopped 
+ Container gdh-e52ac-2-proposta-opa-1 Removing 
+ Container gdh-e52ac-2-proposta-mqtt-1 Removed 
+ Container gdh-e52ac-2-proposta-envoy-1 Removed 
+ Container gdh-e52ac-2-proposta-opa-1 Removed 
+ Network gdh-e52ac-2-proposta_default Removing 
+ Network gdh-e52ac-2-proposta_default Removed 

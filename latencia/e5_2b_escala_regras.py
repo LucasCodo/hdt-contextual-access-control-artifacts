@@ -96,7 +96,7 @@ async def benchmark():
                 if i >= 5:
                     put_times.append(dt)
 
-            # 2) Tempo de avaliação de decisão no OPA (50 warmup + 1000 medidas)
+            # 2) Tempo interno de avaliação de decisão no OPA (?metrics=true, 50 warmup + 1000 medidas)
             payload = {
                 "input": {
                     "action": "GET",
@@ -114,11 +114,11 @@ async def benchmark():
             }
             eval_times = []
             for i in range(1050):
-                t0 = time.perf_counter_ns()
-                resp = await opa.post("/v1/data/hdt/bnf/decision", json=payload)
-                dt = (time.perf_counter_ns() - t0) / 1e6
+                resp = await opa.post("/v1/data/hdt/bnf/decision?metrics=true", json=payload)
                 resp.raise_for_status()
-                assert resp.json()["result"]["allow"] is True
+                body = resp.json()
+                assert body["result"]["allow"] is True
+                dt = body["metrics"]["timer_rego_query_eval_ns"] / 1e6
                 if i >= 50:
                     eval_times.append(dt)
 

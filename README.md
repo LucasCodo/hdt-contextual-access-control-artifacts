@@ -35,7 +35,7 @@ O cenário de avaliação modela a trabalhadora fictícia **Alice**, acompanhada
 │   ├── BNF-20261201T180632Z/          # E6 (BNF, 511 casos + TTL + ablação nos 3 eixos)
 │   ├── E5-20261117T140419.462542Z/    # E5 piloto (40 ciclos)
 │   ├── E5-PAD-20261117T142943.389132Z/# E5 campanha padronizada (3 blocos x 3 limites de CPU)
-│   └── E5-EXP-20261208T153317Z/       # E5 expandido (E5.1, E5.2a, E5.2b e E5.3)
+│   └── E5-EXP-20261208T164919Z/       # E5 expandido (E5.1, E5.2a, E5.2b e E5.3)
 ├── requirements.txt            # Dependência opcional (reportlab para gráfico do E5)
 ├── CITATION.cff                # Metadados de citação
 ├── .zenodo.json                # Metadados de integração GitHub -> Zenodo
@@ -152,7 +152,7 @@ cd latencia
 python -B rodar_e5_expandido.py
 ```
 
-Arquivos arquivados do E5 expandido: [resumo_consolidado.json](resultados/E5-EXP-20261208T153317Z/resumo_consolidado.json) · [resumo_e5_3.json](resultados/E5-EXP-20261208T153317Z/resumo_e5_3.json).
+Arquivos arquivados do E5 expandido: [resumo_consolidado.json](resultados/E5-EXP-20261208T164919Z/resumo_consolidado.json) · [resumo_e5_3.json](resultados/E5-EXP-20261208T164919Z/resumo_e5_3.json).
 
 ---
 

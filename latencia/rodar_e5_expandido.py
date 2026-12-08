@@ -169,20 +169,23 @@ def run_e52a_and_e53(root: Path):
                 "--aquecimento", "3", "--duracao", "8",
                 "--idle", "8" if collect_stats else "0",
             ]
+            # Limitar apenas os componentes avaliados (mqtt, opa, envoy); deixar gerador (medir) sem teto
             services = {
                 s: {"cpus": 0.50, "mem_limit": f"{MEM_MIB}m"}
-                for s in ("mqtt", "opa", "envoy", "medir")
+                for s in ("mqtt", "opa", "envoy")
             }
             services["envoy"]["volumes"] = [
                 {"type": "bind", "source": envoy_cfg.as_posix(), "target": "/ensaio/envoy.yaml", "read_only": True}
             ]
-            services["medir"]["entrypoint"] = cmd_args
-            services["medir"]["volumes"] = [
-                {"type": "bind", "source": (HERE / "medir.py").as_posix(), "target": "/ensaio/medir.py", "read_only": True},
-                {"type": "bind", "source": (HERE / "e5_1_breakdown.py").as_posix(), "target": "/ensaio/e5_1_breakdown.py", "read_only": True},
-                {"type": "bind", "source": (HERE / "e5_2_hotpath.py").as_posix(), "target": "/ensaio/e5_2_hotpath.py", "read_only": True},
-                {"type": "bind", "source": run_dir.as_posix(), "target": "/resultados"},
-            ]
+            services["medir"] = {
+                "entrypoint": cmd_args,
+                "volumes": [
+                    {"type": "bind", "source": (HERE / "medir.py").as_posix(), "target": "/ensaio/medir.py", "read_only": True},
+                    {"type": "bind", "source": (HERE / "e5_1_breakdown.py").as_posix(), "target": "/ensaio/e5_1_breakdown.py", "read_only": True},
+                    {"type": "bind", "source": (HERE / "e5_2_hotpath.py").as_posix(), "target": "/ensaio/e5_2_hotpath.py", "read_only": True},
+                    {"type": "bind", "source": run_dir.as_posix(), "target": "/resultados"},
+                ],
+            }
             save_json(override, {"services": services})
             project = f"gdh-e52a-{block}-{modo}"
             args = ("compose", "-p", project, "-f", str(COMPOSE), "-f", str(override))
@@ -234,21 +237,70 @@ def run_e52a_and_e53(root: Path):
     save_json(e52_dir / "resumo_e5_2a_consolidado.json", consolidado)
 
     # Consolidar E5.3
+    gestor_idle = measure_pact_manager_idle()
     footprint = {}
     for regime in ("idle", "carga_50vu"):
         footprint[regime] = {}
         total_mem = 0.0
         total_cpu = 0.0
-        for svc in ("mqtt", "medir", "opa", "envoy"):
+        for svc in ("mqtt", "opa", "envoy"):
             sub = [s for s in footprint_raw[regime] if s["service"] == svc]
             mem = statistics.median([s["mem_mib"] for s in sub]) if sub else 0.0
             cpu = statistics.median([s["cpu_pct"] for s in sub]) if sub else 0.0
             footprint[regime][svc] = {"mem_mib_mediana": mem, "cpu_pct_mediana": cpu, "amostras": len(sub)}
             total_mem += mem
             total_cpu += cpu
+        footprint[regime]["gestor"] = gestor_idle
+        total_mem += gestor_idle["mem_mib_mediana"]
+        total_cpu += gestor_idle["cpu_pct_mediana"]
         footprint[regime]["total"] = {"mem_mib_mediana": total_mem, "cpu_pct_mediana": total_cpu}
     save_json(root / "resumo_e5_3.json", footprint)
     return consolidado, footprint
+
+
+def measure_pact_manager_idle():
+    """Mede o consumo isolado do gestor de políticas PACT (sem gerador de carga HTTP)."""
+    project = "gdh-e53-gestor"
+    name = f"{project}-gestor-1"
+    samples = []
+    code = (
+        "import asyncio, tempfile, time; "
+        "from pathlib import Path; "
+        "from pact.runtime import EventRuntime; "
+        "from pact.config import Capability, Installation; "
+        "inst = Installation('E5', '', 'http://127.0.0.1:8181/v1/policies/pact', "
+        "(Capability('obs', 'resource', 'Obs', '', '/observations', actions=('GET',), recipient_id='api'),), "
+        "(Capability('role', 'attribute', 'Role', '', 'subject.profession', 'string'),), "
+        "{'api': {'id':'api','issuer':'https://e5.local','http_origin':'http://127.0.0.1:8080','certificate_uri':'spiffe://hdt/e5/api','attributes':{'entity_type':'component'}}}); "
+        "rt = EventRuntime(inst, 'owner', Path(tempfile.mkdtemp())/'pact.db', 'hdt-e5'); "
+        "time.sleep(10)"
+    )
+    proc = subprocess.Popen(
+        [
+            "docker", "run", "--rm", "--name", name, "--cpus=0.50", f"--memory={MEM_MIB}m",
+            "--entrypoint", "python", "hdt-local-pact:dev", "-B", "-c", code,
+        ],
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    try:
+        time.sleep(2.5)
+        for _ in range(5):
+            out = subprocess.run(
+                ["docker", "stats", "--no-stream", "--format", "{{.CPUPerc}}\t{{.MemUsage}}", name],
+                capture_output=True, text=True, check=False,
+            ).stdout.strip()
+            if "\t" in out:
+                cpu_s, mem_s = out.split("\t", 1)
+                samples.append((parse_mem_mib(mem_s), parse_cpu_pct(cpu_s)))
+            time.sleep(1.0)
+    finally:
+        proc.wait(timeout=15)
+    return {
+        "mem_mib_mediana": statistics.median([m for m, _ in samples]) if samples else 0.0,
+        "cpu_pct_mediana": statistics.median([c for _, c in samples]) if samples else 0.0,
+        "amostras": len(samples),
+    }
 
 
 def run_e52b(root: Path):
@@ -257,15 +309,17 @@ def run_e52b(root: Path):
     override = e52b_dir / "compose.override.json"
     services = {
         s: {"cpus": 0.50, "mem_limit": f"{MEM_MIB}m"}
-        for s in ("mqtt", "opa", "envoy", "medir")
+        for s in ("mqtt", "opa", "envoy")
     }
-    services["medir"]["entrypoint"] = ["python", "-B", "/ensaio/e5_2b_escala_regras.py"]
-    services["medir"]["volumes"] = [
-        {"type": "bind", "source": (HERE / "medir.py").as_posix(), "target": "/ensaio/medir.py", "read_only": True},
-        {"type": "bind", "source": (HERE / "e5_2b_escala_regras.py").as_posix(), "target": "/ensaio/e5_2b_escala_regras.py", "read_only": True},
-        {"type": "bind", "source": EXP.as_posix(), "target": "/exp", "read_only": True},
-        {"type": "bind", "source": e52b_dir.as_posix(), "target": "/resultados"},
-    ]
+    services["medir"] = {
+        "entrypoint": ["python", "-B", "/ensaio/e5_2b_escala_regras.py"],
+        "volumes": [
+            {"type": "bind", "source": (HERE / "medir.py").as_posix(), "target": "/ensaio/medir.py", "read_only": True},
+            {"type": "bind", "source": (HERE / "e5_2b_escala_regras.py").as_posix(), "target": "/ensaio/e5_2b_escala_regras.py", "read_only": True},
+            {"type": "bind", "source": EXP.as_posix(), "target": "/exp", "read_only": True},
+            {"type": "bind", "source": e52b_dir.as_posix(), "target": "/resultados"},
+        ],
+    }
     save_json(override, {"services": services})
     project = "gdh-e52b"
     args = ("compose", "-p", project, "-f", str(COMPOSE), "-f", str(override))
