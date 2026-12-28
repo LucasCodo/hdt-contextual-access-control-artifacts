@@ -1,0 +1,79 @@
+{
+  "baseline": [
+    {
+      "vus": 1,
+      "erros_total": 0,
+      "vazao_req_s": 1156.4,
+      "vazao_min": 1152.7,
+      "vazao_max": 1556.1,
+      "p50_ms": 0.59,
+      "p95_ms": 1.11
+    },
+    {
+      "vus": 10,
+      "erros_total": 0,
+      "vazao_req_s": 1864.4,
+      "vazao_min": 1227.0,
+      "vazao_max": 2104.1,
+      "p50_ms": 1.4,
+      "p95_ms": 68.52
+    },
+    {
+      "vus": 50,
+      "erros_total": 0,
+      "vazao_req_s": 2062.0,
+      "vazao_min": 1518.0,
+      "vazao_max": 2191.8,
+      "p50_ms": 6.3,
+      "p95_ms": 83.0
+    },
+    {
+      "vus": 100,
+      "erros_total": 0,
+      "vazao_req_s": 1941.9,
+      "vazao_min": 1629.9,
+      "vazao_max": 2050.5,
+      "p50_ms": 80.19,
+      "p95_ms": 95.95
+    }
+  ],
+  "proposta": [
+    {
+      "vus": 1,
+      "erros_total": 0,
+      "vazao_req_s": 174.2,
+      "vazao_min": 145.8,
+      "vazao_max": 197.0,
+      "p50_ms": 3.2,
+      "p95_ms": 34.15
+    },
+    {
+      "vus": 10,
+      "erros_total": 0,
+      "vazao_req_s": 216.5,
+      "vazao_min": 213.6,
+      "vazao_max": 244.8,
+      "p50_ms": 14.9,
+      "p95_ms": 95.89
+    },
+    {
+      "vus": 50,
+      "erros_total": 0,
+      "vazao_req_s": 238.8,
+      "vazao_min": 185.5,
+      "vazao_max": 270.7,
+      "p50_ms": 199.06,
+      "p95_ms": 386.35
+    },
+    {
+      "vus": 100,
+      "erros_total": 0,
+      "vazao_req_s": 253.1,
+      "vazao_min": 212.1,
+      "vazao_max": 276.8,
+      "p50_ms": 392.98,
+      "p95_ms": 707.55
+    }
+  ],
+  "requisicoes_estimadas_total": 230800
+}

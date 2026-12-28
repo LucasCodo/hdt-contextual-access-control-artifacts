@@ -1,0 +1,122 @@
+{
+  "executado_em_utc": "2026-12-28T13:47:33.928957+00:00",
+  "e1a_hypothesis": {
+    "framework": "Hypothesis",
+    "exemplos_verificados": {
+      "negacao_segura_atributos_ausentes": 100,
+      "monotonicidade_remocao_regras": 100,
+      "monotonicidade_restricao_and": 100,
+      "invariancia_ordem_regras": 100,
+      "maquina_estados_idempotencia": 1534
+    },
+    "total_verificacoes": 1934,
+    "violacoes": 0
+  },
+  "e1b_mutacao_bnf": {
+    "mutantes_total": 8,
+    "mutantes_mortos": 8,
+    "escore_mutacao_pct": 100.0,
+    "mutacao_antes_controle": "7/8 (87.5%, M6_drop_profession sobreviveu antes de LOC_CTRL_BOB_NURSE)",
+    "detalhes": [
+      {
+        "id": "M1_drop_window",
+        "morto": true,
+        "acertos": 14,
+        "total": 15
+      },
+      {
+        "id": "M2_drop_scope",
+        "morto": true,
+        "acertos": 13,
+        "total": 15
+      },
+      {
+        "id": "M3_drop_location",
+        "morto": true,
+        "acertos": 11,
+        "total": 15
+      },
+      {
+        "id": "M4_relax_location_ext",
+        "morto": true,
+        "acertos": 12,
+        "total": 15
+      },
+      {
+        "id": "M5_drop_org",
+        "morto": true,
+        "acertos": 14,
+        "total": 15
+      },
+      {
+        "id": "M6_drop_profession",
+        "morto": true,
+        "acertos": 14,
+        "total": 15
+      },
+      {
+        "id": "M7_scope_wrong_unit",
+        "morto": true,
+        "acertos": 11,
+        "total": 15
+      },
+      {
+        "id": "M8_or_instead_and_loc",
+        "morto": true,
+        "acertos": 4,
+        "total": 15
+      }
+    ]
+  },
+  "e1c_conformidade_hdt_alice": {
+    "basal_falhas": {
+      "cases": 356,
+      "expected_allow": 63,
+      "expected_deny": 293,
+      "decisions_ok": 356,
+      "rules_ok": 356,
+      "ai": 0,
+      "ni": 0
+    },
+    "temporal": {
+      "cases": 32,
+      "expected_allow": 25,
+      "expected_deny": 7,
+      "decisions_ok": 32,
+      "rules_ok": 32,
+      "ai": 0,
+      "ni": 0
+    },
+    "localizacao_semantica": {
+      "cases": 15,
+      "expected_allow": 4,
+      "expected_deny": 11,
+      "decisions_ok": 15,
+      "rules_ok": 15,
+      "ai": 0,
+      "ni": 0
+    },
+    "hierarquia_revogacao": {
+      "cases": 24,
+      "expected_allow": 16,
+      "expected_deny": 8,
+      "decisions_ok": 24,
+      "rules_ok": 24,
+      "ai": 0,
+      "ni": 0
+    },
+    "eventos": {
+      "cases": 99,
+      "expected_allow": 60,
+      "expected_deny": 39,
+      "decisions_ok": 99,
+      "rules_ok": 99,
+      "ai": 0,
+      "ni": 0
+    },
+    "total_casos": 526,
+    "total_acertos": 526,
+    "total_ai": 0,
+    "total_ni": 0
+  }
+}
