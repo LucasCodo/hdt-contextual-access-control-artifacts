@@ -1,0 +1,94 @@
+{
+  "baseline": [
+    {
+      "vus": 1,
+      "requisicoes_total": 45749,
+      "erros_total": 0,
+      "vazao_req_s": 1527.88,
+      "vazao_min": 1501.33,
+      "vazao_max": 1545.33,
+      "p50_ms": 0.53,
+      "p95_ms": 0.66,
+      "p99_ms": 0.8
+    },
+    {
+      "vus": 10,
+      "requisicoes_total": 64409,
+      "erros_total": 0,
+      "vazao_req_s": 2179.68,
+      "vazao_min": 2038.07,
+      "vazao_max": 2186.98,
+      "p50_ms": 1.31,
+      "p95_ms": 3.07,
+      "p99_ms": 72.14
+    },
+    {
+      "vus": 50,
+      "requisicoes_total": 65261,
+      "erros_total": 0,
+      "vazao_req_s": 2164.25,
+      "vazao_min": 2136.75,
+      "vazao_max": 2200.49,
+      "p50_ms": 5.84,
+      "p95_ms": 82.0,
+      "p99_ms": 85.67
+    },
+    {
+      "vus": 100,
+      "requisicoes_total": 64813,
+      "erros_total": 0,
+      "vazao_req_s": 2183.94,
+      "vazao_min": 2062.11,
+      "vazao_max": 2220.31,
+      "p50_ms": 15.29,
+      "p95_ms": 91.62,
+      "p99_ms": 98.2
+    }
+  ],
+  "proposta": [
+    {
+      "vus": 1,
+      "requisicoes_total": 6153,
+      "erros_total": 0,
+      "vazao_req_s": 207.96,
+      "vazao_min": 195.59,
+      "vazao_max": 211.1,
+      "p50_ms": 2.77,
+      "p95_ms": 5.66,
+      "p99_ms": 43.99
+    },
+    {
+      "vus": 10,
+      "requisicoes_total": 8280,
+      "erros_total": 0,
+      "vazao_req_s": 275.87,
+      "vazao_min": 271.8,
+      "vazao_max": 277.16,
+      "p50_ms": 10.26,
+      "p95_ms": 91.09,
+      "p99_ms": 96.63
+    },
+    {
+      "vus": 50,
+      "requisicoes_total": 8851,
+      "erros_total": 0,
+      "vazao_req_s": 292.62,
+      "vazao_min": 283.94,
+      "vazao_max": 295.91,
+      "p50_ms": 188.92,
+      "p95_ms": 293.14,
+      "p99_ms": 312.81
+    },
+    {
+      "vus": 100,
+      "requisicoes_total": 8079,
+      "erros_total": 1,
+      "vazao_req_s": 247.69,
+      "vazao_min": 246.29,
+      "vazao_max": 292.23,
+      "p50_ms": 321.35,
+      "p95_ms": 697.03,
+      "p99_ms": 804.07
+    }
+  ]
+}

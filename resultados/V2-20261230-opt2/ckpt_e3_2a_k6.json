@@ -1,0 +1,94 @@
+{
+  "baseline": [
+    {
+      "vus": 1,
+      "requisicoes_total": 45211,
+      "erros_total": 0,
+      "vazao_req_s": 1510.69,
+      "vazao_min": 1460.74,
+      "vazao_max": 1549.41,
+      "p50_ms": 0.53,
+      "p95_ms": 0.72,
+      "p99_ms": 0.93
+    },
+    {
+      "vus": 10,
+      "requisicoes_total": 59603,
+      "erros_total": 0,
+      "vazao_req_s": 1935.84,
+      "vazao_min": 1927.75,
+      "vazao_max": 2082.83,
+      "p50_ms": 1.33,
+      "p95_ms": 65.55,
+      "p99_ms": 73.03
+    },
+    {
+      "vus": 50,
+      "requisicoes_total": 62605,
+      "erros_total": 0,
+      "vazao_req_s": 2116.22,
+      "vazao_min": 1869.79,
+      "vazao_max": 2228.26,
+      "p50_ms": 5.97,
+      "p95_ms": 82.86,
+      "p99_ms": 85.4
+    },
+    {
+      "vus": 100,
+      "requisicoes_total": 62159,
+      "erros_total": 0,
+      "vazao_req_s": 2195.99,
+      "vazao_min": 1735.32,
+      "vazao_max": 2254.86,
+      "p50_ms": 15.68,
+      "p95_ms": 91.4,
+      "p99_ms": 97.28
+    }
+  ],
+  "proposta": [
+    {
+      "vus": 1,
+      "requisicoes_total": 6801,
+      "erros_total": 0,
+      "vazao_req_s": 227.52,
+      "vazao_min": 222.34,
+      "vazao_max": 229.22,
+      "p50_ms": 2.72,
+      "p95_ms": 6.2,
+      "p99_ms": 35.54
+    },
+    {
+      "vus": 10,
+      "requisicoes_total": 8902,
+      "erros_total": 0,
+      "vazao_req_s": 296.78,
+      "vazao_min": 284.83,
+      "vazao_max": 306.27,
+      "p50_ms": 17.38,
+      "p95_ms": 75.51,
+      "p99_ms": 81.83
+    },
+    {
+      "vus": 50,
+      "requisicoes_total": 9391,
+      "erros_total": 0,
+      "vazao_req_s": 315.52,
+      "vazao_min": 292.25,
+      "vazao_max": 319.12,
+      "p50_ms": 172.13,
+      "p95_ms": 213.46,
+      "p99_ms": 293.49
+    },
+    {
+      "vus": 100,
+      "requisicoes_total": 9469,
+      "erros_total": 0,
+      "vazao_req_s": 319.26,
+      "vazao_min": 287.34,
+      "vazao_max": 322.04,
+      "p50_ms": 301.77,
+      "p95_ms": 486.08,
+      "p99_ms": 546.52
+    }
+  ]
+}

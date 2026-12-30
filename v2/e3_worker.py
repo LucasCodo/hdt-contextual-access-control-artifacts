@@ -33,8 +33,13 @@ ISSUER = os.getenv("E3_ISSUER", "https://e3.local")
 CTRL_PORT = int(os.getenv("E3_CTRL_PORT", "4173"))
 if hasattr(acm_settings, "RTDA_TOPIC"):
     TOPIC = acm_settings.RTDA_TOPIC.format(individual=TWIN)
+    EVENT_MODE = "rtda"
+elif hasattr(acm_mqtt_events, "EVENT_TOPIC"):
+    TOPIC = acm_mqtt_events.EVENT_TOPIC.format(individual=TWIN)
+    EVENT_MODE = "domain"
 else:
     TOPIC = acm_mqtt_events.DEFAULT_TOPIC
+    EVENT_MODE = "legacy"
 
 
 def policy_e3():
@@ -92,13 +97,20 @@ def policy_e3():
         },
     )
     triggers = {
-        change: {
-            "type": "AnalyticsReading",
-            "conditions": [
-                {"key": "sensorServiceName", "value": "HeartRate"},
-                {"key": "classification", "value": classification},
-            ],
-        }
+        change: (
+            {
+                "type": "health.heart_rate",
+                "conditions": [{"key": "state", "value": classification}],
+            }
+            if EVENT_MODE == "domain"
+            else {
+                "type": "AnalyticsReading",
+                "conditions": [
+                    {"key": "sensorServiceName", "value": "HeartRate"},
+                    {"key": "classification", "value": classification},
+                ],
+            }
+        )
         for change, classification in (("activate", "CRITICAL_HIGH"), ("deactivate", "NORMAL"))
     }
     sheets = [

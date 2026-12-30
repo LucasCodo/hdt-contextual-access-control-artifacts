@@ -1,0 +1,94 @@
+{
+  "baseline": [
+    {
+      "vus": 1,
+      "requisicoes_total": 35690,
+      "erros_total": 0,
+      "vazao_req_s": 1204.57,
+      "vazao_min": 1125.74,
+      "vazao_max": 1238.53,
+      "p50_ms": 0.52,
+      "p95_ms": 1.41,
+      "p99_ms": 2.5
+    },
+    {
+      "vus": 10,
+      "requisicoes_total": 49693,
+      "erros_total": 0,
+      "vazao_req_s": 1663.84,
+      "vazao_min": 1590.47,
+      "vazao_max": 1696.48,
+      "p50_ms": 1.46,
+      "p95_ms": 69.11,
+      "p99_ms": 74.65
+    },
+    {
+      "vus": 50,
+      "requisicoes_total": 50398,
+      "erros_total": 0,
+      "vazao_req_s": 1642.5,
+      "vazao_min": 1626.34,
+      "vazao_max": 1734.67,
+      "p50_ms": 8.17,
+      "p95_ms": 85.46,
+      "p99_ms": 90.06
+    },
+    {
+      "vus": 100,
+      "requisicoes_total": 53954,
+      "erros_total": 0,
+      "vazao_req_s": 1731.43,
+      "vazao_min": 1643.88,
+      "vazao_max": 2005.54,
+      "p50_ms": 82.82,
+      "p95_ms": 97.9,
+      "p99_ms": 103.79
+    }
+  ],
+  "proposta": [
+    {
+      "vus": 1,
+      "requisicoes_total": 4877,
+      "erros_total": 0,
+      "vazao_req_s": 145.32,
+      "vazao_min": 145.13,
+      "vazao_max": 196.08,
+      "p50_ms": 3.71,
+      "p95_ms": 35.42,
+      "p99_ms": 47.95
+    },
+    {
+      "vus": 10,
+      "requisicoes_total": 6372,
+      "erros_total": 0,
+      "vazao_req_s": 188.18,
+      "vazao_min": 179.85,
+      "vazao_max": 266.73,
+      "p50_ms": 80.41,
+      "p95_ms": 98.69,
+      "p99_ms": 109.63
+    },
+    {
+      "vus": 50,
+      "requisicoes_total": 6829,
+      "erros_total": 0,
+      "vazao_req_s": 199.76,
+      "vazao_min": 198.91,
+      "vazao_max": 272.35,
+      "p50_ms": 212.58,
+      "p95_ms": 401.18,
+      "p99_ms": 498.27
+    },
+    {
+      "vus": 100,
+      "requisicoes_total": 6931,
+      "erros_total": 0,
+      "vazao_req_s": 199.63,
+      "vazao_min": 198.94,
+      "vazao_max": 272.98,
+      "p50_ms": 438.95,
+      "p95_ms": 888.58,
+      "p99_ms": 1009.94
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "executado_em_utc": "2026-12-30T16:10:12.718212+00:00",
+  "validacao_bnf": {
+    "regras_validas_compiladas": 42,
+    "malformadas_rejeitadas": 15,
+    "malformadas_total": 15
+  },
+  "supressao": {
+    "sem_window": {
+      "cases": 24,
+      "expected_allow": 21,
+      "expected_deny": 3,
+      "decisions_ok": 21,
+      "rules_ok": 21,
+      "ai": 3,
+      "ni": 0
+    },
+    "sem_localizacao_semantica": {
+      "cases": 6,
+      "expected_allow": 2,
+      "expected_deny": 4,
+      "decisions_ok": 2,
+      "rules_ok": 2,
+      "ai": 4,
+      "ni": 0
+    },
+    "sem_scope": {
+      "cases": 12,
+      "expected_allow": 7,
+      "expected_deny": 5,
+      "decisions_ok": 8,
+      "rules_ok": 8,
+      "ai": 4,
+      "ni": 0
+    },
+    "sem_revogacao": {
+      "cases": 6,
+      "expected_allow": 3,
+      "expected_deny": 3,
+      "decisions_ok": 3,
+      "rules_ok": 3,
+      "ai": 3,
+      "ni": 0
+    },
+    "clinico_restritivo": {
+      "cases": 99,
+      "expected_allow": 60,
+      "expected_deny": 39,
+      "decisions_ok": 94,
+      "rules_ok": 94,
+      "ai": 0,
+      "ni": 5
+    },
+    "clinico_permissivo": {
+      "cases": 99,
+      "expected_allow": 60,
+      "expected_deny": 39,
+      "decisions_ok": 93,
+      "rules_ok": 93,
+      "ai": 6,
+      "ni": 0
+    }
+  },
+  "integracao_acm_pytest": {
+    "exit_code": 0,
+    "passed": 108,
+    "failed": 0,
+    "skipped": 8,
+    "summary_line": "[notice] To update, run: pip install --upgrade pip"
+  }
+}

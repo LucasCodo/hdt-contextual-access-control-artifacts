@@ -46,6 +46,7 @@ ACM_IMG = "hdt-access-control-manager:dev"
 PROXY_IMG = "hdt-mqtt-proxy:dev"
 AGENT_IMG = "hdt-discovery-agent:dev"
 REGISTRY_IMG = "hdt-discovery-registry:dev"
+CONTEXT_IMG = "hdt-context-provider:dev"
 
 
 def b64(data: bytes) -> str:
@@ -103,6 +104,7 @@ def make_envoy_yaml(with_authz: bool) -> str:
                             envoy.filters.http.ext_authz:
                               "@type": type.googleapis.com/envoy.extensions.filters.http.ext_authz.v3.ExtAuthzPerRoute
                               check_settings:
+                                disable_request_body_buffering: true
                                 context_extensions:
                                   direction: ingress
                                   recipient_id: api
@@ -118,6 +120,12 @@ def make_envoy_yaml(with_authz: bool) -> str:
                         timeout: 2s
                       failure_mode_allow: false
                       status_on_error: {code: ServiceUnavailable}
+                      include_peer_certificate: false
+                      allowed_headers:
+                        patterns:
+                          - {exact: x-request-id, ignore_case: true}
+                          - {exact: content-type, ignore_case: true}
+                          - {exact: content-length, ignore_case: true}
                       metadata_context_namespaces: [envoy.filters.http.jwt_authn]"""
         opa_cluster = """
     - name: opa
@@ -134,7 +142,10 @@ def make_envoy_yaml(with_authz: bool) -> str:
         envoy.extensions.upstreams.http.v3.HttpProtocolOptions:
           "@type": type.googleapis.com/envoy.extensions.upstreams.http.v3.HttpProtocolOptions
           explicit_http_config:
-            http2_protocol_options: {}"""
+            http2_protocol_options:
+              max_concurrent_streams: 256
+              initial_stream_window_size: 1048576
+              initial_connection_window_size: 2097152"""
     return f"""static_resources:
   listeners:
     - name: consulta
@@ -193,7 +204,11 @@ def make_envoy_yaml(with_authz: bool) -> str:
 """
 
 
-def write_compose(wd: Path, cpu: str, envoy_file: str, include_proxy: bool = False, include_discovery: bool = False):
+def write_compose(
+    wd: Path, cpu: str, envoy_file: str,
+    include_proxy: bool = False, include_discovery: bool = False,
+    include_context_provider: bool = False,
+):
     extra = ""
     if include_proxy:
         extra += f"""
@@ -245,6 +260,19 @@ def write_compose(wd: Path, cpu: str, envoy_file: str, include_proxy: bool = Fal
       HDT_AGENT_CHECKS_SPEC: "opa=http://opa:8181/health:required,envoy=tcp://envoy:8080:required,mqtt-proxy=tcp://mqtt-proxy:18883:required"
     depends_on: [discovery-registry, opa, envoy, mqtt-proxy]
 """
+    if include_context_provider:
+        extra += f"""
+  context-provider:
+    image: {CONTEXT_IMG}
+    container_name: {PROJECT}-context-provider
+    cpus: "{cpu}"
+    mem_limit: "512m"
+    environment:
+      HDT_ID: "{TWIN}"
+      MQTT_HOST: "internal-broker"
+      OPA_URL: "http://opa:8181"
+    depends_on: [internal-broker, opa]
+"""
     yml = f"""services:
   internal-broker:
     image: {MOSQUITTO_IMG}
@@ -263,8 +291,12 @@ def write_compose(wd: Path, cpu: str, envoy_file: str, include_proxy: bool = Fal
       - --server
       - --addr
       - :8181
+      - --log-level=error
       - --set=plugins.envoy_ext_authz_grpc.addr=:9191
       - --set=plugins.envoy_ext_authz_grpc.path=acm/authz/envoy_decision
+    environment:
+      GOMEMLIMIT: "400MiB"
+      GOMAXPROCS: "1"
     cpus: "{cpu}"
     mem_limit: "512m"
 
@@ -300,6 +332,7 @@ def write_compose(wd: Path, cpu: str, envoy_file: str, include_proxy: bool = Fal
     container_name: {PROJECT}-medir
     command: ["python", "/v2/e3_runner.py", "--modo", "jwks_only"]
     environment:
+      PYTHONPATH: "/app"
       E3_TOKENS_FILE: "/tokens/tokens.json"
       E3_OPA_URL: "http://opa:8181"
       E3_ENVOY_URL: "http://envoy:8080"

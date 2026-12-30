@@ -39,10 +39,20 @@ MQTT_PROXY = os.getenv("E3_MQTT_PROXY", "mqtt-proxy")
 MQTT_PROXY_PORT = int(os.getenv("E3_MQTT_PROXY_PORT", "18883"))
 TWIN = os.getenv("E3_TWIN_ID", "hdt-e3")
 try:
-    from hdt_access_control_manager.settings import RTDA_TOPIC as _RTDA_TOPIC
-    RTDA_TOPIC = _RTDA_TOPIC.format(individual=TWIN)
+    import hdt_access_control_manager.mqtt_events as _acm_me
+    import hdt_access_control_manager.settings as _acm_st
+    if hasattr(_acm_st, "RTDA_TOPIC"):
+        RTDA_TOPIC = _acm_st.RTDA_TOPIC.format(individual=TWIN)
+        EVENT_MODE = "rtda"
+    elif hasattr(_acm_me, "EVENT_TOPIC"):
+        RTDA_TOPIC = _acm_me.EVENT_TOPIC.format(individual=TWIN)
+        EVENT_MODE = "domain"
+    else:
+        RTDA_TOPIC = f"mhub/{TWIN}/service_topic/AnalyticsReading"
+        EVENT_MODE = "legacy"
 except Exception:
     RTDA_TOPIC = f"mhub/{TWIN}/service_topic/AnalyticsReading"
+    EVENT_MODE = "legacy"
 TEL_TOPIC = f"hdt/{TWIN}/telemetry"
 TOKENS_FILE = Path(os.getenv("E3_TOKENS_FILE", "/tokens/tokens.json"))
 
@@ -62,8 +72,23 @@ def stats_dict(values):
     }
 
 
+_LAST_TS = 0
+
+
 def make_reading(classification):
+    global _LAST_TS
     ts = int(time.time() * 1000)
+    if ts <= _LAST_TS:
+        ts = _LAST_TS + 1
+    _LAST_TS = ts
+    if EVENT_MODE == "domain":
+        return json.dumps({
+            "twinId": TWIN,
+            "domain": "health",
+            "type": "heart_rate",
+            "state": classification,
+            "occurredAt": ts,
+        })
     reading = {
         "publisherID": TWIN,
         "measurementTime": ts,

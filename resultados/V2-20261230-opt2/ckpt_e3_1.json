@@ -1,0 +1,290 @@
+{
+  "0.25": {
+    "ativacao": {
+      "delta_mqtt_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 60.772,
+        "mediana_min_bloco": 58.107,
+        "mediana_max_bloco": 61.579,
+        "p95_med": 66.395,
+        "p95_max_bloco": 83.053
+      },
+      "delta_acm_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 7.402,
+        "mediana_min_bloco": 7.364,
+        "mediana_max_bloco": 7.835,
+        "p95_med": 9.179,
+        "p95_max_bloco": 9.305
+      },
+      "delta_opa_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 182.341,
+        "mediana_min_bloco": 181.432,
+        "mediana_max_bloco": 185.951,
+        "p95_med": 282.829,
+        "p95_max_bloco": 290.559
+      },
+      "delta_gw_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 8.775,
+        "mediana_min_bloco": 5.443,
+        "mediana_max_bloco": 15.087,
+        "p95_med": 25.043,
+        "p95_max_bloco": 80.199
+      },
+      "total_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 263.934,
+        "mediana_min_bloco": 256.353,
+        "mediana_max_bloco": 265.211,
+        "p95_med": 359.292,
+        "p95_max_bloco": 364.341
+      }
+    },
+    "revogacao": {
+      "delta_mqtt_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 60.16,
+        "mediana_min_bloco": 57.547,
+        "mediana_max_bloco": 60.695,
+        "p95_med": 66.681,
+        "p95_max_bloco": 85.668
+      },
+      "delta_acm_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 7.546,
+        "mediana_min_bloco": 7.245,
+        "mediana_max_bloco": 7.551,
+        "p95_med": 8.656,
+        "p95_max_bloco": 9.741
+      },
+      "delta_opa_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 182.626,
+        "mediana_min_bloco": 182.013,
+        "mediana_max_bloco": 183.725,
+        "p95_med": 268.915,
+        "p95_max_bloco": 270.45
+      },
+      "delta_gw_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 5.28,
+        "mediana_min_bloco": 4.643,
+        "mediana_max_bloco": 10.978,
+        "p95_med": 27.224,
+        "p95_max_bloco": 83.059
+      },
+      "total_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 260.267,
+        "mediana_min_bloco": 258.627,
+        "mediana_max_bloco": 267.173,
+        "p95_med": 338.28,
+        "p95_max_bloco": 345.1
+      }
+    }
+  },
+  "0.50": {
+    "ativacao": {
+      "delta_mqtt_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 52.381,
+        "mediana_min_bloco": 52.197,
+        "mediana_max_bloco": 57.062,
+        "p95_med": 63.438,
+        "p95_max_bloco": 65.347
+      },
+      "delta_acm_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 7.624,
+        "mediana_min_bloco": 7.239,
+        "mediana_max_bloco": 7.629,
+        "p95_med": 8.717,
+        "p95_max_bloco": 9.314
+      },
+      "delta_opa_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 82.407,
+        "mediana_min_bloco": 82.186,
+        "mediana_max_bloco": 83.448,
+        "p95_med": 94.709,
+        "p95_max_bloco": 98.494
+      },
+      "delta_gw_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 12.337,
+        "mediana_min_bloco": 8.329,
+        "mediana_max_bloco": 13.762,
+        "p95_med": 21.948,
+        "p95_max_bloco": 32.921
+      },
+      "total_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 156.239,
+        "mediana_min_bloco": 153.012,
+        "mediana_max_bloco": 158.534,
+        "p95_med": 180.469,
+        "p95_max_bloco": 208.969
+      }
+    },
+    "revogacao": {
+      "delta_mqtt_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 54.479,
+        "mediana_min_bloco": 52.376,
+        "mediana_max_bloco": 57.821,
+        "p95_med": 64.217,
+        "p95_max_bloco": 66.374
+      },
+      "delta_acm_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 7.267,
+        "mediana_min_bloco": 7.22,
+        "mediana_max_bloco": 7.604,
+        "p95_med": 9.561,
+        "p95_max_bloco": 9.833
+      },
+      "delta_opa_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 82.531,
+        "mediana_min_bloco": 79.352,
+        "mediana_max_bloco": 84.389,
+        "p95_med": 92.817,
+        "p95_max_bloco": 101.099
+      },
+      "delta_gw_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 9.123,
+        "mediana_min_bloco": 7.341,
+        "mediana_max_bloco": 12.345,
+        "p95_med": 23.629,
+        "p95_max_bloco": 31.029
+      },
+      "total_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 156.731,
+        "mediana_min_bloco": 153.39,
+        "mediana_max_bloco": 164.014,
+        "p95_med": 176.067,
+        "p95_max_bloco": 177.239
+      }
+    }
+  },
+  "1.00": {
+    "ativacao": {
+      "delta_mqtt_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 53.322,
+        "mediana_min_bloco": 52.915,
+        "mediana_max_bloco": 58.777,
+        "p95_med": 64.868,
+        "p95_max_bloco": 65.296
+      },
+      "delta_acm_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 7.562,
+        "mediana_min_bloco": 7.344,
+        "mediana_max_bloco": 7.605,
+        "p95_med": 9.648,
+        "p95_max_bloco": 11.048
+      },
+      "delta_opa_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 78.082,
+        "mediana_min_bloco": 75.811,
+        "mediana_max_bloco": 83.451,
+        "p95_med": 97.148,
+        "p95_max_bloco": 101.396
+      },
+      "delta_gw_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 10.188,
+        "mediana_min_bloco": 9.752,
+        "mediana_max_bloco": 13.482,
+        "p95_med": 25.311,
+        "p95_max_bloco": 29.049
+      },
+      "total_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 156.834,
+        "mediana_min_bloco": 144.702,
+        "mediana_max_bloco": 160.173,
+        "p95_med": 187.287,
+        "p95_max_bloco": 206.302
+      }
+    },
+    "revogacao": {
+      "delta_mqtt_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 54.066,
+        "mediana_min_bloco": 51.404,
+        "mediana_max_bloco": 58.105,
+        "p95_med": 63.212,
+        "p95_max_bloco": 63.355
+      },
+      "delta_acm_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 7.169,
+        "mediana_min_bloco": 6.963,
+        "mediana_max_bloco": 7.771,
+        "p95_med": 8.234,
+        "p95_max_bloco": 10.599
+      },
+      "delta_opa_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 73.803,
+        "mediana_min_bloco": 73.265,
+        "mediana_max_bloco": 75.986,
+        "p95_med": 88.396,
+        "p95_max_bloco": 126.852
+      },
+      "delta_gw_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 14.81,
+        "mediana_min_bloco": 8.705,
+        "mediana_max_bloco": 15.276,
+        "p95_med": 33.116,
+        "p95_max_bloco": 34.774
+      },
+      "total_ms": {
+        "n_blocos": 3,
+        "n_total": 60,
+        "mediana": 149.889,
+        "mediana_min_bloco": 147.216,
+        "mediana_max_bloco": 155.345,
+        "p95_med": 175.582,
+        "p95_max_bloco": 208.406
+      }
+    }
+  }
+}

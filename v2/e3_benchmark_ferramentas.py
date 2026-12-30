@@ -203,14 +203,19 @@ def wait_envoy_ready(wd: Path, token: str):
 
 def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    prev_e3 = json.loads((OUT_DIR / "resumo_e3.json").read_text(encoding="utf-8"))
-    ckpt_e3_1 = OUT_DIR / "ckpt_e3_1.json"
-    if ckpt_e3_1.exists():
-        e3_1 = json.loads(ckpt_e3_1.read_text(encoding="utf-8"))
-        print("=== E3.1 carregado de ckpt_e3_1.json ===", flush=True)
-    else:
-        e3_1 = prev_e3["e3_1_propagacao"]
-        print("=== E3.1 carregado de resumo_e3.json ===", flush=True)
+    ambient = {
+        "so": platform.platform(),
+        "imagens": {
+            "internal_broker": base.MOSQUITTO_IMG,
+            "opa": base.OPA_IMG,
+            "envoy": base.ENVOY_IMG,
+            "mqtt_proxy": base.PROXY_IMG,
+            "acm": base.ACM_IMG,
+            "context_provider": base.CONTEXT_IMG,
+            "discovery_agent": base.AGENT_IMG,
+            "discovery_registry": base.REGISTRY_IMG,
+        },
+    }
 
     tokens = base.generate_tokens()
     owner_tok = tokens["owner"]
@@ -226,6 +231,28 @@ def main():
         (wd / "envoy_authz.yaml").write_text(base.make_envoy_yaml(True), encoding="utf-8")
 
         try:
+            # 0) E3.1: Breakdown de propagacao em 3 blocos alternados (0.25, 0.50, 1.00 vCPU)
+            ckpt_e3_1 = OUT_DIR / "ckpt_e3_1.json"
+            if ckpt_e3_1.exists():
+                e3_1 = json.loads(ckpt_e3_1.read_text(encoding="utf-8"))
+                print("=== E3.1 carregado de ckpt_e3_1.json ===", flush=True)
+            else:
+                print("=== E3.1: Propagacao MQTT -> ACM -> OPA -> Envoy ===", flush=True)
+                e3_1_blocks = []
+                for b in range(3):
+                    quotas = ["0.25", "0.50", "1.00"]
+                    rng.shuffle(quotas)
+                    b_res = {}
+                    for q in quotas:
+                        print(f"  Bloco {b+1}/3 quota={q} vCPU...", flush=True)
+                        base.write_compose(wd, q, "envoy_authz.yaml")
+                        base.compose_cmd(wd, "up", "-d", "--force-recreate")
+                        b_res[q] = base.run_medir_mode(wd, f"e3_1_b{b}_{q}.json", ["--modo", "e3_1", "--warmup", "5", "--cycles", "20"])
+                        print(f"    ativ={b_res[q]['ativacao']['total_ms']['mediana']}ms rev={b_res[q]['revogacao']['total_ms']['mediana']}ms", flush=True)
+                        base.down(wd)
+                    e3_1_blocks.append(b_res)
+                e3_1 = base.merge_e3_1(e3_1_blocks)
+                ckpt_e3_1.write_text(json.dumps(e3_1, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             # 1) E3.2a com Grafana k6 (3 blocos alternados, 0.50 vCPU)
             ckpt_k6 = OUT_DIR / "ckpt_e3_2a_k6.json"
             if ckpt_k6.exists():
@@ -279,8 +306,11 @@ def main():
             opa_bench_res = run_opa_bench(wd)
 
             # 3) Stack completo v2 (0.50 vCPU): Discovery UP + E3.2b (emqtt_bench + authz/latencia) + PUT reload + E3.3 (docker stats sob k6 50 VUs)
-            print("=== Stack completo v2: Discovery + E3.2b (emqtt_bench) + E3.2c (PUT) + E3.3 (k6 50 VUs) ===", flush=True)
-            base.write_compose(wd, "0.50", "envoy_authz.yaml", include_proxy=True, include_discovery=True)
+            print("=== Stack completo v2: Discovery + Context Provider + E3.2b (emqtt_bench) + E3.2c (PUT) + E3.3 (k6 50 VUs) ===", flush=True)
+            base.write_compose(
+                wd, "0.50", "envoy_authz.yaml",
+                include_proxy=True, include_discovery=True, include_context_provider=True,
+            )
             base.compose_cmd(wd, "up", "-d", "--force-recreate")
 
             t_disc0 = time.monotonic()
@@ -339,6 +369,7 @@ def main():
                 f"{PROJECT}-envoy",
                 f"{PROJECT}-mqtt-proxy",
                 f"{PROJECT}-acm",
+                f"{PROJECT}-context-provider",
                 f"{PROJECT}-discovery-agent",
                 f"{PROJECT}-discovery-registry",
             ]
@@ -362,7 +393,7 @@ def main():
 
             fp_idle = base.avg_stats(idle_samples)
             fp_load = base.avg_stats(load_samples)
-            per_inst_keys = ["internal-broker", "opa", "envoy", "mqtt-proxy", "acm", "discovery-agent"]
+            per_inst_keys = ["internal-broker", "opa", "envoy", "mqtt-proxy", "acm", "context-provider", "discovery-agent"]
             e3_3 = {
                 "gerador_carga": "grafana/k6:latest (50 VUs, 15s)",
                 "idle": fp_idle,
@@ -374,7 +405,7 @@ def main():
                     "idle": fp_idle.get("discovery-registry", {}),
                     "carga_50_vus": fp_load.get("discovery-registry", {}),
                 },
-                "discovery": discovery_status or prev_e3["e3_3_footprint_e_descoberta"]["discovery"],
+                "discovery": discovery_status or {"status": "TIMEOUT"},
             }
         finally:
             base.down(wd)
@@ -389,7 +420,7 @@ def main():
             "e3_2c": "opa bench (OPA 1.23.2)",
             "e3_3": "docker stats (sob k6 50 VUs)",
         },
-        "ambiente": prev_e3["ambiente"],
+        "ambiente": ambient,
         "e3_1_propagacao": e3_1,
         "e3_2a_http_hotpath": e3_2a,
         "e3_2b_mqtt_proxy": e3_2b,
